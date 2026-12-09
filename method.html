@@ -56,8 +56,8 @@ details{margin:10px 0;border:1px solid var(--bd);border-radius:12px;background:#
 #pp:checked~.p1{display:none} #pp:checked~.p2{display:block}
 details.big>summary{font-weight:700;color:var(--fg);padding:4px 0}
 
-.mb{position:sticky;top:0;z-index:9;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 -12px 8px;padding:6px 8px;background:rgba(18,18,18,.96);border-bottom:1px solid #333;backdrop-filter:blur(4px)}
-.mb a{display:block;min-height:44px;line-height:44px;text-align:center;border-radius:10px;color:#c9d6ea;text-decoration:none;font-weight:700;font-size:.95em;background:#1b1f27}
+.mb{position:sticky;top:0;z-index:9;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:0 -12px 8px;padding:6px 8px;background:rgba(18,18,18,.96);border-bottom:1px solid #333;backdrop-filter:blur(4px)}
+.mb a{display:block;min-height:44px;line-height:44px;text-align:center;border-radius:10px;color:#c9d6ea;text-decoration:none;font-weight:700;font-size:.82em;background:#1b1f27;white-space:nowrap;padding:0 2px}
 .mb a.on{background:#2a3b55;color:#fff}
 .sub{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.sub a{display:inline-block;min-height:36px;line-height:36px;padding:0 12px;border:1px solid #333;border-radius:999px;color:#c9d6ea;text-decoration:none;font-size:.85em}
 .ts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.ts div{background:#1b1b1b;border-radius:8px;padding:6px 8px}.ts span{display:block;font-size:.72em;color:#a8a8a8}.ts b{font-size:.95em}
@@ -67,7 +67,7 @@ details.big>summary{font-weight:700;color:var(--fg);padding:4px 0}
 .ref{display:inline-block;padding:0 6px;border-radius:6px;background:#2b2440;color:#c5b8ff;font-size:.74em;vertical-align:1px}
 #stale{display:none;margin:8px 0;padding:8px 10px;border-radius:8px;background:#3a1f1f;color:#ffb3b3;font-weight:700}
 </style></head><body><main>
-<nav class='mb'><a href='index.html'>🧭 운용</a><a href='perf.html'>📈 성과</a><a href='schedule.html'>🗓️ 일정</a><a href='research.html'>🔬 연구</a></nav><a class='ver' href='research.html#audit'>실행기 v0.5 · 백테스트 v0.5.3 · 통합 C09 조건부 통과 ›</a><h1>📘 Solidus 규칙</h1>
+<nav class='mb'><a href='index.html'>🧭 대시보드</a><a href='stocks.html'>📊 세부종목</a><a href='perf.html'>📈 성과</a><a href='schedule.html'>🗓️ 일정</a><a href='research.html'>🔬 연구</a></nav><a class='ver' href='research.html#audit'>실행기 v0.5 · 백테스트 v0.5.3 · 통합 C09 조건부 통과 ›</a><h1>📘 Solidus 규칙</h1>
 <div class="emb">🧪 연구판 · 모의 전용 · 실자본 적용 전 장기 백테스트·감사가 필요하다</div>
 <h2 id='terms'>📖 용어와 기준</h2><ul><li><b>I1</b> · 기본 배분 정책. 총자산의 10%는 K-GATE, 90%는 Tech10 묶음(안 A)이 맡는다. K-GATE 몫은 1월에만 10%로 다시 맞춘다.</li><li><b>K-GATE</b> · 한국주식 게이트. OECD 한국 경기선행지수(CLI) 3개월 변화가 0보다 크면 ON(315930 보유), 아니면 OFF(원화 현금). 총자산 10% · 매월 판정 · 다음 달 첫 거래일 적용 · 고점 대비 −45%면 중단.</li><li><b>Tech10 N3</b> · 미국 기술주 10종목(QTOP 상위) 묶음. 한 종목 15% 상한, 월 1회 판정, 모델 보유와 5% 넘게 벌어지면 10종목 전체를 목표로 되돌린다.</li><li><b>안 A</b> · Tech10 묶음 안 주식 총량 규칙. 주식 = min(80%, 16% ÷ σ), 나머지는 KRX 금·달러 RP 반반. 3%p 넘게 벗어나면 되돌린다.</li><li><b>σ</b> · Tech10 주식의 연환산 변동성. 20일·60일 값 중 큰 쪽을 쓴다. 클수록 안 A 가 주식을 줄인다.</li><li><b>KRX 금 웃돈(P3)</b> · KRX 금값이 국제 금값(원화 환산)보다 비싼 정도. 20일 평균이 과거 보정 범위(P3) 안이면 정상. 관찰용, 매매에 안 쓴다.</li><li><b>DATA GUARD</b> · 시세 점검. 장중 값 거부, 기준일 확인, 출처 간 차이 0.5% 초과는 경고만 하고 값은 고치지 않는다.</li><li><b>순액 환전</b> · 원화↔달러는 같은 날 사고팔 몫을 서로 상쇄한 차액만 바꾼다(환전 비용 0.15%는 이 차액에만).</li><li><b>CAGR · Sharpe · MDD</b> · 연평균 복리 수익률 · 위험 1단위당 초과수익 · 고점 대비 최대 낙폭. 셋 다 원화 세후로 보고 한 지표로 고르지 않는다.</li></ul><h2>🏛️ 구조</h2><ul>
 <li>L0 원장(원화 환산) · L1 상위 배분 · L2 하위 엔진(규칙 불변) · L3 실행(순액 환전).</li>
