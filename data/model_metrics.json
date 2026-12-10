@@ -261,7 +261,7 @@
   "proposal_as_of": "2026-12-09T22:45:00+09:00",
   "prices": "/mnt/project-files/solidus/runner/live/data_20261209T215859",
   "fx": [
-   "/mnt/attach/project-files/solidus/runner/data_ext/fx_usdkrw_bok_hist_v0.1.csv",
+   "/mnt/project-files/solidus/runner/data_ext/fx_usdkrw_bok_hist_v0.1.csv",
    "/mnt/project-files/solidus/runner/live/data_20261209T215859/fx_usdkrw_bok_v0.1.csv"
   ],
   "krx_gold": "/mnt/project-files/solidus/data_sources/out_krx_gold_2026-12-09/krx_gold_daily_20140324_20261209_v0.1.csv",
