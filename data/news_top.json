@@ -28,50 +28,50 @@
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "TSLA",
-   "score": 5.16,
+   "score": 5.1,
    "kind": "mna",
-   "why": "합병·인수 · mna 7 × TSLA 비중 5.2% ÷ 최대 종목 7.0% 0.74 × 확인 1.0 × 시각 있음 1.0"
+   "why": "합병·인수 · mna 7 × TSLA 비중 5.0% ÷ 최대 종목 6.8% 0.73 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.gurufocus.com/news/9245527/why-microsoft-msft-stock-is-up-today-ai-safety-push-price-target-raise",
    "target": "MSFT",
-   "score": 5.0,
+   "score": 4.95,
    "kind": "reg",
-   "why": "규제·입법 · reg 5 × MSFT 비중 7.0% ÷ 최대 종목 7.0% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "규제·입법 · reg 5 × MSFT 비중 6.7% ÷ 최대 종목 6.8% 0.99 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://journalarta.com/en/2026/12/07/palo-alto-networks-stock-hits-52-week-high/",
    "target": "PANW",
-   "score": 2.99,
+   "score": 2.98,
    "kind": "earnings",
-   "why": "실적 · earnings 8 × PANW 비중 2.6% ÷ 최대 종목 7.0% 0.37 × 확인 1.0 × 시각 있음 1.0"
+   "why": "실적 · earnings 8 × PANW 비중 2.5% ÷ 최대 종목 6.8% 0.37 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.gurufocus.com/news/9244698/amzn-initiated-by-stifel-at-buy-with-325-price-target",
    "target": "AMZN",
-   "score": 2.2,
+   "score": 2.25,
    "kind": "rating",
-   "why": "증권사 의견 · rating 3 × AMZN 비중 5.2% ÷ 최대 종목 7.0% 0.73 × 확인 1.0 × 시각 있음 1.0"
+   "why": "증권사 의견 · rating 3 × AMZN 비중 5.1% ÷ 최대 종목 6.8% 0.75 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297393",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
-   "why": "기타 · other 2 × KRX 금 비중 22.0% ÷ 최대 종목 7.0% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "기타 · other 2 × KRX 금 비중 22.4% ÷ 최대 종목 6.8% 1.00 × 확인 1.0 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
    "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more",
    "target": "AAPL",
-   "score": 1.95,
+   "score": 2.0,
    "kind": "outage"
   },
   {
    "url": "https://www.gurufocus.com/news/9244818/meta-initiated-buy-by-stifel-price-target-set-at-765",
    "target": "META",
-   "score": 1.95,
+   "score": 1.98,
    "kind": "rating"
   },
   {
@@ -83,24 +83,30 @@
   {
    "url": "https://www.gurufocus.com/news/9244716/googl-initiated-by-stifel-at-hold-price-target-set-at-185",
    "target": "GOOGL",
-   "score": 1.43,
+   "score": 1.46,
    "kind": "rating"
   },
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "CSCO",
-   "score": 1.3,
+   "score": 1.38,
    "kind": "index"
   },
   {
    "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/",
    "target": "CRWD",
-   "score": 1.09,
+   "score": 1.08,
    "kind": "short"
   },
   {
    "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243977",
    "target": "KRX 금",
+   "score": 1.0,
+   "kind": "price"
+  },
+  {
+   "url": "https://en.cryptonomist.ch/2026/12/08/apple-apple-stock-analysis-349-46/",
+   "target": "AAPL",
    "score": 1.0,
    "kind": "price"
   },
@@ -111,34 +117,28 @@
    "kind": "price"
   },
   {
-   "url": "https://en.cryptonomist.ch/2026/12/08/apple-apple-stock-analysis-349-46/",
-   "target": "AAPL",
-   "score": 0.97,
-   "kind": "price"
-  },
-  {
    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/",
    "target": "GOOGL",
-   "score": 0.95,
+   "score": 0.97,
    "kind": "price"
   },
   {
    "url": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/",
    "target": "PLTR",
-   "score": 0.4,
+   "score": 0.43,
    "kind": "price"
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
+   "target": "AMZN",
+   "score": 0.38,
+   "kind": "other"
   },
   {
    "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "PANW",
    "score": 0.37,
    "kind": "price"
-  },
-  {
-   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
-   "target": "AMZN",
-   "score": 0.37,
-   "kind": "other"
   },
   {
    "url": "https://unusualwhales.com/news/crowdstrike-stock-falls-biggest-drop-since-zscaler-deal-2026-12-07",
