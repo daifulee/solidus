@@ -1,0 +1,129 @@
+{
+ "as_of": "2026-12-09",
+ "window": [
+  "2026-12-09",
+  "2026-12-16"
+ ],
+ "total": 15,
+ "kept": 5,
+ "rules": "schedule_impact_rules_v0.1.json",
+ "items": [
+  {
+   "date": "2026-12-09",
+   "conf": "확정",
+   "who": "공통",
+   "text": "연준 금리 결정 14:00 ET (한국 12-10 04:00) · 0.25%p 인상 예상",
+   "kind": "fomc",
+   "score": 10.0,
+   "why": "미국 기준금리: 달러·Tech10·금 모두에 영향 · fomc 10 × 공통 1.00 × 확정 1.0"
+  },
+  {
+   "date": "2026-12-09",
+   "conf": "추정",
+   "who": "참고",
+   "text": "브로드컴·어도비 실적 (장 마감 뒤)",
+   "kind": "earnings",
+   "score": 3.2,
+   "why": "실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 추정 0.8"
+  },
+  {
+   "date": "2026-12-10",
+   "conf": "확정",
+   "who": "공통",
+   "text": "미국 11월 소비자물가 08:30 ET · 코스트코 실적",
+   "kind": "cpi",
+   "score": 9.0,
+   "why": "물가: 금리 경로를 바꿔 주식·환율·금에 영향 · cpi 9 × 공통 1.00 × 확정 1.0"
+  },
+  {
+   "date": "2026-12-11",
+   "conf": "추정",
+   "who": "공통",
+   "text": "임시 예산 만료, 합의 실패 시 12-12 셧다운",
+   "kind": "fiscal",
+   "score": 4.0,
+   "why": "재정 위험: 시장 전체 변동 · fiscal 5 × 공통 1.00 × 추정 0.8"
+  },
+  {
+   "date": "2026-12-14",
+   "conf": "추정",
+   "who": "참고",
+   "text": "오라클 실적",
+   "kind": "earnings",
+   "score": 3.2,
+   "why": "실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 추정 0.8"
+  }
+ ],
+ "dropped": [
+  {
+   "date": "2026-12-09",
+   "who": "Ⓒ CSCO",
+   "text": "Barclays 기술 콘퍼런스 CFO 대담 (11:05 PT)",
+   "kind": "conf",
+   "score": 0.87
+  },
+  {
+   "date": "2026-12-10",
+   "who": "참고",
+   "text": "젠슨 황 하원 정보위원회 출석",
+   "kind": "conf",
+   "score": 0.8
+  },
+  {
+   "date": "2026-12-10",
+   "who": "Ⓜ MSFT",
+   "text": "분기 배당 $0.98 지급",
+   "kind": "dividend",
+   "score": 0.5
+  },
+  {
+   "date": "2026-12-10",
+   "who": "Ⓣ TSLA",
+   "text": "마이애미 사이버캡 일반 탑승 시작",
+   "kind": "product",
+   "score": 1.77
+  },
+  {
+   "date": "2026-12-10",
+   "who": "Ⓖ GOOGL",
+   "text": "스마트 안경 출시",
+   "kind": "product",
+   "score": 1.43
+  },
+  {
+   "date": "2026-12-14",
+   "who": "Ⓜ META",
+   "text": "배당 $0.525 기준일",
+   "kind": "dividend",
+   "score": 0.65
+  },
+  {
+   "date": "2026-12-14",
+   "who": "Ⓖ GOOGL",
+   "text": "배당 $0.22 지급",
+   "kind": "dividend",
+   "score": 0.48
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Ⓣ TSLA",
+   "text": "유럽연합 FSD 승인 표결",
+   "kind": "reg",
+   "score": 2.36
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Ⓒ CSCO",
+   "text": "연례 주주총회 (온라인)",
+   "kind": "meeting",
+   "score": 0.22
+  },
+  {
+   "date": "2026-12-15",
+   "who": "공통",
+   "text": "Anthropic 보호예수 해제",
+   "kind": "lockup",
+   "score": 1.5
+  }
+ ]
+}
