@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-10",
- "total": 25,
- "kept": 9,
+ "total": 24,
+ "kept": 8,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -20,13 +20,6 @@
   },
   {
    "url": "https://www.snmnews.com/news/articleView.html?idxno=578533",
-   "target": "경제",
-   "score": 6.0,
-   "kind": "fx",
-   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://etoday.co.kr/news/view/2656584",
    "target": "경제",
    "score": 6.0,
    "kind": "fx",
