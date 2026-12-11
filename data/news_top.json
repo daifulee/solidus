@@ -1,120 +1,83 @@
 {
- "as_of": "2026-12-10",
- "total": 24,
- "kept": 8,
+ "as_of": "2026-12-11",
+ "total": 20,
+ "kept": 7,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/",
+   "url": "https://www.etoday.co.kr/news/view/2659488",
    "target": "경제",
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16294704",
+   "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP",
    "target": "경제",
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.snmnews.com/news/articleView.html?idxno=578533",
+   "url": "https://aktiencheck.de/artikel/apple-aktie-nasdaq100-verlierer-am-morgen-2026-12-09",
+   "target": "AAPL",
+   "score": 10.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.5% ÷ 최대 종목 6.5% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
    "target": "경제",
-   "score": 6.0,
-   "kind": "fx",
-   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "score": 9.0,
+   "kind": "macro",
+   "why": "물가·고용 지표 · macro 9 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "TSLA",
-   "score": 5.1,
+   "score": 5.24,
    "kind": "mna",
-   "why": "합병·인수 · mna 7 × TSLA 비중 5.0% ÷ 최대 종목 6.8% 0.73 × 확인 1.0 × 시각 있음 1.0"
+   "why": "합병·인수 · mna 7 × TSLA 비중 4.9% ÷ 최대 종목 6.5% 0.75 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.gurufocus.com/news/9245527/why-microsoft-msft-stock-is-up-today-ai-safety-push-price-target-raise",
-   "target": "MSFT",
-   "score": 4.95,
-   "kind": "reg",
-   "why": "규제·입법 · reg 5 × MSFT 비중 6.7% ÷ 최대 종목 6.8% 0.99 × 확인 1.0 × 시각 있음 1.0"
+   "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+   "target": "KRX 금",
+   "score": 5.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.4% ÷ 최대 종목 6.5% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
-   "url": "https://journalarta.com/en/2026/12/07/palo-alto-networks-stock-hits-52-week-high/",
-   "target": "PANW",
-   "score": 2.98,
-   "kind": "earnings",
-   "why": "실적 · earnings 8 × PANW 비중 2.5% ÷ 최대 종목 6.8% 0.37 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.gurufocus.com/news/9244698/amzn-initiated-by-stifel-at-buy-with-325-price-target",
+   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
    "target": "AMZN",
    "score": 2.25,
    "kind": "rating",
-   "why": "증권사 의견 · rating 3 × AMZN 비중 5.1% ÷ 최대 종목 6.8% 0.75 × 확인 1.0 × 시각 있음 1.0"
+   "why": "증권사 의견 · rating 3 × AMZN 비중 4.9% ÷ 최대 종목 6.5% 0.75 × 확인 1.0 × 시각 있음 1.0"
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
+   "target": "META",
+   "score": 2.04,
+   "kind": "index"
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297393",
    "target": "KRX 금",
    "score": 2.0,
-   "kind": "other",
-   "why": "기타 · other 2 × KRX 금 비중 22.4% ÷ 최대 종목 6.8% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  }
- ],
- "dropped": [
-  {
-   "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more",
-   "target": "AAPL",
-   "score": 2.0,
-   "kind": "outage"
+   "kind": "other"
   },
   {
-   "url": "https://www.gurufocus.com/news/9244818/meta-initiated-buy-by-stifel-price-target-set-at-765",
-   "target": "META",
-   "score": 1.98,
-   "kind": "rating"
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/",
+   "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "PANW",
-   "score": 1.49,
+   "score": 1.48,
    "kind": "short"
   },
   {
-   "url": "https://www.gurufocus.com/news/9244716/googl-initiated-by-stifel-at-hold-price-target-set-at-185",
-   "target": "GOOGL",
-   "score": 1.46,
-   "kind": "rating"
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
-   "target": "CSCO",
-   "score": 1.38,
-   "kind": "index"
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/08/big-short-investor-michael-burry-is-betting-against-the-year-s-hottest-cybersecurity-stocks-should-you-sell/",
+   "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "CRWD",
-   "score": 1.08,
+   "score": 1.06,
    "kind": "short"
-  },
-  {
-   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243977",
-   "target": "KRX 금",
-   "score": 1.0,
-   "kind": "price"
-  },
-  {
-   "url": "https://en.cryptonomist.ch/2026/12/08/apple-apple-stock-analysis-349-46/",
-   "target": "AAPL",
-   "score": 1.0,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295159",
-   "target": "KRX 금",
-   "score": 1.0,
-   "kind": "price"
   },
   {
    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/",
@@ -123,37 +86,49 @@
    "kind": "price"
   },
   {
-   "url": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/",
-   "target": "PLTR",
-   "score": 0.43,
+   "url": "https://fool.com/investing/2026/12/08/why-crowdstrike-stock-rallied-on-tuesday",
+   "target": "CRWD",
+   "score": 0.79,
+   "kind": "rating"
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tesla-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
+   "target": "TSLA",
+   "score": 0.75,
    "kind": "price"
   },
   {
-   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
-   "target": "AMZN",
-   "score": 0.38,
+   "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+   "target": "MSFT",
+   "score": 0.49,
+   "kind": "price"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
+   "target": "CSCO",
+   "score": 0.46,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209",
+   "target": "CSCO",
+   "score": 0.46,
    "kind": "other"
   },
   {
-   "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
-   "target": "PANW",
-   "score": 0.37,
+   "url": "https://www.heygotrade.com/en/news/palantir-pltr-stock-news-december-9-2026/",
+   "target": "PLTR",
+   "score": 0.42,
    "kind": "price"
   },
   {
-   "url": "https://unusualwhales.com/news/crowdstrike-stock-falls-biggest-drop-since-zscaler-deal-2026-12-07",
-   "target": "CRWD",
-   "score": 0.27,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.mt.co.kr/stock/2026/12/09/2026120915511056128",
+   "url": "https://www.fnnews.com/news/202612110018211568",
    "target": "315930",
    "score": 0.0,
-   "kind": "index"
+   "kind": "policy"
   },
   {
-   "url": "https://kbthink.com/investment/today-pick/2612/261207-2.html",
+   "url": "https://www.etoday.co.kr/news/view/2659478",
    "target": "315930",
    "score": 0.0,
    "kind": "index"
