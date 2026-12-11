@@ -1,9 +1,16 @@
 {
- "as_of": "2026-12-11",
- "total": 20,
- "kept": 7,
+ "as_of": "2026-12-12",
+ "total": 24,
+ "kept": 8,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
+  {
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+   "target": "경제",
+   "score": 10.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
   {
    "url": "https://www.etoday.co.kr/news/view/2659488",
    "target": "경제",
@@ -23,7 +30,7 @@
    "target": "AAPL",
    "score": 10.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.5% ÷ 최대 종목 6.5% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
@@ -35,30 +42,30 @@
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "TSLA",
-   "score": 5.24,
+   "score": 5.3,
    "kind": "mna",
-   "why": "합병·인수 · mna 7 × TSLA 비중 4.9% ÷ 최대 종목 6.5% 0.75 × 확인 1.0 × 시각 있음 1.0"
+   "why": "합병·인수 · mna 7 × TSLA 비중 4.9% ÷ 최대 종목 6.4% 0.76 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
    "target": "KRX 금",
    "score": 5.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.4% ÷ 최대 종목 6.5% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
    "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
    "target": "AMZN",
-   "score": 2.25,
+   "score": 2.29,
    "kind": "rating",
-   "why": "증권사 의견 · rating 3 × AMZN 비중 4.9% ÷ 최대 종목 6.5% 0.75 × 확인 1.0 × 시각 있음 1.0"
+   "why": "증권사 의견 · rating 3 × AMZN 비중 4.9% ÷ 최대 종목 6.4% 0.76 × 확인 1.0 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
    "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
    "target": "META",
-   "score": 2.04,
+   "score": 2.18,
    "kind": "index"
   },
   {
@@ -70,19 +77,31 @@
   {
    "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "PANW",
-   "score": 1.48,
+   "score": 1.5,
    "kind": "short"
+  },
+  {
+   "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/",
+   "target": "META",
+   "score": 1.45,
+   "kind": "other"
   },
   {
    "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "CRWD",
-   "score": 1.06,
+   "score": 1.05,
    "kind": "short"
+  },
+  {
+   "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/",
+   "target": "KRX 금",
+   "score": 1.0,
+   "kind": "price"
   },
   {
    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/",
    "target": "GOOGL",
-   "score": 0.97,
+   "score": 0.96,
    "kind": "price"
   },
   {
@@ -94,7 +113,7 @@
   {
    "url": "https://aktiencheck.de/artikel/tesla-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
    "target": "TSLA",
-   "score": 0.75,
+   "score": 0.76,
    "kind": "price"
   },
   {
@@ -106,13 +125,13 @@
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "CSCO",
-   "score": 0.46,
+   "score": 0.47,
    "kind": "price"
   },
   {
    "url": "https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209",
    "target": "CSCO",
-   "score": 0.46,
+   "score": 0.47,
    "kind": "other"
   },
   {
@@ -120,6 +139,12 @@
    "target": "PLTR",
    "score": 0.42,
    "kind": "price"
+  },
+  {
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0027",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "index"
   },
   {
    "url": "https://www.fnnews.com/news/202612110018211568",
