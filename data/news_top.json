@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-12",
- "total": 24,
- "kept": 8,
+ "as_of": "2026-12-13",
+ "total": 26,
+ "kept": 9,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -40,6 +40,13 @@
    "why": "물가·고용 지표 · macro 9 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
+   "url": "https://www.etoday.co.kr/news/view/2659961",
+   "target": "경제",
+   "score": 8.0,
+   "kind": "earnings",
+   "why": "실적 · earnings 8 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "TSLA",
    "score": 5.3,
@@ -72,6 +79,12 @@
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297393",
    "target": "KRX 금",
    "score": 2.0,
+   "kind": "other"
+  },
+  {
+   "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
+   "target": "TSLA",
+   "score": 1.52,
    "kind": "other"
   },
   {
