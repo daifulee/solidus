@@ -1,69 +1,55 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "window": [
-  "2026-12-14",
-  "2026-12-21"
+  "2026-12-15",
+  "2026-12-22"
  ],
- "total": 9,
+ "total": 8,
  "kept": 3,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "conf": "미확인",
-   "who": "참고",
-   "text": "오라클 실적",
-   "kind": "earnings",
-   "score": 2.0,
-   "why": "실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 미확인 0.5"
+   "who": "공통",
+   "text": "11월 생산자물가(PPI)",
+   "kind": "pce",
+   "score": 3.0,
+   "why": "보조 물가·성장 지표 · pce 6 × 공통 1.00 × 미확인 0.5"
   },
   {
    "date": "2026-12-15",
    "conf": "추정",
    "who": "Ⓣ TSLA",
-   "text": "유럽연합 FSD 승인 표결",
+   "text": "유럽연합 FSD 승인 표결 (TCMV)",
    "kind": "reg",
-   "score": 2.42,
-   "why": "규제 결정 · reg 4 × TSLA 비중 4.9% ÷ 최대 6.4% 0.76 × 추정 0.8"
+   "score": 2.56,
+   "why": "규제 결정 · reg 4 × TSLA 비중 5.1% ÷ 최대 6.3% 0.80 × 추정 0.8"
   },
   {
-   "date": "2026-12-17",
-   "conf": "미확인",
-   "who": "참고",
-   "text": "마이크론 실적 (장 마감 뒤)",
-   "kind": "earnings",
-   "score": 2.0,
-   "why": "실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 미확인 0.5"
+   "date": "2026-12-15",
+   "conf": "추정",
+   "who": "공통",
+   "text": "Anthropic 보호예수 해제 (3억 주 이상)",
+   "kind": "lockup",
+   "score": 2.4,
+   "why": "물량 출회 · lockup 3 × 공통 1.00 × 추정 0.8"
   }
  ],
  "dropped": [
-  {
-   "date": "2026-12-14",
-   "who": "Ⓜ META",
-   "text": "배당 $0.525 기준일",
-   "kind": "dividend",
-   "score": 0.36
-  },
-  {
-   "date": "2026-12-14",
-   "who": "Ⓖ GOOGL",
-   "text": "배당 $0.22 지급",
-   "kind": "dividend",
-   "score": 0.48
-  },
   {
    "date": "2026-12-15",
    "who": "Ⓒ CSCO",
    "text": "연례 주주총회 (온라인)",
    "kind": "meeting",
-   "score": 0.23
+   "score": 0.24
   },
   {
-   "date": "2026-12-15",
-   "who": "공통",
-   "text": "Anthropic 보호예수 해제",
-   "kind": "lockup",
-   "score": 1.5
+   "date": "2026-12-17",
+   "who": "참고",
+   "text": "마이크론 실적 (장 마감 뒤)",
+   "kind": "earnings",
+   "score": 2.0
   },
   {
    "date": "2026-12-18",
@@ -77,7 +63,14 @@
    "who": "Ⓐ AMZN",
    "text": "카이퍼 위성 발사 예정",
    "kind": "other",
-   "score": 0.76
+   "score": 0.78
+  },
+  {
+   "date": "2026-12-22",
+   "who": "Ⓜ META",
+   "text": "배당 지급",
+   "kind": "dividend",
+   "score": 0.35
   }
  ]
 }

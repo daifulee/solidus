@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-14",
- "total": 28,
- "kept": 10,
+ "as_of": "2026-12-15",
+ "total": 31,
+ "kept": 11,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -30,7 +30,14 @@
    "target": "AAPL",
    "score": 10.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.3% ÷ 최대 종목 6.3% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/",
+   "target": "GOOGL",
+   "score": 9.73,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × GOOGL 비중 6.2% ÷ 최대 종목 6.3% 0.97 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
@@ -56,30 +63,36 @@
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "TSLA",
-   "score": 5.3,
+   "score": 5.61,
    "kind": "mna",
-   "why": "합병·인수 · mna 7 × TSLA 비중 4.9% ÷ 최대 종목 6.4% 0.76 × 확인 1.0 × 시각 있음 1.0"
+   "why": "합병·인수 · mna 7 × TSLA 비중 5.1% ÷ 최대 종목 6.3% 0.80 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
    "target": "KRX 금",
    "score": 5.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.5% ÷ 최대 종목 6.3% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
-   "target": "AMZN",
-   "score": 2.29,
-   "kind": "rating",
-   "why": "증권사 의견 · rating 3 × AMZN 비중 4.9% ÷ 최대 종목 6.4% 0.76 × 확인 1.0 × 시각 있음 1.0"
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086942",
+   "target": "경제",
+   "score": 3.0,
+   "kind": "index",
+   "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
+   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/",
+   "target": "AMZN",
+   "score": 2.34,
+   "kind": "rating"
+  },
+  {
    "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/",
    "target": "META",
-   "score": 2.18,
+   "score": 2.13,
    "kind": "index"
   },
   {
@@ -91,19 +104,19 @@
   {
    "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
    "target": "TSLA",
-   "score": 1.52,
+   "score": 1.6,
    "kind": "other"
   },
   {
    "url": "https://en.sedaily.com/market/2026/12/09/security-quantum-encryption-stocks-soar-as-overheating",
    "target": "PANW",
-   "score": 1.5,
+   "score": 1.49,
    "kind": "short"
   },
   {
    "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/",
    "target": "META",
-   "score": 1.45,
+   "score": 1.42,
    "kind": "other"
   },
   {
@@ -125,9 +138,9 @@
    "kind": "price"
   },
   {
-   "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/",
-   "target": "GOOGL",
-   "score": 0.96,
+   "url": "https://aktiencheck.de/artikel/tesla-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
+   "target": "TSLA",
+   "score": 0.8,
    "kind": "price"
   },
   {
@@ -137,10 +150,10 @@
    "kind": "rating"
   },
   {
-   "url": "https://aktiencheck.de/artikel/tesla-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
-   "target": "TSLA",
-   "score": 0.76,
-   "kind": "price"
+   "url": "https://www.thekorean.today/63342",
+   "target": "KRX 금",
+   "score": 0.5,
+   "kind": "other"
   },
   {
    "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
@@ -151,13 +164,13 @@
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-8-173012409.html",
    "target": "CSCO",
-   "score": 0.47,
+   "score": 0.48,
    "kind": "price"
   },
   {
    "url": "https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209",
    "target": "CSCO",
-   "score": 0.47,
+   "score": 0.48,
    "kind": "other"
   },
   {
@@ -165,6 +178,12 @@
    "target": "PLTR",
    "score": 0.42,
    "kind": "price"
+  },
+  {
+   "url": "https://cbci.co.kr/news/articleView.html?idxno=636149",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "index"
   },
   {
    "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0027",
