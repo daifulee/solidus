@@ -1,0 +1,127 @@
+{
+ "version": "regime_extra_v0.1",
+ "date": "2026-12-16",
+ "info_only": true,
+ "note": "SOL-REGIME01 v0.9 산출물 그대로 · 정보용 · 비중에 안 씀 · 중요도는 결과를 본 뒤 등록(오염)",
+ "importance": [
+  {
+   "rank": 1,
+   "key": "I",
+   "name": "물가",
+   "bss_common": 0.03329
+  },
+  {
+   "rank": 2,
+   "key": "Q",
+   "name": "가격 국면 Q",
+   "bss_common": 0.02042
+  },
+  {
+   "rank": 3,
+   "key": "cycle",
+   "name": "경기 위치",
+   "bss_common": 0.01931
+  },
+  {
+   "rank": 4,
+   "key": "RS",
+   "name": "금리 충격 RS",
+   "bss_common": 0.01887
+  },
+  {
+   "rank": 5,
+   "key": "MOM",
+   "name": "모멘텀",
+   "bss_common": 0.01612
+  },
+  {
+   "rank": 6,
+   "key": "GRSD",
+   "name": "G·O·S·D",
+   "bss_common": -0.00018
+  },
+  {
+   "rank": 7,
+   "key": "MF",
+   "name": "시장 금융여건 MF",
+   "bss_common": -0.00214
+  },
+  {
+   "rank": 8,
+   "key": "SE",
+   "name": "심리 SE",
+   "bss_common": -0.00684
+  },
+  {
+   "rank": 9,
+   "key": "LQ",
+   "name": "유동성 LQ",
+   "bss_common": -0.02404
+  },
+  {
+   "rank": 10,
+   "key": "G",
+   "name": "성장",
+   "bss_common": -0.0243
+  }
+ ],
+ "cycle": {
+  "month": "2026-12",
+  "us": {
+   "phase": "고조",
+   "L": 0.92861,
+   "Delta3": 0.13456,
+   "cli_obs_month": "2026-10",
+   "source": "final_lag2",
+   "slowing_months": 8
+  },
+  "kr": {
+   "month": "2026-12",
+   "phase": "후퇴",
+   "L": 1.58719,
+   "Delta3": -0.7823
+  }
+ },
+ "rs": {
+  "provisional": {
+   "month": "2026-12",
+   "RS": 0.27491,
+   "real_rate": 2.78,
+   "d6_real_rate": 0.58
+  },
+  "confirmed": {
+   "month": "2026-11",
+   "RS": 0.65129,
+   "real_rate": 2.78,
+   "d6_real_rate": 0.71
+  },
+  "reading": "높을수록 다음 3개월 시장 초과수익에 불리(관찰 확인, 채택 아님, 1표준편차당 −2.1%p)"
+ },
+ "mom": {
+  "month": "2026-11",
+  "cell": "up",
+  "def": "시장 총수익 12-1개월(직전 11개월 누적, 한 달 건너뜀) 부호"
+ },
+ "age_months": {
+  "cycle": 0,
+  "rs": 0
+ },
+ "sources": {
+  "importance": {
+   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/importance_ranking_v0.9.7.csv",
+   "sha256": "7cab8111af0adc88e2bc98466fa95517c9a16bf598c1b87eb2e8b273085565b7"
+  },
+  "cycle": {
+   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/cycle_phase_monthly_v0.9.7.csv",
+   "sha256": "e4447fd1119d99a1c904f812fc1af8c0e86eaf74b30d05696efcafded0bc0c88"
+  },
+  "rs": {
+   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/dirprob/out/rs_monthly_v0.9.3.csv",
+   "sha256": "1abb32922d5f8c850d3099c0412dd935cd7ead038390a1bad8de3e3f0536e298"
+  },
+  "current": {
+   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/cycle_current_v0.9.7.csv",
+   "sha256": "364e24663ec04d323b50cbf4a674fb875515f65252fdee9d15403dd9a03d1547"
+  }
+ }
+}
