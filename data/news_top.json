@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-16",
- "total": 30,
+ "total": 29,
  "kept": 10,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
@@ -24,13 +24,6 @@
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://aktiencheck.de/artikel/apple-aktie-nasdaq100-verlierer-am-morgen-2026-12-09",
-   "target": "AAPL",
-   "score": 10.0,
-   "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.3% ÷ 최대 종목 6.3% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/",
@@ -73,15 +66,16 @@
    "score": 3.0,
    "kind": "index",
    "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  }
- ],
- "dropped": [
+  },
   {
    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086942",
    "target": "경제",
    "score": 3.0,
-   "kind": "index"
-  },
+   "kind": "index",
+   "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  }
+ ],
+ "dropped": [
   {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "KRX 금",

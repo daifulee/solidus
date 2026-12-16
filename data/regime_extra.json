@@ -1,5 +1,6 @@
 {
- "version": "regime_extra_v0.1",
+ "version": "regime_extra_v0.2",
+ "fallback": [],
  "date": "2026-12-16",
  "info_only": true,
  "note": "SOL-REGIME01 v0.9 산출물 그대로 · 정보용 · 비중에 안 씀 · 중요도는 결과를 본 뒤 등록(오염)",
@@ -85,7 +86,7 @@
  "rs": {
   "provisional": {
    "month": "2026-12",
-   "RS": 0.27491,
+   "RS": 0.27659,
    "real_rate": 2.78,
    "d6_real_rate": 0.58
   },
@@ -100,7 +101,8 @@
  "mom": {
   "month": "2026-11",
   "cell": "up",
-  "def": "시장 총수익 12-1개월(직전 11개월 누적, 한 달 건너뜀) 부호"
+  "def": "시장 총수익 12-1개월(직전 11개월 누적, 한 달 건너뜀) 부호",
+  "proxy": false
  },
  "age_months": {
   "cycle": 0,
@@ -108,20 +110,24 @@
  },
  "sources": {
   "importance": {
-   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/importance_ranking_v0.9.7.csv",
+   "path": "/mnt/attach/project-files/solidus/runner/regime/v09_out/importance_ranking_v0.9.7.csv",
    "sha256": "7cab8111af0adc88e2bc98466fa95517c9a16bf598c1b87eb2e8b273085565b7"
   },
   "cycle": {
-   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/cycle_phase_monthly_v0.9.7.csv",
+   "path": "/mnt/attach/project-files/solidus/runner/regime/v09_out/cycle_phase_monthly_v0.9.7.csv",
    "sha256": "e4447fd1119d99a1c904f812fc1af8c0e86eaf74b30d05696efcafded0bc0c88"
   },
   "rs": {
-   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/dirprob/out/rs_monthly_v0.9.3.csv",
-   "sha256": "1abb32922d5f8c850d3099c0412dd935cd7ead038390a1bad8de3e3f0536e298"
+   "path": "/mnt/attach/project-files/solidus/runner/regime/v09_out/rs_monthly_v0.9.3.csv",
+   "sha256": "15c3510f35a5390a5dab6d319198b2b7cd0d891b9f976ef3a4fabdd63be4fc41"
   },
   "current": {
-   "path": "/mnt/project-files/solidus/sol_regime01/v0.9/cycle/out/cycle_current_v0.9.7.csv",
+   "path": "/mnt/attach/project-files/solidus/runner/regime/v09_out/cycle_current_v0.9.7.csv",
    "sha256": "364e24663ec04d323b50cbf4a674fb875515f65252fdee9d15403dd9a03d1547"
+  },
+  "site": {
+   "path": "/mnt/attach/project-files/solidus/runner/regime/v09_out/regime_v09_site_v0.1.json",
+   "sha256": "39394b59e1a63efb19784cb187ed44e8d87329cd465fa3156c0253da6b3941e1"
   }
  }
 }
