@@ -30,18 +30,18 @@
      ""
     ],
     [
-     94347,
+     94481,
      "",
      "<p class='meta' data-usline='1'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p><h2 id='mkt'>💱 시장 환경 · 환율 · 공포탐욕지수 FGI <span class='ref'>참고용 · 매매 신호 아님 · 비중 계산에 안 씀</span></h2><details class='mf'><summary>환율·FGI 각주(두 환율 · 구간 판정 · 기본 집행 · 검증 상태 · 자료)</summary><div class='fn' data-fxfn='1' style='font-size:12.5px'><p class='fx2'><b>환전 참고 환율</b>(FX-GATE · 2026-12-16 매매기준율) <b>1,335.7</b> · <b>원장 평가 환율</b>(C13 · 2026-12-16 매매기준율) <b>1,335.70</b> — 기준일이 달라 하나로 합치지 않는다</p><p class='meta'>관측 12-16 · 공개 미확인(공표 시각 미기록) · 수집 12-17 08:36 · 지연 1영업일 · 출처 ECOS 매매기준율 <span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span><span class='tg' style='background:#132c4a;color:#8cc4ff'>계산</span><span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> · <b>환율(FX-GATE v1.0.3)</b></p><p>※ 구간 판정 <b>확인됨</b>(60·200일선 중 하나라도 120일선과 같은 쪽) · 환율·이동평균선·적합 여부는 위 그래프 값</p><p>※ 기본 집행: <b>리밸런싱 환전은 1회 전액, 목돈 이동만 같은 기한 안 3회 균등 분할 — Commander 결정, 2026-12-10부터 적용. 근거 SOL-17 모의: 1회 전액이 3회 균등보다 연 +0.12%p, 제출 순자산 기준 성과 재산출 일치(90% 구간 −0.023~+0.260%p, 0 포함)</b></p><p>※ 다음 리밸런싱 순환전(예시 보유 기준, 오늘 한다면): 달러 → 원화(달러 매도) 2.7%(총자산 대비) · 참고 구간상 부적합 · 비용 0.15%</p><p>※ 검증 상태: 참고 · 예측력 미입증 (SOL-17 ±2% 시점 규칙 기각, 인계 분할 연구 구간 모두 0 포함) · 방향 전망 <b>미확정</b> · 유리 구간 60% 선집행 = 연구 후보(검증 전, 기본값 아님)</p><p>※ 120일선 ±2% 띠(1,363.4~1,419.0) · 60·200일선 중 하나라도 같은 쪽이면 '확인됨' · 5·10·20일선은 참고만 · 숫자는 FX-GATE 엔진 공개 출력 그대로 · 실제 환전 경로 없음 · 비중 계산에 안 씀</p><p class='meta'>관측 12-15 · 공개 미국 장 마감 뒤(CNN) · 수집 예약 실행 시 · 지연 0 (최신 가능값) · 출처 fgi-lane 저장소 <span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span><span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> · <b>공포탐욕지수</b></p><p>※ 자료 fgi-lane(완결 세션 값) · 12-15 마감 22.1, 전일 25.8 · 진입 24 · 청산 68 · 비중 계산에 안 씀</p></div></details>"
     ],
     [
-     95959,
+     96093,
      "<a href='stocks.html'>📊 세부종목</a>",
      "<a href='stocks.html'>📊 세부종목(12종목)</a>"
     ]
    ],
-   "sha256_old": "c68ae30f00becae4ee7a68b51364c119566ef5ef77d06fba5da01fa4d595f604",
-   "sha256_new": "d73bc7924eb232218fa04b5842e5023184ded14b474a01d529343508e6078cc1"
+   "sha256_old": "6c9820b8485a6bfe31215bc50d048baa470139424739ffb8337b04308671a870",
+   "sha256_new": "519d33d0c3135fefc5eb937f4c8eff64448174cd113f595ba84ef13b82510a83"
   }
  }
 }

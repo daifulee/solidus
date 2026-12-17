@@ -25,28 +25,28 @@
   "index.html": {
    "edits": [
     [
-     222542,
+     222627,
      "",
      "<li data-score='0.79' data-kind='other'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-19</b> Ⓐ AMZN 카이퍼 위성 발사 예정 · Yahoo <span class='mlab' title='그 밖의 일정 · other 2 × AMZN 비중 5.0% ÷ 최대 6.4% 0.79 × 미확인 0.5'>영향 0.8</span></li>"
     ],
     [
-     222547,
+     222632,
      "<p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p>",
      ""
     ],
     [
-     226494,
+     226123,
      "",
      "<li data-nscore='5.00' data-nkind='policy' data-url='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/'><p><span class='mlab' title='통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0'>영향 5.0</span> 🇺🇸 AAPL · <b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li>"
     ],
     [
-     229248,
+     228877,
      "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p>",
      ""
     ]
    ],
-   "sha256_old": "92e7cfb55427177b6f3e4ca11f3ca11652762b81739689e9582ad650026c58e0",
-   "sha256_new": "03c076d78e54f1513f4fbf8c0f91705306d9208324926824c9d982605b79b921"
+   "sha256_old": "e9b2d01a3e6d6050b2a9857539fee59ab05cb0d3a5d0821a7603e397431a78bc",
+   "sha256_new": "21d66b973c1f81e7af88975d232bf1f76c2e55f498adff3d5ea6bafe78b253a3"
   },
   "schedule.html": {
    "edits": [
@@ -91,8 +91,8 @@
      ""
     ]
    ],
-   "sha256_old": "88dbd5d88f0c3081773e37004e3526a5d1de8825222fd2ffa69e042fae5359e7",
-   "sha256_new": "3f54296b2d5ac1c31ab52bb345d9073b827d26e07667cd0290160e562dd9f2d6"
+   "sha256_old": "232a18ea5f2acb6d8932b06cb3995d64fc1c57ef6ac44d07a18e3a65a196c6cb",
+   "sha256_new": "9bbf8575691280d80ffb3540aa5c8383587a9d88937fedf2675b32b365084787"
   },
   "market.html": {
    "edits": [
@@ -147,8 +147,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "8b04cee9d18999978b75a9b49650d7d207b161795ca1315156d26e841de328c8",
-   "sha256_new": "9a7c936c51d23fcf68d64475ecd3d603bb80227d49ddebff2f165b2ea9461e2b"
+   "sha256_old": "ad89baa685fd39f3779d8a5bf626b417b25d82a30f52fd3d86aa1ce3a83696a8",
+   "sha256_new": "d85e30c530ec2f11abcfe7921a177a913e20d1ae8a7cf1af1b4db198b99e4e96"
   }
  },
  "decisions": [

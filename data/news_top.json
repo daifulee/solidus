@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-17",
- "total": 26,
- "kept": 9,
+ "total": 24,
+ "kept": 8,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -10,13 +10,6 @@
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
-   "target": "경제",
-   "score": 9.0,
-   "kind": "macro",
-   "why": "물가·고용 지표 · macro 9 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.etoday.co.kr/news/view/2659961",
@@ -164,12 +157,6 @@
    "target": "315930",
    "score": 0.0,
    "kind": "index"
-  },
-  {
-   "url": "https://www.fnnews.com/news/202612110018211568",
-   "target": "315930",
-   "score": 0.0,
-   "kind": "policy"
   }
  ]
 }
