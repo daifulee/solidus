@@ -1,0 +1,27 @@
+{
+ "version": "footer_v0.1",
+ "generator": "0.9.7.22",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     96004,
+     "시스템 상태 색: ",
+     ""
+    ],
+    [
+     96121,
+     "",
+     "<p class='meta'>버전·감사 상태(통합 C09 조건부 통과·운용판 미승인)는 맨 위 버전 줄 한 곳에만 적는다</p>"
+    ],
+    [
+     96121,
+     "<p class='meta' data-more='1' style='margin:10px 0 2px'>더 보기(위 메뉴에 없는 쪽)</p><div class='sub'><a href='method.html'>📏 규칙·용어</a><a href='market.html'>🛰️ 시세 점검·출처</a><a href='archive.html'>📚 지난 브리핑</a></div>",
+     "<div class='sub'><a href='stocks.html'>📊 세부종목</a><a href='market.html'>🌐 시장 상세</a><a href='market.html#news'>📰 뉴스·리포트</a><a href='method.html'>📏 규칙·용어</a><a href='archive.html'>📚 지난 브리핑</a></div>"
+    ]
+   ],
+   "sha256_old": "0692be99a8cf7d80042bfc3e41aa5dd3528d46358991352a6de932a8f8e4ac55",
+   "sha256_new": "b700fb9771608e1185771786bcc8820625eb4bcb93588d4d592d0ee65f3423f3"
+  }
+ }
+}
