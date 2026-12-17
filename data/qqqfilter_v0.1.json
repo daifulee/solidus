@@ -45,8 +45,8 @@
      ""
     ]
    ],
-   "sha256_old": "f4f9afb6095770d93fba45376c4c24e028ca90fbe65b01f59947b0327a3f7a14",
-   "sha256_new": "f16a3f13e55db3ad22e247215876e13efc29ae7b510d5f1eddfb9681653e1ebc"
+   "sha256_old": "d6911ace9d1563537810ca41c4b680dd98ee75fc9ca4c33c76e7e08899e6ab91",
+   "sha256_new": "f3ac5f70f9795da74f5bcb74de5bb914ddf10acf3665c80144040750ed941cbd"
   },
   "schedule.html": {
    "edits": [
@@ -91,8 +91,8 @@
      ""
     ]
    ],
-   "sha256_old": "d018037aecd03ba7367f315ae5e0aa4d1bf1617182fbdff462037e60d51571d5",
-   "sha256_new": "9103f37c887ebf55d737b343b7d9078dbff2bcd0a13c9d7a8a60a9e6ec9092e5"
+   "sha256_old": "04b80a7c4e19fcbc26768618f5af856b94e8446ed942acc43f1553f2a7952e79",
+   "sha256_new": "38ecec4a8cbff48e1da74c5718434ac0a72c6ac9f584734c2eb26743fe4361ba"
   },
   "market.html": {
    "edits": [
@@ -109,7 +109,7 @@
     [
      34846,
      "",
-     "<h3>🇺🇸 MSFT</h3><ul><li><p>🆕 <b>12-16 17:47</b> · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small style='color:#a8a8a8'>— Motley Fool</small></p></li></ul>\n"
+     "<h3>🇺🇸 MSFT <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 17:47</b> · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small style='color:#a8a8a8'>— Motley Fool</small></p></li></ul>\n"
     ],
     [
      34907,
@@ -147,8 +147,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "df0a96c2f6de08cb01ef4e062553796a6f2c5c4c4a8b027c5402dec6464bd6bc",
-   "sha256_new": "ce9cc5eeeaa0f15026da78fe41058f2884ee85500034a8bd8740f5b47a622614"
+   "sha256_old": "79958010912dfa13c5351349f594823bd868ffb450dd02bd81d2e3fb7a91aafe",
+   "sha256_new": "f137353609550ecdaa8c616d6b006ca94ddeb823c247bdf1289f59da7d1da29f"
   }
  },
  "decisions": [
@@ -322,7 +322,7 @@
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-16 17:47 · MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사) — Motley Fool",
+   "text": "12-16 17:47 · MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사) — Motley Fool",
    "page": "market.html",
    "list": "news7"
   },
