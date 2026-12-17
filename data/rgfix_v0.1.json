@@ -15,8 +15,8 @@
      "<h2>🧾 데이터 완결도"
     ]
    ],
-   "sha256_old": "296a7ff4140cd63de18bdfaa42bf105e9945e7976fa0e1f31ea7ab6a163f034f",
-   "sha256_new": "0077ec1da0dca69fa9ca2e00c020edce502989d23df08efb3a259ff8a993f4a7"
+   "sha256_old": "003e4f35547dc128c6681a54861f59c8e093b17b3644b2b08d04a20f22ab2960",
+   "sha256_new": "aad55bc44bd53a2acd946201caecb1fc535a7f74e248d0ce58a9a40dcd5afd0a"
   },
   "schedule.html": {
    "edits": [
@@ -31,13 +31,13 @@
      "전체 목록은 <a href='schedule.html'>일정</a> 쪽에 그대로 있다"
     ],
     [
-     42261,
+     41225,
      "자료별 상태는 <a href='index.html#complete'>🧾 완결도 표</a>(대시보드)",
      "자료별 상태는 🧾 완결도 표"
     ]
    ],
-   "sha256_old": "2494216d2358f779f412de81548a1db838362cb90f480e320517fd79282cd28e",
-   "sha256_new": "43d10c4a600379962b0810744da4e01afcc04224dbb214bac9fdcafde5a238f3"
+   "sha256_old": "da6b363a1112004b64c2f657ca5a8bb1350c75b764e2acdd814ec113ee8fa3e7",
+   "sha256_new": "bcb3c8bb0be261869d919930f3511fb43e9863296a6fb2b4e677905ad8fd9613"
   },
   "regime.html": {
    "edits": [

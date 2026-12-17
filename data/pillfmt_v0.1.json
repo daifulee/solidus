@@ -1,0 +1,27 @@
+{
+ "version": "pillfmt_v0.1",
+ "generator": "0.9.7.15",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     29069,
+     "<span class='cp on' data-cur='44.4' data-tgt='45.9'>QQQ 비중 44.4% <small>목표 45.9% (−1.5%p)</small></span>",
+     "<span class='cp dn'>QQQ ▼ −1.5%p <small>(목표 45.9%)</small></span>"
+    ],
+    [
+     29173,
+     "<span class='cp dn' data-cur='22.8' data-tgt='22.0'>달러 RP 비중 22.8% <small>목표 22.0% (+0.8%p)</small></span>",
+     "<span class='cp on'>달러 RP ▲ +0.8%p <small>(목표 22.0%)</small></span>"
+    ],
+    [
+     29279,
+     "<span class='cp dn' data-cur='22.8' data-tgt='22.0'>KRX 금 비중 22.8% <small>목표 22.0% (+0.8%p)</small></span>",
+     "<span class='cp on'>KRX 금 ▲ +0.8%p <small>(목표 22.0%)</small></span>"
+    ]
+   ],
+   "sha256_old": "575ec63759527d3b698d61a161435b8479abf7163ab8a24de1be575407f36bf6",
+   "sha256_new": "cc0de4c862b0dd8399107be82c533932d6308b07b1ec78b569252a03845c979b"
+  }
+ }
+}
