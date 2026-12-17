@@ -1,0 +1,17 @@
+{
+ "version": "pcfit_v0.1",
+ "generator": "0.9.7.11",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     23044,
+     "<style data-pcfit='1'>@media(min-width:700px){.jbd.msn>.bk[data-k='rgb']{grid-column:span 1}}@media(min-width:1300px){.jbd.msn>.bk[data-k='rgb']{grid-column:2}.jbd.msn>.bk[data-k='ltv']{grid-column:3}}</style>",
+     ""
+    ]
+   ],
+   "sha256_old": "128367d5b9ed2eeeeab9ebf9f37034993a0862d17e045c04d06d397f014a360b",
+   "sha256_new": "b048ece8318478e29de8e86390fffa5ee87a976c6f3231bf0346c0b9b596c81a"
+  }
+ }
+}

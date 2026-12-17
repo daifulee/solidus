@@ -45,8 +45,8 @@
      ""
     ]
    ],
-   "sha256_old": "2ba5213a2d3e596a0268d88c05a9b7f8129a246e60f09024711bd0fcc8e46522",
-   "sha256_new": "a9430f49d3382ae3afdd655242995f3b370254ab300c527265184af802f4165c"
+   "sha256_old": "97c53f720edb02fc3968b023065ac9e7dd4bd8824dfba9b4929968cb48ab309f",
+   "sha256_new": "0919dab3556709c7a0e855752d746bd9157d9e5e6979677cd71f6d8be6bd7bd3"
   },
   "schedule.html": {
    "edits": [
@@ -91,8 +91,8 @@
      ""
     ]
    ],
-   "sha256_old": "da380a71b381f91ab249d8c47cd0b329a530a79a1d275cc043030771273146c7",
-   "sha256_new": "779353c7184effcfac1f88b94e6054fa56effed0994124a9e3286cf41ef540c8"
+   "sha256_old": "b647e2316215213fefc23a32bc8f361e4390971aebe00db7d385ac5caac260cd",
+   "sha256_new": "b018bb297f88823ed6175d32397c5865ff54508e4311bacc37f7aa1833cb91e9"
   },
   "market.html": {
    "edits": [
@@ -147,8 +147,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "8919ec0a4181506521d05046803531d0df2b72b59f4e5578758eac00dcc1ff8d",
-   "sha256_new": "7c32d0aa818cbcf74339fae2eb16912c6adbaa6918b3fcab34a59845c4e5ffbb"
+   "sha256_old": "c525310399107a8d1ba854ebf27436500e93ab12a5cf3fc74e59a68a612657e9",
+   "sha256_new": "d0f9cee16e83e56ce0c6b8d6aa6aee31604b190215e067d29ea49fe3d448a022"
   }
  },
  "decisions": [
