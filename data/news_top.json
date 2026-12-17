@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-17",
- "total": 29,
+ "total": 28,
  "kept": 10,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
@@ -17,13 +17,6 @@
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/",
-   "target": "GOOGL",
-   "score": 9.89,
-   "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
@@ -73,15 +66,16 @@
    "score": 3.0,
    "kind": "index",
    "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  }
- ],
- "dropped": [
+  },
   {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "KRX 금",
    "score": 2.0,
-   "kind": "other"
-  },
+   "kind": "other",
+   "why": "기타 · other 2 × KRX 금 비중 22.8% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  }
+ ],
+ "dropped": [
   {
    "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
    "target": "TSLA",
