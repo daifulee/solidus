@@ -1,0 +1,22 @@
+{
+ "version": "donutlab_v0.1",
+ "generator": "0.9.7.13",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     25797,
+     "<text x='182.7' y='124.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111' data-inlab='1'>QQQM</text><text x='182.7' y='138.5' text-anchor='middle' font-size='11.5' fill='#111'>44.4%</text>",
+     ""
+    ],
+    [
+     28033,
+     "",
+     "<polyline points='211.5,122.4 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>44.4%</tspan></text>"
+    ]
+   ],
+   "sha256_old": "668830766bc19e8943e7063e172367594769b54bae6c7060d683a95c6dead132",
+   "sha256_new": "1c3c581b5284500a321ba575c552b0d4759475270f91f5d262fde31f97d72dab"
+  }
+ }
+}
