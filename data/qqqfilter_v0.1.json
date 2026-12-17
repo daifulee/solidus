@@ -35,18 +35,18 @@
      ""
     ],
     [
-     226898,
+     226494,
      "",
      "<li data-nscore='5.00' data-nkind='policy' data-url='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/'><p><span class='mlab' title='통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0'>영향 5.0</span> 🇺🇸 AAPL · <b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li>"
     ],
     [
-     228618,
+     229248,
      "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p>",
      ""
     ]
    ],
-   "sha256_old": "b701bc6cd39da86528ce29156a661debe9b248df7267c22b9580246d661435d6",
-   "sha256_new": "c6c16b965444596ceea45d655f8cebeaabc3a1f41b6eaa81874ad830b76152d4"
+   "sha256_old": "4c28487b0c157712e9f2b818c1c7ba4869ba4400227a4fb422a2cb721f1cb78e",
+   "sha256_new": "be6cd5ad0fcec0783f34ac14759a8126cd515564421300ded7d8a237ab059ff6"
   },
   "schedule.html": {
    "edits": [
@@ -91,8 +91,8 @@
      ""
     ]
    ],
-   "sha256_old": "beda3af0827a6a7bcd47ac9055eb7b48bcebeda63f6ebec7ebf8b825910f2a72",
-   "sha256_new": "499d5b2e7e1e977b18cfeea17bb73b578622089fed3823b4c11d42f970c637e5"
+   "sha256_old": "2349f46f9c1737f14f68e30f9f0480a141b25828b7d8c78886a3bf939fe78927",
+   "sha256_new": "10d30f8b5886ab7d99bf520abf696033181c845bd2cf6f938f718147900f098c"
   },
   "market.html": {
    "edits": [
@@ -147,8 +147,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "6fd334c7f8e214051265893ea24e58265ac40c5bbdf51c26fd0994630bec24f1",
-   "sha256_new": "348a44b9459705e1f218aaa4660b84faa7fec817c9386c14186125ba1762c896"
+   "sha256_old": "276a5cc79dd6fe9fc696dc976dafbafe68af45ae781e9747aada540249bcbdc9",
+   "sha256_new": "7299350cf38cb7d6fbb4a764792bc3f98a1dbec5451fcd2b7faa1aa426fe8f39"
   }
  },
  "decisions": [

@@ -261,23 +261,23 @@
      "<h2>🗓️ 7일 핵심 일정 <small style='font-size:.6em;font-weight:400'>12-17~12-24</small></h2><p class='meta' data-sel='3/4'>자산 변동 영향 점수 상위 3건 / 7일 안 4건(약 1/3) · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 항상 유지</p><ul class='wk'><li data-score='2.0' data-kind='earnings'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-17</b> 참고 마이크론·나이키 실적 (장 마감 뒤) · 회사 발표 · Yahoo <span class='mlab' title='실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 미확인 0.5'>영향 2.0</span></li><li data-score='1.5' data-kind='expiry'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-18</b> 공통 미시간대 소비심리 · 선물·옵션 동시 만기 · fxstreet · 달력 <span class='mlab' title='만기일 변동성 · expiry 3 × 공통 1.00 × 미확인 0.5'>영향 1.5</span></li></ul><p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p><p class='meta'>빠진 1건과 분류 근거·전체 목록은 아래 🗓️ 통합 일정에 그대로 있다 · 점수 규칙 schedule_impact_rules_v0.1.json</p>"
     ],
     [
-     40310,
+     40940,
      "\n<p class='meta' data-core-rule='1'>★ 핵심 = 12-17~12-24 7일 안 일정 중 자산 변동 영향 점수 상위 약 1/3 · 종목 일정은 QQQ 영향 0.20%p 이상만 · ★ 2건 · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 늘 표시 · 규칙 schedule_impact_rules_v0.1.json</p>",
      ""
     ],
     [
-     41347,
+     41977,
      " <span class='mlab' data-core='2.0' title='실적: 종목 가격 직접 변동 · earnings 8 × 참고 0.50 × 미확인 0.5' style='color:#f2cc60'>★ 핵심 · 영향 2.0</span>",
      ""
     ],
     [
-     41691,
+     42321,
      " <span class='mlab' data-core='1.5' title='만기일 변동성 · expiry 3 × 공통 1.00 × 미확인 0.5' style='color:#f2cc60'>★ 핵심 · 영향 1.5</span>",
      ""
     ]
    ],
-   "sha256_old": "bcb3c8bb0be261869d919930f3511fb43e9863296a6fb2b4e677905ad8fd9613",
-   "sha256_new": "9b6d7e05d40ba587f7a3ba95fa883a5c01715a304f278eb96d409ba66ce70dba"
+   "sha256_old": "174e8c3d8a53715ddc0bdfef40552ae43d0d715d35088367ce01d0a7b2f9dd29",
+   "sha256_new": "1341248f9c128e537eb46b3be7ffaaa6ded9ea20b76426e33198cfb4ea9ff797"
   }
  }
 }
