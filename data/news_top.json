@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-16",
  "total": 29,
  "kept": 10,
  "rules": "news_impact_rules_v0.1.json",
@@ -19,11 +19,18 @@
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
+   "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP",
+   "target": "경제",
+   "score": 10.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
    "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/",
    "target": "GOOGL",
-   "score": 9.89,
+   "score": 9.73,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × GOOGL 비중 6.2% ÷ 최대 종목 6.3% 0.97 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
@@ -47,18 +54,11 @@
    "why": "실적 · earnings 8 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/",
-   "target": "AAPL",
+   "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+   "target": "KRX 금",
    "score": 5.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
-   "target": "경제",
-   "score": 3.0,
-   "kind": "index",
-   "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × KRX 금 비중 23.5% ÷ 최대 종목 6.3% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
@@ -85,26 +85,20 @@
   {
    "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
    "target": "TSLA",
-   "score": 1.64,
+   "score": 1.6,
    "kind": "other"
   },
   {
    "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/",
    "target": "META",
-   "score": 1.49,
+   "score": 1.42,
    "kind": "other"
   },
   {
    "url": "https://www.macroaxis.com/in-the-news/PLTR",
    "target": "PLTR",
-   "score": 1.34,
+   "score": 1.26,
    "kind": "index"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
-   "target": "KRX 금",
-   "score": 1.0,
-   "kind": "price"
   },
   {
    "url": "https://www.thekorean.today/63273",
@@ -119,27 +113,27 @@
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
-   "target": "MSFT",
-   "score": 0.99,
-   "kind": "price"
-  },
-  {
    "url": "https://www.tradingkey.com/news/market-movers/262348043-market-movers-csco-20261214",
    "target": "CSCO",
-   "score": 0.99,
+   "score": 0.96,
    "kind": "other"
   },
   {
    "url": "https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209",
    "target": "CSCO",
-   "score": 0.99,
+   "score": 0.96,
    "kind": "other"
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/tesla-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
+   "target": "TSLA",
+   "score": 0.8,
+   "kind": "price"
   },
   {
    "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/",
    "target": "AMZN",
-   "score": 0.79,
+   "score": 0.78,
    "kind": "price"
   },
   {
@@ -149,22 +143,22 @@
    "kind": "other"
   },
   {
+   "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+   "target": "MSFT",
+   "score": 0.49,
+   "kind": "price"
+  },
+  {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "PANW",
-   "score": 0.4,
+   "score": 0.37,
    "kind": "price"
   },
   {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "CRWD",
-   "score": 0.28,
+   "score": 0.26,
    "kind": "price"
-  },
-  {
-   "url": "https://www.daily25news.com/news/articleView.html?idxno=10334",
-   "target": "315930",
-   "score": 0.0,
-   "kind": "index"
   },
   {
    "url": "https://cbci.co.kr/news/articleView.html?idxno=636149",
@@ -186,6 +180,12 @@
   },
   {
    "url": "https://www.etoday.co.kr/news/view/2659478",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "index"
+  },
+  {
+   "url": "https://kospicy.com/",
    "target": "315930",
    "score": 0.0,
    "kind": "index"

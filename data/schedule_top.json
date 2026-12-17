@@ -1,13 +1,22 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-16",
  "window": [
-  "2026-12-17",
-  "2026-12-24"
+  "2026-12-16",
+  "2026-12-23"
  ],
- "total": 4,
+ "total": 5,
  "kept": 3,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
+  {
+   "date": "2026-12-16",
+   "conf": "미확인",
+   "who": "공통",
+   "text": "11월 소매판매 · 12월 PMI 속보",
+   "kind": "other",
+   "score": 1.0,
+   "why": "그 밖의 일정 · other 2 × 공통 1.00 × 미확인 0.5"
+  },
   {
    "date": "2026-12-17",
    "conf": "미확인",
@@ -25,24 +34,22 @@
    "kind": "expiry",
    "score": 1.5,
    "why": "만기일 변동성 · expiry 3 × 공통 1.00 × 미확인 0.5"
-  },
-  {
-   "date": "2026-12-19",
-   "conf": "미확인",
-   "who": "Ⓐ AMZN",
-   "text": "카이퍼 위성 발사 예정",
-   "kind": "other",
-   "score": 0.79,
-   "why": "그 밖의 일정 · other 2 × AMZN 비중 5.0% ÷ 최대 6.4% 0.79 × 미확인 0.5"
   }
  ],
  "dropped": [
+  {
+   "date": "2026-12-19",
+   "who": "Ⓐ AMZN",
+   "text": "카이퍼 위성 발사 예정",
+   "kind": "other",
+   "score": 0.78
+  },
   {
    "date": "2026-12-22",
    "who": "Ⓜ META",
    "text": "배당 지급",
    "kind": "dividend",
-   "score": 0.37
+   "score": 0.35
   }
  ]
 }
