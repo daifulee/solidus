@@ -15,8 +15,8 @@
      "<polyline points='211.5,122.4 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>44.4%</tspan></text>"
     ]
    ],
-   "sha256_old": "93bd46ff6e58a0f0184895eb083b54d0fb01bf33c601ad524e8336ed74cd66c0",
-   "sha256_new": "b4ae18b166ca4917afe0aa5c2cee294c33595c521e9ff21491059eb3a8e32a37"
+   "sha256_old": "076c5180b7d18939550a5b69c4e2a82f4be49df8a2e7a9d57daa52f04ba76e88",
+   "sha256_new": "fef951b2f13af23e199e23596e038c01ee94c5a6e7bc5ecabf2a64b93f8299b3"
   }
  }
 }
