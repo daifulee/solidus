@@ -1,0 +1,480 @@
+{
+ "version": "qqqfilter_v0.1",
+ "generator": "0.9.7.6",
+ "as_of": "2026-12-17",
+ "rules": "qqq_impact_rules_v0.2",
+ "rules_sha256": "6e08229fa11904c24bdfe7deae742148b65e0641bc252269c97d469fdcb7dc3c",
+ "weights": {
+  "file": "qqq10_select_2026-12-17_v0.1.json",
+  "holdings_asof": "2026-12-15",
+  "sha256": "3016a6f581bd7fd5c554ca5ad21bb76597ba5dd23117d0e5f29171c824d6a8fa",
+  "pct": {
+   "AAPL": 8.5716,
+   "MSFT": 5.6203,
+   "GOOGL": 5.3266,
+   "NVDA": 5.1606,
+   "AMZN": 4.8501,
+   "MU": 4.1537,
+   "META": 3.5083,
+   "TSLA": 3.4479,
+   "AMD": 3.3587,
+   "SPCX": 3.1682
+  }
+ },
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     222571,
+     "",
+     "<li data-score='0.79' data-kind='other'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-19</b> Ⓐ AMZN 카이퍼 위성 발사 예정 · Yahoo <span class='mlab' title='그 밖의 일정 · other 2 × AMZN 비중 5.0% ÷ 최대 6.4% 0.79 × 미확인 0.5'>영향 0.8</span></li>"
+    ],
+    [
+     222576,
+     "<p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p>",
+     ""
+    ],
+    [
+     225497,
+     "",
+     "<li data-nscore='9.89' data-nkind='policy' data-url='https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/'><p><span class='mlab' title='통화정책 결정 · policy 10 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 9.9</span> 🇺🇸 GOOGL · <b>12-10 12:45</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/' rel='noopener'>12-09 GOOGL −0.71%(282.54달러) · 종목 고유 재료 없이 기술주 매도·AI 투자 우려, 같은 날 연준 인상</a> <small style='color:#a8a8a8'>— Gotrade</small></p></li>"
+    ],
+    [
+     226929,
+     "",
+     "<li data-nscore='5.00' data-nkind='policy' data-url='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/'><p><span class='mlab' title='통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0'>영향 5.0</span> 🇺🇸 AAPL · <b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li>"
+    ],
+    [
+     228649,
+     "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 2건</p>",
+     ""
+    ]
+   ],
+   "sha256_old": "04d0e20de8e7a381f708410ae4016aa8c03cb5acea3469b95a846823fc3de6d0",
+   "sha256_new": "359b86542ea76f62c74b6550ca74dfa3ec370c2e7d230356812f085b3630088b"
+  },
+  "schedule.html": {
+   "edits": [
+    [
+     12889,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <span class='dt'>12-19</span> <span class='wh'><b>Ⓐ AMZN</b></span><br>카이퍼 위성 발사 예정 <small>· Yahoo</small></li>"
+    ],
+    [
+     12889,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <span class='dt'>12-22</span> <span class='wh'><b>Ⓜ META</b></span><br>배당 지급 <small>· Meta IR</small></li>"
+    ],
+    [
+     15194,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <span class='dt'>1-04</span> <span class='wh'><b>Ⓒ CSCO</b></span><br>배당 $0.42 기준일 (지급 1-20) <small>· 회사 발표</small></li>"
+    ],
+    [
+     16165,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <span class='dt'>1월 초</span> <span class='wh'><b>Ⓣ TSLA</b></span><br>4분기 인도량 <small>· 날짜 미발표</small></li>"
+    ],
+    [
+     18145,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <span class='dt'>2월 중순</span> <span class='wh'><b>Ⓟ PANW</b> · <b>Ⓒ CSCO</b></span><br>회계 2분기 실적 (PANW 02-12 무렵 추정) <small>· 날짜 미발표 (MarketScreener 추정)</small></li>"
+    ],
+    [
+     18145,
+     "",
+     "<li class='mo'>2027년 3월</li>"
+    ],
+    [
+     18145,
+     "",
+     "<li style='--c:#338ced'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <span class='dt'>3월 초</span> <span class='wh'><b>Ⓒ CRWD</b></span><br>4분기 실적 (03-02 무렵 추정) <small>· 날짜 미발표 (추정)</small></li>"
+    ],
+    [
+     19112,
+     "<p class='meta' data-qf='tl2'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 6건</p>",
+     ""
+    ]
+   ],
+   "sha256_old": "97b7f7925c0543fc0491cb9cb096e36aad013e0459cf1ef2d439fc703f068282",
+   "sha256_new": "d6c33d0fbe33f6d2deae13bf1915b14b1cb10dfeb39b93c91631831266c422cc"
+  },
+  "market.html": {
+   "edits": [
+    [
+     34667,
+     "\n<p class='meta' data-qf='news7'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 11건</p>",
+     ""
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 AAPL <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 MSFT</h3><ul><li><p>🆕 <b>12-16 17:47</b> · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small style='color:#a8a8a8'>— Motley Fool</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 GOOGL <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-10 12:45</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-10-2026/' rel='noopener'>12-09 GOOGL −0.71%(282.54달러) · 종목 고유 재료 없이 기술주 매도·AI 투자 우려, 같은 날 연준 인상</a> <small style='color:#a8a8a8'>— Gotrade</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 AMZN <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-14 12:00</b> · <a href='https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/' rel='noopener'>12-11 AMZN +1.00%(252.39달러) · 기술주 반등</a> <small style='color:#a8a8a8'>— Gotrade</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 META <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-12 07:20</b> · <a href='https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/' rel='noopener'>12-11 +5.9%(687.34달러) · Muse Ember 1.1 성능 결과·Edits 유료 요금제, 단일 원인 없음</a> <small style='color:#a8a8a8'>— MarketBeat</small> <small style='color:#e3b341'>(발행 시각은 수정 시각 기준)</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 TSLA <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-13 05:50</b> · <a href='https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/' rel='noopener'>2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함)</a> <small style='color:#a8a8a8'>— TeslaNorth</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 CSCO <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262348043-market-movers-csco-20261214' rel='noopener'>12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상)</a> <small style='color:#a8a8a8'>— TradingKey</small> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)</small></p></li><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209' rel='noopener'>12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음)</a> <small style='color:#a8a8a8'>— TradingKey</small> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 PLTR <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-15 22:36</b> · <a href='https://www.macroaxis.com/in-the-news/PLTR' rel='noopener'>12-14 팔란티어 −2.19%(S&amp;P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도</a> <small style='color:#a8a8a8'>— Macroaxis</small> <small style='color:#e3b341'>(원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음)</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 PANW <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일)</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
+    ],
+    [
+     34846,
+     "",
+     "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
+    ]
+   ],
+   "sha256_old": "ffa73f6ae9663246cd21a582bd91c2621c05457bc3784cb9a53191dc339b41a3",
+   "sha256_new": "0db2fd4e216f622596d3e4239820a3ea1fbbf52003b3a8a1d7f1d98c8beac25d"
+  }
+ },
+ "decisions": [
+  {
+   "tickers": [
+    "AMZN"
+   ],
+   "kind": "other",
+   "ticker": "AMZN",
+   "weight_pct": 4.8501,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "미확인 12-19 Ⓐ AMZN 카이퍼 위성 발사 예정 · Yahoo 영향 0.8",
+   "page": "index.html",
+   "list": "wk"
+  },
+  {
+   "tickers": [
+    "GOOGL"
+   ],
+   "kind": "other",
+   "ticker": "GOOGL",
+   "weight_pct": 5.3266,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 9.9 🇺🇸 GOOGL · 12-10 12:45 · 12-09 GOOGL −0.71%(282.54달러) · 종목 고유 재료 없이 기술주 매도·AI 투자 우려, 같은 날 연준 인상 — Gotrade",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "AAPL"
+   ],
+   "kind": "other",
+   "ticker": "AAPL",
+   "weight_pct": 8.5716,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 5.0 🇺🇸 AAPL · 12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함)",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "AMZN"
+   ],
+   "kind": "other",
+   "ticker": "AMZN",
+   "weight_pct": 4.8501,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "미확인 12-19 Ⓐ AMZN카이퍼 위성 발사 예정 · Yahoo",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "META"
+   ],
+   "kind": "other",
+   "ticker": "META",
+   "weight_pct": 3.5083,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "미확인 12-22 Ⓜ META배당 지급 · Meta IR",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "CSCO"
+   ],
+   "kind": "other",
+   "ticker": "CSCO",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "미확인 1-04 Ⓒ CSCO배당 $0.42 기준일 (지급 1-20) · 회사 발표",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4479,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "미확인 1월 초 Ⓣ TSLA4분기 인도량 · 날짜 미발표",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "AAPL",
+    "MSFT",
+    "META",
+    "TSLA"
+   ],
+   "kind": "earnings",
+   "ticker": "AAPL",
+   "weight_pct": 8.5716,
+   "in_top10": true,
+   "effect_pctp": 0.5143,
+   "keep": true,
+   "text": "추정 1월 말 Ⓐ AAPL · Ⓜ MSFT · Ⓜ META · Ⓣ TSLA12월 분기 실적 · 날짜 미발표 (예년 기준 추정)",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "PLTR"
+   ],
+   "kind": "earnings",
+   "ticker": "GOOGL",
+   "weight_pct": 5.3266,
+   "in_top10": true,
+   "effect_pctp": 0.3196,
+   "keep": true,
+   "text": "추정 2월 초 Ⓖ GOOGL · Ⓐ AMZN · Ⓟ PLTR4분기 실적 · 날짜 미발표 (추정)",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "PANW",
+    "CSCO"
+   ],
+   "kind": "earnings",
+   "ticker": "PANW",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.1901,
+   "keep": false,
+   "text": "추정 2월 중순 Ⓟ PANW · Ⓒ CSCO회계 2분기 실적 (PANW 02-12 무렵 추정) · 날짜 미발표 (MarketScreener 추정)",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "CRWD"
+   ],
+   "kind": "earnings",
+   "ticker": "CRWD",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.1901,
+   "keep": false,
+   "text": "추정 3월 초 Ⓒ CRWD4분기 실적 (03-02 무렵 추정) · 날짜 미발표 (추정)",
+   "page": "schedule.html",
+   "list": "tl2"
+  },
+  {
+   "tickers": [
+    "AAPL"
+   ],
+   "kind": "other",
+   "ticker": "AAPL",
+   "weight_pct": 8.5716,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "MSFT"
+   ],
+   "kind": "other",
+   "ticker": "MSFT",
+   "weight_pct": 5.6203,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "🆕 12-16 17:47 · MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사) — Motley Fool",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "GOOGL"
+   ],
+   "kind": "other",
+   "ticker": "GOOGL",
+   "weight_pct": 5.3266,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-10 12:45 · 12-09 GOOGL −0.71%(282.54달러) · 종목 고유 재료 없이 기술주 매도·AI 투자 우려, 같은 날 연준 인상 — Gotrade",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "AMZN"
+   ],
+   "kind": "other",
+   "ticker": "AMZN",
+   "weight_pct": 4.8501,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-14 12:00 · 12-11 AMZN +1.00%(252.39달러) · 기술주 반등 — Gotrade",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "META"
+   ],
+   "kind": "other",
+   "ticker": "META",
+   "weight_pct": 3.5083,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-12 07:20 · 12-11 +5.9%(687.34달러) · Muse Ember 1.1 성능 결과·Edits 유료 요금제, 단일 원인 없음 — MarketBeat (발행 시각은 수정 시각 기준)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4479,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-13 05:50 · 2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함) — TeslaNorth",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "CSCO"
+   ],
+   "kind": "other",
+   "ticker": "CSCO",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-14 15:47 · 12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상) — TradingKey (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "CSCO"
+   ],
+   "kind": "other",
+   "ticker": "CSCO",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-14 15:47 · 12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음) — TradingKey (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "PLTR"
+   ],
+   "kind": "other",
+   "ticker": "PLTR",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-15 22:36 · 12-14 팔란티어 −2.19%(S&P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도 — Macroaxis (원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "PANW"
+   ],
+   "kind": "other",
+   "ticker": "PANW",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 07:04 · 12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일) — The Fed Up Report(Substack)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "CRWD"
+   ],
+   "kind": "other",
+   "ticker": "CRWD",
+   "weight_pct": 3.1682,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 07:04 · 12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등 — The Fed Up Report(Substack)",
+   "page": "market.html",
+   "list": "news7"
+  }
+ ]
+}

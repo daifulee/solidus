@@ -1,0 +1,18 @@
+{
+ "version": "qqq_impact_rules_v0.2",
+ "fixed": "2026-12-17 KST, 적용 전 고정 (Commander 12-17 \"종목별 뉴스나 일정은 정말로 QQQ에 거대한 효과를 가져올 것으로만 추려서\")",
+ "applies_to": "한 회사에 묶인 일정·뉴스만(대시보드 일정 Ⓧ 티커·뉴스 🇺🇸 티커, 일정 쪽 종목 점, 시장 쪽 종목별 뉴스 절). 공통·참고·경제·KRX 금·315930·Solidus 운용 일정은 건드리지 않는다.",
+ "weight": "QQQ 회사 단위 비중 %(qqq10_select_<D>_v0.1.json, 보유 공시일 기준). 상위 10 밖 회사는 10위 비중을 상한으로 쓴다(그래도 못 넘으면 뺀다).",
+ "classify_order": ["mna", "reg", "earnings", "index"],
+ "keywords": {
+  "mna": ["인수", "합병", "매각", "분사", "acquisition", "merger"],
+  "reg": ["반독점", "소송", "판결", "규제", "벌금", "제재", "수출 통제", "antitrust", "lawsuit"],
+  "earnings": ["실적", "매출", "가이던스", "어닝", "earnings"],
+  "index": ["지수 재구성", "지수 편입", "지수 편출", "특별 재조정", "rebalance"]
+ },
+ "typical_move_pct": {"earnings": 6.0, "mna": 6.0, "reg": 4.0, "index": 3.0, "other": 0.0},
+ "typical_move_note": "가정(검증 안 함): 대형 기술주가 그 사건 하루에 흔히 움직이는 폭. 가격 요약·의견·제품·배당·인도량 같은 그 밖 소식은 0.",
+ "effect": "QQQ 영향 %p = 회사 비중 % × 통상 변동 % ÷ 100 (여러 회사가 묶인 일정은 가장 큰 값)",
+ "keep_if_effect_ge_pctp": 0.20,
+ "display_only": "정보용 표시 규칙. 비중 계산에 안 쓴다. 이 파일은 고치지 않는다(바꾸려면 새 판)."
+}
