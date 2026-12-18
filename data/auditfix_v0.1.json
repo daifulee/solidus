@@ -1,0 +1,135 @@
+{
+ "version": "auditfix_v0.1",
+ "generator": "0.9.7.29",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     28977,
+     " <small data-qtag='1'>(01-04 전 = Tech10 보유)</small>",
+     ""
+    ],
+    [
+     65455,
+     "현재 비중 가상 낙폭",
+     "모델 낙폭"
+    ],
+    [
+     65739,
+     "<span class='sg' data-dayhold='1'>모델 일간 <b style='color:#d29922'>계산 보류</b> (🇺🇸 미국 종가 12-16 그대로 · 새 종가 없음)",
+     "<span class='sg'>모델 일간 <b style='color:#f0883e'>+0.72%</b> (12-17 → 12-18)"
+    ],
+    [
+     67151,
+     "Tech10 ",
+     ""
+    ],
+    [
+     67610,
+     "Tech10 ",
+     ""
+    ],
+    [
+     124453,
+     "Tech10",
+     "QQQ"
+    ],
+    [
+     125455,
+     "Tech10",
+     "QQQ"
+    ]
+   ],
+   "sha256_old": "3e93a015571ed064e7c20238bd0f4b27bf83f7f198c84e06e9856f7db597fe02",
+   "sha256_new": "69ab9a9d6a161f229b7a93b111c82bf6883d02134a3459b34b73a799cf7c1b8d"
+  },
+  "schedule.html": {
+   "edits": [
+    [
+     40981,
+     "Tech10",
+     "QQQ"
+    ],
+    [
+     41988,
+     "Tech10",
+     "QQQ"
+    ]
+   ],
+   "sha256_old": "daa6abed717d1701d63165820b52c2393920d6b427004e8cc6cd8c623d25550b",
+   "sha256_new": "4e6342b1e77cf44c50db66bc32ebe02533e683add0fc2ae040b6e08ef2e633cb"
+  },
+  "method.html": {
+   "edits": [
+    [
+     16279,
+     "<li data-period='1'><b>기간 구분</b> · 2027-01-04 정기 판정 전 = 미국 주식 몫 Tech10 10종목(아래 QQQ N3 규칙) · 2027-01-04 판정부터 = 🇺🇸 QQQM 한 종목 + 안 A(σ = QQQM 수정종가 20·60일) — N3 편입·편출·한 종목 15% 상한·5% 이탈 규칙은 그때부터 쓰지 않는다(Commander 12-17 결정).</li>",
+     ""
+    ],
+    [
+     16517,
+     " <small>(2027-01-04 판정 전까지)</small>",
+     ""
+    ]
+   ],
+   "sha256_old": "6f4376e341b94fca9061e9a0f48a31894cf523eabdfe8ef805b72fc884b15263",
+   "sha256_new": "c5648ffc0fd490a6b391a3d58e8057c6b519692b43cbbb0601ae2d8dc1710028"
+  },
+  "research.html": {
+   "edits": [
+    [
+     12182,
+     "<h2 id='recent1217'>🆕 12-11~12-17 연구 결과 · 2026-12-18 기준</h2><div class='tw' data-recent='1'><table class='cl'><tr><th>과제</th><th>내용</th><th>상태</th><th>요점</th><th>날짜</th></tr><tr><td>SOL-QQQ01</td><td>미국 주식 몫 Tech10 → QQQM + 안 A</td><td>결정 · 01-04 전환</td><td>편의성 이유 전환(Commander 12-17). 성과는 기준 I1 보다 낮음: CAGR −1.27%p · Sharpe −0.053 · MDD −3.39%p(허용폭 밖)</td><td>2026-12-17</td></tr><tr><td>SOL-REGIME01</td><td>시장 국면(성장×물가·금리 충격 RS 등) v0.1~v0.12</td><td>미채택 · 정보용</td><td>사전등록 검정 누적 640여 개 채택 0 · 금리 충격 RS 만 관찰 확인 · 사이트 🌐 시장 국면 탭(비중에 안 씀)</td><td>2026-12-17</td></tr><tr><td>SOL-RS01</td><td>금리 충격 RS 문턱 덧층</td><td>미채택</td><td>사건 연구 Holm 0/6 · 덧층 5개 탈락</td><td>2026-12-17</td></tr><tr><td>SOL-PRICE01</td><td>가격 선행 신호 7개(이평·모멘텀·σ 변화율 등)</td><td>미채택</td><td>덧층 모두 탈락 · 1971~ 예측 0/18</td><td>2026-12-17</td></tr><tr><td>SOL-FXD01</td><td>원화 강세 때 금을 원화로 사기</td><td>미채택</td><td>ΔCAGR −0.01%p · 20년 중 작동 1번</td><td>2026-12-17</td></tr><tr><td>SH12</td><td>Sharpe 1.2 시도(금:RP 동적 비율 등)</td><td>미채택 · 금 비중 연구 종료</td><td>1.2 미달 · 금 선행지표 12개 탈락</td><td>2026-12-14</td></tr><tr><td>SOL-CYC01</td><td>경기·한국 신호의 Tech10 선행성</td><td>미채택</td><td>0/12 · 사업군 노출 0/30</td><td>2026-12-13</td></tr><tr><td>SOL-VIX01 · SOL-AN01 · SOL-GR01</td><td>VIX 장기선 · 증권사 목표가 · 금 실질금리 덧층</td><td>미채택</td><td>각 24·6·10 후보 모두 탈락</td><td>2026-12-12</td></tr><tr><td>SOL-FF01 · SOL-TF01</td><td>외국인 수급 · N3 200일선 추세 필터</td><td>미채택</td><td>0/20 · 12후보 모두 탈락</td><td>2026-12-11</td></tr></table></div><p class='meta'>아래 표는 2026-12-10 기준 앞선 상태(그대로 둠) · 결과를 본 뒤 고른 조합은 채택 근거로 쓰지 않음</p>",
+     ""
+    ]
+   ],
+   "sha256_old": "d3299fed49f455bdb902dd4dc5575a7e910f2df66601b072277d24a874965a08",
+   "sha256_new": "4b143bc1ccd1c6c20ae649858826481106c602a67f1eb082b28e2d9d60e75c32"
+  },
+  "perf.html": {
+   "edits": [
+    [
+     95816,
+     "~2026-12-08",
+     "~2026-12"
+    ],
+    [
+     96217,
+     "~2026-12-08",
+     "~2026-12"
+    ],
+    [
+     100056,
+     "~2026-12-08",
+     "~2026-12"
+    ],
+    [
+     100135,
+     "~2026-12-08",
+     "~2026-12"
+    ],
+    [
+     220080,
+     "~2026-12-08",
+     "~2026-12"
+    ]
+   ],
+   "sha256_old": "1162d266c33a4b0edf2fa0460997a8df0777ed0d7f78d02dd34b72b45d89738c",
+   "sha256_new": "bb8d3ccf8225e82ed1fc8d0dcd2f72e7456e64b11bd225f37f610a5393d7c371"
+  },
+  "market.html": {
+   "edits": [
+    [
+     12606,
+     "<p class='meta' data-extnote='1' style='color:#d29922;font-weight:600;margin:2px 0'>⚠️ 이 쪽의 '외부 원문'(Tech10 아침 브리핑)은 과거 외부 자료 · 현재 Solidus 비중·판정에 쓰지 않음</p>",
+     ""
+    ]
+   ],
+   "sha256_old": "7e2f2f3801ef1137ca91951b3fd701dd3732ba68da51b55a14817f9776d9a4c5",
+   "sha256_new": "64fec31d94847866d42098feda5950883b703860a99e37b7b51cceae79d9617a"
+  }
+ },
+ "hold": [
+  "🇺🇸 미국 종가 12-16 그대로 · 새 종가 없음"
+ ]
+}

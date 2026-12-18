@@ -190,8 +190,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "ed42f1bed8a15abdbae80c2efc425012f4c4c8e49869f4d03999b7bd1bbb6912",
-   "sha256_new": "a723004709520ceb96f7a8b21463d783a2bc1d0fce61201d28e27483f3ddb194"
+   "sha256_old": "a1a947efb693a1c8cea02762078bed7958606d62d957e48b549d0050ae78f382",
+   "sha256_new": "a85e17d9d2602a2fdbf613e4783cb20830e2d968498f31d086bcf40f8920d6ac"
   },
   "market.html": {
    "edits": [
@@ -346,8 +346,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "c97131888b1279f2dc4e618a8cf19d3353f9cb61f69bc1b61a9036df49de063c",
-   "sha256_new": "2b0f8691e00e018b702e7bbe35f3c33716caf6f4455ca041bf654caac3cca7da"
+   "sha256_old": "d75d78b4635042aa301bd4d158aeac8f8dfa506fe6e51f86afa3703c19f731bb",
+   "sha256_new": "68143b24bb59a9ab7c944761ebb9df39522fc46a460093cb4512119c7a1272a1"
   },
   "method.html": {
    "edits": [
@@ -623,8 +623,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "71ba8f2c9d0353a17168f624259ff655e0a9266a464379f40e1fd13331e907a5",
-   "sha256_new": "a01c0cce2cc2aeebc7ec601a7505a9fe4fe02e8b1a554a914b10b999b6a46f00"
+   "sha256_old": "5d8461fa0e1702bd91dee034e5115fd8e85062560436075295098ba4f6326f9c",
+   "sha256_new": "1162d266c33a4b0edf2fa0460997a8df0777ed0d7f78d02dd34b72b45d89738c"
   },
   "regime.html": {
    "edits": [
@@ -731,8 +731,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "b28ea3a7d832ba99d55ab7e3a18f6ecc71cdd6b0ac28cda22689dcde2293fc11",
-   "sha256_new": "4bb3835b9da45e0ff85f28bb2251e77b5c23f406d52c641fbc6e34fde7177246"
+   "sha256_old": "08ac544cc8f87b6d43fdccb1cb93e4bab48c0b9203815b37b33932371bc2ed5a",
+   "sha256_new": "daa6abed717d1701d63165820b52c2393920d6b427004e8cc6cd8c623d25550b"
   },
   "stocks.html": {
    "edits": [
@@ -787,43 +787,43 @@
      "KRX 금 99.99 1kg"
     ],
     [
-     25079,
+     25098,
      "※ 원/g · KRX OPEN API(2014-03-24~) · 전 거래일 종가(KRX 다음 날 공개) · 결정: QQQ 안 A(💵 달러 RP와 반반) · 매도차익 비과세(KRX 안내문)",
      "※ 원/g · KRX OPEN API(2014-03-24~) · 전 거래일 종가(KRX 다음 날 공개) · 결정: QQQ 안 A(달러 RP와 반반) · 매도차익 비과세(KRX 안내문)"
     ],
     [
-     25386,
+     25405,
      "🥇 KRX 금 웃돈",
      "KRX 금 웃돈"
     ],
     [
-     29390,
+     29409,
      "🇰🇷 KTop5",
      "315930"
     ],
     [
-     29685,
+     29704,
      "🇰🇷 KTop5",
      "KODEX Top5 Plus TR"
     ],
     [
-     29752,
+     29771,
      "🇰🇷 KTop5",
      "315930"
     ],
     [
-     36889,
+     36908,
      "(OECD 한국 CLI 3개월 변화 -0.89 → 10% 몫은 ₩ 원화 현금) · −45% 중단선 거리 해당 없음(OFF · 보유 0) · 다음 12-31 판정 → 2027-01-04 종가 적용 ",
      "(OECD 한국 CLI 3개월 변화 -0.89 → 10% 몫은 원화 현금) · −45% 중단선 거리 해당 없음(OFF · 보유 0) · 다음 12-31 판정 → 2027-01-04 종가 적용 "
     ],
     [
-     37238,
+     37257,
      "🇰🇷 KTop5",
      "315930"
     ]
    ],
-   "sha256_old": "1eeb5c80e7343fa99cfd21387158f42571f1148829c43e5c52197e6345b0ca14",
-   "sha256_new": "ab6f864a0c99ce5ca37af9326e20b75d9e923d6af044bc782987b0dae9324592"
+   "sha256_old": "e661692f103480d65de083eb184540e1910090308286a73b349db9b3ec1d3465",
+   "sha256_new": "a99382d278d5a964e98f49c384596e16e28bff1d2e5ac7b75497aa94df6efdc2"
   },
   "b/2026-12-18.html": {
    "edits": [
@@ -918,28 +918,28 @@
      "달러 RP 대리 금리(SOFR)"
     ],
     [
-     59449,
+     59447,
      " 🥇 KRX 금·금시장",
      " KRX 금·금시장"
     ],
     [
-     61250,
+     61248,
      "🇰🇷 KTop5·코스피",
      "🇰🇷 315930·코스피"
     ],
     [
-     65349,
+     65347,
      "🥇 KRX 금 1kg 전 거래일 종가",
      "KRX 금 1kg 전 거래일 종가"
     ],
     [
-     65736,
+     65734,
      "I1 RP T+1 민감도 · 💵 달러 RP 약관",
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "e6bea729e65ed119111489baadb7653f0a5101e5fd691f8aa3e838fd11bc94b1",
-   "sha256_new": "90601583a86123eef56642cd2a58a93aadf14b823c00b1746612a389bd3f349e"
+   "sha256_old": "937564c2a0914fa5c4e6cc7d701946d69f328ae2842765005567190aa34f47b3",
+   "sha256_new": "d8d2c2a7d0c04718ae0e69f047dc0e3125d0282b2c0690fed3b740e84967e07f"
   }
  }
 }

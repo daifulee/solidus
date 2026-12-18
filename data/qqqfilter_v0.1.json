@@ -52,7 +52,7 @@
     [
      229123,
      "",
-     "<li data-nscore='1.98' data-nkind='other' data-url='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/'><p><span class='mlab' title='기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 GOOGL · 🆕 <b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li>"
+     "<li data-nscore='1.98' data-nkind='other' data-url='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/'><p><span class='mlab' title='기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 GOOGL · <b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li>"
     ],
     [
      229123,
@@ -65,8 +65,8 @@
      ""
     ]
    ],
-   "sha256_old": "7c7824eebb97aec88d0d8606a38db365395ba949715b4cb4472f95082d84cf76",
-   "sha256_new": "c82d84ff67f6744131b3932c3ccf75ba0d840f6c3c213bce1eb23844d2c2920c"
+   "sha256_old": "7c4c59db2739ae0c81c51a7fe19b999ff1ee9590c225a5e0b440e158fbb820b6",
+   "sha256_new": "c6752c4a886e5ab22f278dc32ac9516c63a48c36728c53a646bb149ea7816536"
   },
   "schedule.html": {
    "edits": [
@@ -111,8 +111,8 @@
      ""
     ]
    ],
-   "sha256_old": "04f418f3063a9c32fe3740814005307cdcf4746983e705406081d8a3451bd014",
-   "sha256_new": "b81eeb628b07b921f91b6aaf78a97eab6cf37736c131976931fbddb6158757ce"
+   "sha256_old": "7b120aee5bac7175a017df43362ba368fe0f4a98da15291d1798b7e212a409ee",
+   "sha256_new": "d4ad3c6e0adeee310cd2a0d6062eaf1411ffe136f77c887959471bb9baad064c"
   },
   "market.html": {
    "edits": [
@@ -134,7 +134,7 @@
     [
      34896,
      "",
-     "<h3>🇺🇸 GOOGL</h3><ul><li><p>🆕 <b>12-18 00:45</b> · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처)</small></p></li><li><p>🆕 <b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li></ul>\n"
+     "<h3>🇺🇸 GOOGL</h3><ul><li><p>🆕 <b>12-18 00:45</b> · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처)</small></p></li><li><p><b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li></ul>\n"
     ],
     [
      34896,
@@ -172,8 +172,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "a03d9e3e6a5d501d253bbd6f45c83840c9e779f40491dc9c51cc66cbb74e465c",
-   "sha256_new": "3b81a3ca83132a9772b89b13d512ccb9779aa2af36470ff0abb8bcfad9c612e5"
+   "sha256_old": "01f30458b2fddfcdb9865e94145b68353892909d973e967a0cc7f11931888fe5",
+   "sha256_new": "d33899e73ef5bc7e8c3ee35fc4a6c385c1c7197319b5e875b01cdbf46242c7d3"
   }
  },
  "decisions": [
@@ -243,7 +243,7 @@
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "영향 2.0 🇺🇸 GOOGL · 🆕 12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
+   "text": "영향 2.0 🇺🇸 GOOGL · 12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
    "page": "index.html",
    "list": "nwk"
   },
@@ -459,7 +459,7 @@
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
+   "text": "12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
    "page": "market.html",
    "list": "news7"
   },

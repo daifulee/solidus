@@ -231,53 +231,53 @@
   "stocks.html": {
    "edits": [
     [
-     37386,
+     37405,
      "<p class='meta' data-qf='q10n'>카드 안 소식은 QQQ 영향 0.20%p 이상 소식만 · 규칙 qqq_impact_rules_v0.2 · 생략 14건(AAPL 2 · MSFT 2 · GOOGL 2 · AMZN 2 · META 2 · TSLA 2 · AMD 1 · SPCX 1)</p>",
      ""
     ],
     [
-     61980,
+     61999,
      "",
      "<ul class='q10n'><li>2026-12-18 07:47 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/' rel='noopener'>애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-16 02:09 · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small>언론보도: Journal Arta · 확인 안 됨</small></li></ul>"
     ],
     [
-     76874,
+     76893,
      "",
      "<ul class='q10n'><li>2026-12-18 07:34 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 MSFT +4.0%(439.20달러) · 엔비디아 주도 기술주 급반등일</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-16 17:47 · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small>언론보도: Motley Fool</small></li></ul>"
     ],
     [
-     91505,
+     91524,
      "",
      "<ul class='q10n'><li>2026-12-18 00:45 · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-17 12:00 · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small>언론보도: Gotrade</small></li></ul>"
     ],
     [
-     119972,
+     119991,
      "",
      "<ul class='q10n'><li>2026-12-18 07:34 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-14 12:00 · <a href='https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/' rel='noopener'>12-11 AMZN +1.00%(252.39달러) · 기술주 반등</a> <small>언론보도: Gotrade</small></li></ul>"
     ],
     [
-     149909,
+     149928,
      "",
      "<ul class='q10n'><li>2026-12-18 07:34 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 META +3.8%(703.80달러) · 엔비디아 주도 기술주 급반등일</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-12 07:20 · <a href='https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/' rel='noopener'>12-11 +5.9%(687.34달러) · Muse Ember 1.1 성능 결과·Edits 유료 요금제, 단일 원인 없음</a> <small>언론보도: MarketBeat</small></li></ul>"
     ],
     [
-     164834,
+     164853,
      "",
      "<ul class='q10n'><li>2026-12-18 07:34 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 TSLA +3.4%(376.03달러) · 엔비디아 주도 기술주 급반등일</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-13 05:50 · <a href='https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/' rel='noopener'>2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함)</a> <small>언론보도: TeslaNorth</small></li></ul>"
     ],
     [
-     178994,
+     179013,
      "",
      "<ul class='q10n'><li>날짜 미상 · <a href='https://www.tradingkey.com/news/market-movers/262350045-market-movers-amd-20261215' rel='noopener'>AMD 12-15 +3.75% · AI 하드웨어로 기관 자금 유입·데이터센터(EPYC) 기대</a> <small>언론보도: TradingKey · 확인 안 됨</small></li></ul>"
     ],
     [
-     184832,
+     184851,
      "",
      "<ul class='q10n'><li>2026-12-15 12:00 · <a href='https://heygotrade.com/en/news/spacex-spcx-stock-news-december-15-2026' rel='noopener'>스페이스X 12-14 +1.51%(146.95달러) 5거래일 연속 상승 · 회사 고유 재료 없음(12-08 보호예수 해제 뒤)</a> <small>언론보도: Gotrade</small></li></ul>"
     ]
    ],
-   "sha256_old": "bba6901b19fabd90b53db4b0d38db1fce98098c7a6114ac0a49ee956fea63845",
-   "sha256_new": "d5a7604ba55dd1c9bcc9cd191eccdba45f4f05a79d87186279687065f1bea4e7"
+   "sha256_old": "d4720aeb11f8aacd311bd455567ab0f6a694e1070208564af0bb840d6b93eccc",
+   "sha256_new": "cf785acbba719525d39dd090d4f1016dc55c8726bb53758456fd8ba7c7db9b09"
   },
   "perf.html": {
    "edits": [
@@ -292,8 +292,8 @@
      "<p>※ 잠정 기준선 v0.5.3 · 원화 세후 · 청산 기준 · 이자·배당 50% 할인 · 해외주식 공제 0원(백테스트 가정) · 시작 1억원 · 승인 비용 · 선입선출 · "
     ]
    ],
-   "sha256_old": "37a31745789bd4ec9b6cf978a1b9b8bc01fb19c9f762b30645dc299b39aface6",
-   "sha256_new": "74807c4de087f5ad01d8a397e0f8541e4ece80d921994ca221de22f7a6a5f258"
+   "sha256_old": "e7b5f7b4fac73e1ad3cd057ffa1d8d915d695f4ecf04c54c8d2d4d6067959ad0",
+   "sha256_new": "036c3fae8c80753cf204acb6d24a187c5c063786e9b31f893f148c56d5baa5a7"
   },
   "schedule.html": {
    "edits": [
@@ -318,8 +318,8 @@
      ""
     ]
    ],
-   "sha256_old": "94b8790e5fc197309dc276a7b781bb4a61f11a70fc254dda08fb3828d81cb517",
-   "sha256_new": "762cda3f3e646139d9aa8157eea9ae3a96a1bb52f0e85cdabd42a1ffdaa2c618"
+   "sha256_old": "f97916ec86411d528bcb311a39d1e60d4e1264d6c91b080e3da5934aca206d46",
+   "sha256_new": "433ec56ccf9157e121381d8035af31b75fb0816fb3dad56fd816c635b9e8b861"
   }
  }
 }
