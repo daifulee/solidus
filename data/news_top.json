@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-18",
- "total": 34,
- "kept": 12,
+ "total": 33,
+ "kept": 11,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -80,16 +80,15 @@
    "score": 1.98,
    "kind": "other",
    "why": "기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0"
-  },
+  }
+ ],
+ "dropped": [
   {
    "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
    "target": "TSLA",
    "score": 1.64,
-   "kind": "other",
-   "why": "기타 · other 2 × TSLA 비중 5.2% ÷ 최대 종목 6.4% 0.82 × 확인 1.0 × 시각 있음 1.0"
-  }
- ],
- "dropped": [
+   "kind": "other"
+  },
   {
    "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/",
    "target": "META",
@@ -212,12 +211,6 @@
   },
   {
    "url": "https://cbci.co.kr/news/articleView.html?idxno=636149",
-   "target": "315930",
-   "score": 0.0,
-   "kind": "index"
-  },
-  {
-   "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0027",
    "target": "315930",
    "score": 0.0,
    "kind": "index"

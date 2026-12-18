@@ -190,8 +190,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "a1a947efb693a1c8cea02762078bed7958606d62d957e48b549d0050ae78f382",
-   "sha256_new": "a85e17d9d2602a2fdbf613e4783cb20830e2d968498f31d086bcf40f8920d6ac"
+   "sha256_old": "d0ddd59a97c64f486129dbd7ac3cca0e4a5cb5f0eae91bfb7a113490463c03db",
+   "sha256_new": "7740d2ef5ba37104d3f04a2c4526ad47eea8a77c59ada05a3eaadaa777b73382"
   },
   "market.html": {
    "edits": [
@@ -346,8 +346,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "d75d78b4635042aa301bd4d158aeac8f8dfa506fe6e51f86afa3703c19f731bb",
-   "sha256_new": "68143b24bb59a9ab7c944761ebb9df39522fc46a460093cb4512119c7a1272a1"
+   "sha256_old": "b9d4bd92c1e66d7ae0bd99db3c6ae0df9a16ed3c623c9658a585b4e85d6844a9",
+   "sha256_new": "5ad5dcd2c021bca2420f33cae5c94433cf8f79037bf61569ca845bb7da5d0657"
   },
   "method.html": {
    "edits": [
@@ -731,8 +731,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "08ac544cc8f87b6d43fdccb1cb93e4bab48c0b9203815b37b33932371bc2ed5a",
-   "sha256_new": "daa6abed717d1701d63165820b52c2393920d6b427004e8cc6cd8c623d25550b"
+   "sha256_old": "7f72b3fc0bd108fb9629d5af8e3bb8b5c83c0ed4e7d6ccdc6ccdf65af49e6d2b",
+   "sha256_new": "5a5e70dea4f5253e1afe805004c34de93d68d68320e5908c471585bd20b27d5e"
   },
   "stocks.html": {
    "edits": [
@@ -924,22 +924,22 @@
     ],
     [
      61248,
-     "🇰🇷 KTop5·코스피",
-     "🇰🇷 315930·코스피"
+     "🇰🇷 KTop5·코스피 ",
+     "🇰🇷 315930·코스피 "
     ],
     [
-     65347,
+     65127,
      "🥇 KRX 금 1kg 전 거래일 종가",
      "KRX 금 1kg 전 거래일 종가"
     ],
     [
-     65734,
+     65514,
      "I1 RP T+1 민감도 · 💵 달러 RP 약관",
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "937564c2a0914fa5c4e6cc7d701946d69f328ae2842765005567190aa34f47b3",
-   "sha256_new": "d8d2c2a7d0c04718ae0e69f047dc0e3125d0282b2c0690fed3b740e84967e07f"
+   "sha256_old": "743348646cda24f9d89765f7f9bf51c35aa0d4dc9581f3d9b5f210276e5bb17e",
+   "sha256_new": "e5687c22b39686dd2c7eee359af81908c1fff52ba555e419595f908a980a4aec"
   }
  }
 }

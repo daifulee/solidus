@@ -55,18 +55,13 @@
      "<li data-nscore='1.98' data-nkind='other' data-url='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/'><p><span class='mlab' title='기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 GOOGL · <b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li>"
     ],
     [
-     229123,
-     "",
-     "<li data-nscore='1.64' data-nkind='other' data-url='https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/'><p><span class='mlab' title='기타 · other 2 × TSLA 비중 5.2% ÷ 최대 종목 6.4% 0.82 × 확인 1.0 × 시각 있음 1.0'>영향 1.6</span> 🇺🇸 TSLA · <b>12-13 05:50</b> · <a href='https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/' rel='noopener'>2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함)</a> <small style='color:#a8a8a8'>— TeslaNorth</small></p></li>"
-    ],
-    [
      229128,
-     "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 5건</p>",
+     "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 4건</p>",
      ""
     ]
    ],
-   "sha256_old": "7c4c59db2739ae0c81c51a7fe19b999ff1ee9590c225a5e0b440e158fbb820b6",
-   "sha256_new": "c6752c4a886e5ab22f278dc32ac9516c63a48c36728c53a646bb149ea7816536"
+   "sha256_old": "dca81a10b8e3157aef9d112a30e44787987a965ef204e87bab02d9a9f1582a2f",
+   "sha256_new": "a9b34f6299306aec6e4390a1e84c901d95108d866efdae0959e00ca1f44f9664"
   },
   "schedule.html": {
    "edits": [
@@ -111,8 +106,8 @@
      ""
     ]
    ],
-   "sha256_old": "7b120aee5bac7175a017df43362ba368fe0f4a98da15291d1798b7e212a409ee",
-   "sha256_new": "d4ad3c6e0adeee310cd2a0d6062eaf1411ffe136f77c887959471bb9baad064c"
+   "sha256_old": "4eb90c8506cf338e74612bfe860bb4de728cc05d0c52b3955588f32920c51bd3",
+   "sha256_new": "45935e4eb7b3193bc24f83ea21339125ca8e860087334ab4c4f4e6b8af5703d7"
   },
   "market.html": {
    "edits": [
@@ -172,8 +167,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "01f30458b2fddfcdb9865e94145b68353892909d973e967a0cc7f11931888fe5",
-   "sha256_new": "d33899e73ef5bc7e8c3ee35fc4a6c385c1c7197319b5e875b01cdbf46242c7d3"
+   "sha256_old": "6c1a631e13be4c81cd10f0755465d2bf4f6d3f4b06632600bd044022e036e927",
+   "sha256_new": "13eb4fc230588fa17f5c88e4b906b12cd2a9d7a70db2968e090381bf0a4fbfa7"
   }
  },
  "decisions": [
@@ -244,20 +239,6 @@
    "effect_pctp": 0.0,
    "keep": false,
    "text": "영향 2.0 🇺🇸 GOOGL · 12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
-   "page": "index.html",
-   "list": "nwk"
-  },
-  {
-   "tickers": [
-    "TSLA"
-   ],
-   "kind": "other",
-   "ticker": "TSLA",
-   "weight_pct": 3.4479,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
-   "text": "영향 1.6 🇺🇸 TSLA · 12-13 05:50 · 2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함) — TeslaNorth",
    "page": "index.html",
    "list": "nwk"
   },
