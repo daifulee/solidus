@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-17",
- "total": 24,
- "kept": 8,
+ "as_of": "2026-12-18",
+ "total": 34,
+ "kept": 12,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -19,11 +19,11 @@
    "why": "실적 · earnings 8 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
    "target": "경제",
-   "score": 8.0,
-   "kind": "earnings",
-   "why": "실적 · earnings 8 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "score": 5.0,
+   "kind": "reg",
+   "why": "규제·입법 · reg 5 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/",
@@ -54,20 +54,42 @@
    "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
+   "target": "AAPL",
+   "score": 2.0,
+   "kind": "other",
+   "why": "기타 · other 2 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
    "why": "기타 · other 2 × KRX 금 비중 22.8% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  }
- ],
- "dropped": [
+  },
+  {
+   "url": "https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push",
+   "target": "GOOGL",
+   "score": 1.98,
+   "kind": "other",
+   "why": "기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/",
+   "target": "GOOGL",
+   "score": 1.98,
+   "kind": "other",
+   "why": "기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0"
+  },
   {
    "url": "https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/",
    "target": "TSLA",
    "score": 1.64,
-   "kind": "other"
-  },
+   "kind": "other",
+   "why": "기타 · other 2 × TSLA 비중 5.2% ÷ 최대 종목 6.4% 0.82 × 확인 1.0 × 시각 있음 1.0"
+  }
+ ],
+ "dropped": [
   {
    "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/",
    "target": "META",
@@ -99,6 +121,12 @@
    "kind": "price"
   },
   {
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+   "target": "경제",
+   "score": 1.0,
+   "kind": "other"
+  },
+  {
    "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
    "target": "MSFT",
    "score": 0.99,
@@ -123,10 +151,28 @@
    "kind": "price"
   },
   {
+   "url": "https://aroundprague.cz/en/news/us/why-is-gold-up-today-futures-rise-2-05-to-3-713-30-as-the-dollar-softens-after",
+   "target": "KRX 금",
+   "score": 0.5,
+   "kind": "price"
+  },
+  {
    "url": "https://www.thekorean.today/63342",
    "target": "KRX 금",
    "score": 0.5,
    "kind": "other"
+  },
+  {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "target": "MSFT",
+   "score": 0.49,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "target": "TSLA",
+   "score": 0.41,
+   "kind": "price"
   },
   {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
@@ -135,10 +181,28 @@
    "kind": "price"
   },
   {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "target": "AMZN",
+   "score": 0.39,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "target": "META",
+   "score": 0.37,
+   "kind": "price"
+  },
+  {
    "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c",
    "target": "CRWD",
    "score": 0.28,
    "kind": "price"
+  },
+  {
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750311.html",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "fx"
   },
   {
    "url": "https://www.daily25news.com/news/articleView.html?idxno=10334",
