@@ -5,34 +5,34 @@
   "index.html": {
    "edits": [
     [
-     97542,
+     97560,
      "10년 금리 추세",
      "금리 추세"
     ],
     [
-     114734,
+     114754,
      "<p class='meta' data-rateunit='1' style='margin:3px 0 0;font-size:.72em;color:#8b949e;white-space:normal'>숫자 단위 = σ(평소 한 번 움직이는 크기의 몇 배 · 단위 없는 점수, ±1 ≈ 보통 크기) · <b>10년 금리 추세</b> = 미국 10년 국채 <b>명목</b>금리(월평균)의 3·6개월 변화 ÷ 그동안의 평소 변화 크기 · <b>모형 밖 금리(RS)</b> = 10년 <b>실질</b>금리(물가연동채 DFII10)의 3·6개월 변화 중 그 달 성장·물가 점수로 설명되는 몫을 뺀 나머지를 표준점수로 바꾼 값 · 금리 추세는 '얼마나 올랐나', RS 는 '경기·물가로 예상한 것보다 더 올랐나'</p>",
      ""
     ]
    ],
-   "sha256_old": "c84412c45efb6d48acc596d1decc9162b4140aee8943bb9c469e11bc0148a6f7",
-   "sha256_new": "30daec5e8d559f6b11c0fd4b78880e09d12ea953953a92cb3df57de8c2aec57d"
+   "sha256_old": "84247de3d7009c6e9c8ece61d1146226d09fdf6eb0eef4dfabc4053188a8377f",
+   "sha256_new": "d2a40fd19ed250bb746421aad85c4edea68116d6b29b1c124b7d68aa86b8d0de"
   },
   "regime.html": {
    "edits": [
     [
-     26382,
+     26384,
      "<p class='meta' data-rateunit='1' style='margin:3px 0 0;font-size:.72em;color:#8b949e;white-space:normal'>숫자 단위 = σ(평소 한 번 움직이는 크기의 몇 배 · 단위 없는 점수, ±1 ≈ 보통 크기) · <b>10년 금리 추세</b> = 미국 10년 국채 <b>명목</b>금리(월평균)의 3·6개월 변화 ÷ 그동안의 평소 변화 크기 · <b>모형 밖 금리(RS)</b> = 10년 <b>실질</b>금리(물가연동채 DFII10)의 3·6개월 변화 중 그 달 성장·물가 점수로 설명되는 몫을 뺀 나머지를 표준점수로 바꾼 값 · 금리 추세는 '얼마나 올랐나', RS 는 '경기·물가로 예상한 것보다 더 올랐나'</p>",
      ""
     ],
     [
-     84535,
+     84543,
      "<p class='meta' data-rateunit='1' style='margin:3px 0 0;font-size:.72em;color:#8b949e;white-space:normal'>숫자 단위 = σ(평소 한 번 움직이는 크기의 몇 배 · 단위 없는 점수, ±1 ≈ 보통 크기) · <b>10년 금리 추세</b> = 미국 10년 국채 <b>명목</b>금리(월평균)의 3·6개월 변화 ÷ 그동안의 평소 변화 크기 · <b>모형 밖 금리(RS)</b> = 10년 <b>실질</b>금리(물가연동채 DFII10)의 3·6개월 변화 중 그 달 성장·물가 점수로 설명되는 몫을 뺀 나머지를 표준점수로 바꾼 값 · 금리 추세는 '얼마나 올랐나', RS 는 '경기·물가로 예상한 것보다 더 올랐나'</p>",
      ""
     ]
    ],
-   "sha256_old": "983df1eafc4dfbcd6c8e0490622784b67653a3d3564ad3b0b9f62b0efcf8ff1f",
-   "sha256_new": "fe8473470c077edfb116b8ec2f28c636198d5a3d99ea8b76bd516612c5ed4e7f"
+   "sha256_old": "e758ec2e6420ddaa5cf361fe3d38eaff4a5d061b3a7e20252e244cc78ee0f163",
+   "sha256_new": "64d881b83d72d7b7eb1b93cb12dc34acc4e701023442422e0b0d9aeb2a0f4c39"
   }
  }
 }

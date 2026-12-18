@@ -1,9 +1,9 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-18_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-19_v0.1.csv",
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
- "asof": "2026-12-16",
+ "asof": "2026-12-18",
  "pages": {
   "archive.html": {
    "edits": [
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "49b1ae1cdce608a2fe9f0f087ecfbc2c6cb35f622fdfb1c98ca705ede1e4668a",
-   "sha256_new": "3dc6cb0527ef9d42a68c20fec9324603d5c9d670a3d482ba34a550590d110a99"
+   "sha256_old": "5c4aa1568e32eba783e864d41fbc54fa6b708ca460e0be66ed0ff3f278c12ebf",
+   "sha256_new": "92b84553c59edfe4833ffe1a316e991a52e63bb5c8d04db603f8fbe48da55d19"
   },
   "index.html": {
    "edits": [
@@ -31,27 +31,27 @@
     [
      29567,
      "<span class='cp dn' data-last='45.9' data-exp='35.5'>QQQM 예상 <b>35.5%</b> <small>(−10.4%p)</small></span>",
-     "<span class='cp dn' data-last='45.9' data-exp='44.4'>QQQM 예상 <b>44.4%</b> <small>(−1.5%p)</small></span>"
+     "<span class='cp dn' data-last='45.9' data-exp='41.3'>QQQM 예상 <b>41.3%</b> <small>(−4.6%p)</small></span>"
     ],
     [
      29672,
      "<span class='cp on' data-last='22.0' data-exp='27.3'>달러 RP 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
-     "<span class='cp on' data-last='22.0' data-exp='22.8'>달러 RP 예상 <b>22.8%</b> <small>(+0.8%p)</small></span>"
+     "<span class='cp on' data-last='22.0' data-exp='24.4'>달러 RP 예상 <b>24.4%</b> <small>(+2.4%p)</small></span>"
     ],
     [
      29777,
      "<span class='cp on' data-last='22.0' data-exp='27.3'>KRX 금 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
-     "<span class='cp on' data-last='22.0' data-exp='22.8'>KRX 금 예상 <b>22.8%</b> <small>(+0.8%p)</small></span>"
+     "<span class='cp on' data-last='22.0' data-exp='24.4'>KRX 금 예상 <b>24.4%</b> <small>(+2.4%p)</small></span>"
     ],
     [
      30617,
      "10.4",
-     "0.0"
+     "3.1"
     ],
     [
      31037,
      "🇺🇸 QQQ 45.9% → <b>35.5%</b> (-10.4%p) · 🇺🇸 달러 RP 22.0% → <b>27.3%</b> (+5.3%p) · 🇰🇷 KRX 금 22.0% → <b>27.3%</b> (+5.3%p)",
-     "🇺🇸 QQQ 45.9% → <b>44.4%</b> (-1.5%p) · 🇺🇸 달러 RP 22.0% → <b>22.8%</b> (+0.8%p) · 🇰🇷 KRX 금 22.0% → <b>22.8%</b> (+0.8%p)"
+     "🇺🇸 QQQ 45.9% → <b>41.3%</b> (-4.6%p) · 🇺🇸 달러 RP 22.0% → <b>24.4%</b> (+2.4%p) · 🇰🇷 KRX 금 22.0% → <b>24.4%</b> (+2.4%p)"
     ],
     [
      34563,
@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "ec11df35f0da8fa90499dba4b860b33585681aca06bd7152fdd1f60dfea17593",
-   "sha256_new": "42b00e8514cfc3c95721ac60bb921ce8aeabe27a0c7c3de56454f33bd98c8fce"
+   "sha256_old": "a66f91f035c65cebe22ff1d17da2aee424538d986e5400067d4e83504fee9c99",
+   "sha256_new": "efd3246d6f562e0c47d02f809d13759872e8143c163be3504cd484ea2c501ce1"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "39bcc0d3efcc41d337831f77d53ee0ee1edfa7a6fc3b8f4f8cf3817af98faebf",
-   "sha256_new": "896352fc1a36b2e9d7a1211664bea3d4e61a6b9482f44d531037ecfc462d2bc3"
+   "sha256_old": "f74827d2c017f48fb56799f6d8dd019009be720ec8d07dabaeba2228f13eb29c",
+   "sha256_new": "45f10b3637766626b044ce7c7615261bf02ee2df159eb243d89eaf1f473f7ff7"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "036c3fae8c80753cf204acb6d24a187c5c063786e9b31f893f148c56d5baa5a7",
-   "sha256_new": "5d8461fa0e1702bd91dee034e5115fd8e85062560436075295098ba4f6326f9c"
+   "sha256_old": "7acc1306c33040227c79a94673ea4c5763d5063717ff16041e60f2b1c68354ec",
+   "sha256_new": "b76950cc4b225de555f1d641d5e1934940c0bbf305117e4a9a22535c67b65da5"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "8711e67e5ff890f2e8633e7fac608380542b1d65b042ab2a4da4ce1ff591b881",
-   "sha256_new": "a7fe2e2a102f934c98d5403ddafceb75c61c7f91b677e123e296620379528645"
+   "sha256_old": "031f0edfd05f677ac1e776535dea7ad49d884960405cbbf045b43041756a5349",
+   "sha256_new": "58daf361bcc3a142818e7e4194d190c0b1419e68369528613bb29764f7b22b14"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "e4d7315559abe3a86b02df4407b0c3abdfb337585aceadc500b309323bf71e9e",
-   "sha256_new": "96026c72084ed39c72a6edfced5c440c9411c8b91efcbc1ad18fbdb67e8945aa"
+   "sha256_old": "075261823ad00a03b9c1915ed4f5380da89c1ccf9863240bbd58071d4723f878",
+   "sha256_new": "477742f71db1728acf95ab9c7c4f75c0538e75b02387b1f30dd9000193f7004a"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "2c5cdb8a41283d2feb702d8d6e39cff39edddb7f586055a53088cfd9345619a8",
-   "sha256_new": "95f5cf702cc9917bec3c5118588c1f899f70f31e03e33c3ca0b389796695d338"
+   "sha256_old": "dc0107032b11cd3f03673e3813c0853cfdb68fb2d2621a1b52517c8cfb959e53",
+   "sha256_new": "0dbf6e61175309cd319fc81d91009d50ea750c89686f95ac0187b5af78784295"
   },
   "stocks.html": {
    "edits": [
@@ -137,13 +137,13 @@
     ],
     [
      14513,
-     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-15 · 미국 종가 12-16 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
+     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-17 · 미국 종가 12-18 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
      ""
     ],
     [
      15173,
      "12월 판정 입력 σ(Tech10 10종목) <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일은 12-08 비중으로 역산 · 같은 식의 QQQM 실제 종가 σ20 40.6% · σ60 31.9%(12-16, 01-04 판정부터 이 값)",
-     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-15 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
+     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 51일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-17 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
     ],
     [
      16115,
@@ -151,35 +151,35 @@
      "<p class='jl' data-jl='1'><span class='jt'>판정값</span>카드의 <b>모델 비중</b> 하나뿐입니다. 총자산 대비 비율이고, QQQ 종목은 <span class='rl' data-t='QQQ 실제 보유 비중(회사 단위, 2027-01-04 판정부터 · 현재 목표는 12-08 판정(QTOP 기준))'><span class='ko'>QTOP 시가총액 비중</span></span>으로 정한 몫(N3, 월 1회 판정)에 QQQ 전체 몫을 곱한 값입니다. <span class='rt'>참고</span> 표시 값(수익률·RSI·변동성·복합 모멘텀·지지·저항)은 비중 계산에 쓰지 않습니다.</p>"
     ],
     [
-     37258,
+     37262,
      "매도 시 보유기간 과세분 = 배당소득으로 봄 · 세후 50% 할인 = <b>모델 가정(Commander 가정)</b>, 세법 확정 아님",
      "매도 시 보유기간 과세분 = 배당소득(50% 할인 가정)"
     ],
     [
-     41082,
-     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>47.17%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
+     41108,
+     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>47.50%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
      ""
     ],
     [
-     77447,
+     91591,
      "<div class='s' data-proxy='GOOGL' style='font-size:.72em;color:#8b949e;margin:2px 0'>가격·지표 = GOOGL 가격으로 대리 · QQQ 비중 = GOOGL+GOOG 회사 합산</div>",
      ""
     ],
     [
-     134599,
-     "<details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul></details>",
-     "<ul class='q10n'><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul>"
+     134248,
+     "<ul class='q10n'><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li></ul><details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul></details>",
+     "<ul class='q10n'><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul>"
     ],
     [
-     185273,
-     "단기 강세 · 이익 전망 상향 · <b>상장 후 관측 부족 · 장기 모멘텀 비교 제외</b> · 12-15 QQQ 공시 보유 확인(3.17%)",
-     "단기 강세 · 이익 전망 상향"
+     149407,
+     "<details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul></details>",
+     "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "cf785acbba719525d39dd090d4f1016dc55c8726bb53758456fd8ba7c7db9b09",
-   "sha256_new": "e661692f103480d65de083eb184540e1910090308286a73b349db9b3ec1d3465"
+   "sha256_old": "56a9bd43c0237511bc65d63a6ba56ec29c2fa80d3fd88505ebd31543b4342957",
+   "sha256_new": "110f9da235d1084f76e8b1d37d305d2ea3209674b64728a51256cebaffaa99e1"
   },
-  "b/2026-12-18.html": {
+  "b/2026-12-19.html": {
    "edits": [
     [
      11095,
@@ -187,8 +187,8 @@
      ""
     ]
    ],
-   "sha256_old": "a744b32ff7200d9ed657e0a013cb05cfa35d6064123416c1e15ad700b03b3025",
-   "sha256_new": "3b299f52b08f977aceee6e12461654663a56945822b39e770d97c5df9f105311"
+   "sha256_old": "00b82cb0c7a531f6a9fc64179f3d76df613e7bf258e9605d7a947ed058a66d97",
+   "sha256_new": "1d3cf15f39982cc9f4305d968b0e49123f1823f97bb60edb7d870af6d13f7f0e"
   }
  },
  "sigma": {

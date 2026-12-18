@@ -1,67 +1,87 @@
 {
  "version": "qqqfilter_v0.1",
  "generator": "0.9.7.6",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "rules": "qqq_impact_rules_v0.2",
  "rules_sha256": "6e08229fa11904c24bdfe7deae742148b65e0641bc252269c97d469fdcb7dc3c",
  "weights": {
-  "file": "qqq10_select_2026-12-18_v0.1.json",
-  "holdings_asof": "2026-12-15",
-  "sha256": "3016a6f581bd7fd5c554ca5ad21bb76597ba5dd23117d0e5f29171c824d6a8fa",
+  "file": "qqq10_select_2026-12-19_v0.1.json",
+  "holdings_asof": "2026-12-17",
+  "sha256": "db63aa8d568590138bed0363cfddfdba3e060fe8b20e5878dbe1616934164340",
   "pct": {
-   "AAPL": 8.5716,
-   "MSFT": 5.6203,
-   "GOOGL": 5.3266,
-   "NVDA": 5.1606,
-   "AMZN": 4.8501,
-   "MU": 4.1537,
-   "META": 3.5083,
-   "TSLA": 3.4479,
-   "AMD": 3.3587,
-   "SPCX": 3.1682
+   "AAPL": 8.0736,
+   "NVDA": 5.5976,
+   "MSFT": 5.4883,
+   "GOOGL": 5.3248,
+   "AMZN": 4.7092,
+   "MU": 4.5114,
+   "AMD": 3.8466,
+   "META": 3.5245,
+   "TSLA": 3.3243,
+   "AVGO": 3.1149
   }
  },
  "pages": {
   "index.html": {
    "edits": [
     [
-     222411,
+     222254,
      "",
-     "<li data-score='0.79' data-kind='other'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-19</b> Ⓐ AMZN 카이퍼 위성 발사 예정 · Yahoo <span class='mlab' title='그 밖의 일정 · other 2 × AMZN 비중 5.0% ÷ 최대 6.4% 0.79 × 미확인 0.5'>영향 0.8</span></li>"
+     "<li data-score='0.79' data-kind='other'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-19</b> Ⓐ AMZN 카이퍼 위성 발사 예정 · Yahoo <span class='mlab' title='그 밖의 일정 · other 2 × AMZN 비중 4.6% ÷ 최대 5.9% 0.79 × 미확인 0.5'>영향 0.8</span></li>"
     ],
     [
-     222636,
-     "<p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 1건</p>",
+     222254,
+     "",
+     "<li data-score='0.37' data-kind='dividend'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-22</b> Ⓜ META 배당 지급 · Meta IR <span class='mlab' title='배당 일정: 가격 영향 작음 · dividend 1 × META 비중 4.4% ÷ 최대 5.9% 0.74 × 미확인 0.5'>영향 0.4</span></li>"
+    ],
+    [
+     222479,
+     "<p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 2건</p>",
      ""
     ],
     [
-     226376,
+     224408,
      "",
-     "<li data-nscore='5.00' data-nkind='policy' data-url='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/'><p><span class='mlab' title='통화정책 결정 · policy 10 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 미확인 0.5 × 시각 있음 1.0'>영향 5.0</span> 🇺🇸 AAPL · <b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li>"
+     "<li data-nscore='4.90' data-nkind='policy' data-url='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/'><p><span class='mlab' title='통화정책 결정 · policy 10 × AAPL 비중 5.8% ÷ 최대 종목 5.9% 0.98 × 미확인 0.5 × 시각 있음 1.0'>영향 4.9</span> 🇺🇸 AAPL · <b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함 · 전날 수집분)</small></p></li>"
     ],
     [
-     228089,
+     225183,
      "",
-     "<li data-nscore='2.00' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/'><p><span class='mlab' title='기타 · other 2 × AAPL 비중 6.4% ÷ 최대 종목 6.4% 1.00 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 AAPL · 🆕 <b>12-18 07:47</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/' rel='noopener'>애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fool 시황 시세표와 일치)</small></p></li>"
+     "<li data-nscore='2.99' data-nkind='index' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/'><p><span class='mlab' title='지수 흐름 · index 3 × GOOGL 비중 5.9% ÷ 최대 종목 5.9% 1.00 × 확인 1.0 × 시각 있음 1.0'>영향 3.0</span> 🇺🇸 GOOGL · 🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 GOOGL +0.92%(282.49달러) · 지수(나스닥 +1.92%)보다 약한 상승</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처 · 시세표 GOOG(C주) +1.2%(278.61달러)와는 종류가 다름)</small></p></li>"
     ],
     [
-     229123,
+     226021,
      "",
-     "<li data-nscore='1.98' data-nkind='other' data-url='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push'><p><span class='mlab' title='기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 GOOGL · 🆕 <b>12-18 00:45</b> · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처)</small></p></li>"
+     "<li data-nscore='2.00' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/'><p><span class='mlab' title='기타 · other 2 × MSFT 비중 5.9% ÷ 최대 종목 5.9% 1.00 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 MSFT · 🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 MSFT +2.95%(452.15달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(Fool 마감 시황 시세표(+2.9%)와 일치 · 단일 출처(같은 매체))</small></p></li>"
     ],
     [
-     229123,
+     226021,
      "",
-     "<li data-nscore='1.98' data-nkind='other' data-url='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/'><p><span class='mlab' title='기타 · other 2 × GOOGL 비중 6.3% ÷ 최대 종목 6.4% 0.99 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 GOOGL · <b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li>"
+     "<li data-nscore='1.96' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/'><p><span class='mlab' title='기타 · other 2 × AAPL 비중 5.8% ÷ 최대 종목 5.9% 0.98 × 확인 1.0 × 시각 있음 1.0'>영향 2.0</span> 🇺🇸 AAPL · 🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 AAPL +2.75%(337.76달러) · 마이크론 85억 달러 메모리 공급 계약(자체 5G 모뎀용)·마이크론 버지니아 10억 달러 투자</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 Fool 마감 시황 시세표(+2.7%)와 일치 · 계약 내용은 단일 출처)</small></p></li>"
     ],
     [
-     229128,
-     "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 4건</p>",
+     226021,
+     "",
+     "<li data-nscore='1.68' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/'><p><span class='mlab' title='기타 · other 2 × TSLA 비중 4.9% ÷ 최대 종목 5.9% 0.84 × 확인 1.0 × 시각 있음 1.0'>영향 1.7</span> 🇺🇸 TSLA · 🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 TSLA +4.6%(393.33달러) · 기술주 이틀째 상승</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 장중 +3.9%(Fool 스페이스X 기사)와 방향 일치)</small></p></li>"
+    ],
+    [
+     226021,
+     "",
+     "<li data-nscore='1.57' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/'><p><span class='mlab' title='기타 · other 2 × AMZN 비중 4.6% ÷ 최대 종목 5.9% 0.79 × 확인 1.0 × 시각 있음 1.0'>영향 1.6</span> 🇺🇸 AMZN · 🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기)</small></p></li>"
+    ],
+    [
+     227998,
+     "",
+     "<li data-nscore='1.48' data-nkind='other' data-url='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/'><p><span class='mlab' title='기타 · other 2 × META 비중 4.4% ÷ 최대 종목 5.9% 0.74 × 확인 1.0 × 시각 있음 1.0'>영향 1.5</span> 🇺🇸 META · 🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 META +1.2%(712.46달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기)</small></p></li>"
+    ],
+    [
+     229233,
+     "<p class='meta' data-qf='nwk'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 7건</p>",
      ""
     ]
    ],
-   "sha256_old": "f6dec354084c0d78ba80fbfef52744b3b38239ec6c790a187afdc842958db454",
-   "sha256_new": "b6f25a6a24a7e243be620c44e451b80fd5fd2d66e167213686e2a90fd6243d52"
+   "sha256_old": "3554b492510304149648a2c7338ed1aea92eb295ddf1d74e2ff69e0c61b11035",
+   "sha256_new": "cdf7da414686938f0332e4a48dd5fe7a4849a69ec223eb390975705e74368ce3"
   },
   "schedule.html": {
    "edits": [
@@ -106,69 +126,69 @@
      ""
     ]
    ],
-   "sha256_old": "ff53aeae7711469e7e999814f94904032acda9f75c2304ff46d445758383393c",
-   "sha256_new": "3df4f08f49a8e6a9bbbe5f63a785a6b42dc3637c4d9e4fde3bf0d59680611486"
+   "sha256_old": "e1b34b2bcf0b40984da4edece41c78683a3d2abcfc16b04efa1d411035fb1c49",
+   "sha256_new": "e59f5ed6b235bbc1f159bf057bb262401483bba5e49d1aeb84d496beff41eb1e"
   },
   "market.html": {
    "edits": [
     [
-     34717,
-     "\n<p class='meta' data-qf='news7'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 17건</p>",
+     34832,
+     "\n<p class='meta' data-qf='news7'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 23건</p>",
      ""
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 AAPL</h3><ul><li><p>🆕 <b>12-18 07:47</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/' rel='noopener'>애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fool 시황 시세표와 일치)</small></p></li><li><p><b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함)</small></p></li></ul>\n"
+     "<h3>🇺🇸 AAPL</h3><ul><li><p>🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 AAPL +2.75%(337.76달러) · 마이크론 85억 달러 메모리 공급 계약(자체 5G 모뎀용)·마이크론 버지니아 10억 달러 투자</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 Fool 마감 시황 시세표(+2.7%)와 일치 · 계약 내용은 단일 출처)</small></p></li><li><p><b>12-18 07:47</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/' rel='noopener'>애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fool 시황 시세표와 일치 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-16 02:09</b> · <a href='https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/' rel='noopener'>12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체, 다른 출처로 숫자 대조 안 함 · 전날 수집분)</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 MSFT</h3><ul><li><p>🆕 <b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 MSFT +4.0%(439.20달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)</small></p></li><li><p><b>12-16 17:47</b> · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small style='color:#a8a8a8'>— Motley Fool</small></p></li></ul>\n"
+     "<h3>🇺🇸 MSFT</h3><ul><li><p>🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 MSFT +2.95%(452.15달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(Fool 마감 시황 시세표(+2.9%)와 일치 · 단일 출처(같은 매체))</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 MSFT +4.0%(439.20달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li><li><p><b>12-16 17:47</b> · <a href='https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/' rel='noopener'>MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 GOOGL</h3><ul><li><p>🆕 <b>12-18 00:45</b> · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처)</small></p></li><li><p><b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <small style='color:#e3b341'>(단일 출처)</small></p></li></ul>\n"
+     "<h3>🇺🇸 GOOGL</h3><ul><li><p>🆕 <b>12-19 06:55</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/' rel='noopener'>12-18 GOOGL +0.92%(282.49달러) · 지수(나스닥 +1.92%)보다 약한 상승</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처 · 시세표 GOOG(C주) +1.2%(278.61달러)와는 종류가 다름)</small></p></li><li><p><b>12-18 00:45</b> · <a href='https://fool.com/investing/2026/12/17/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-for-its-enterprise-ai-push' rel='noopener'>구글, Workspace용 AI 에이전트 &#x27;Gemini minis&#x27; 공개 · 12-17 GOOGL +5.23%(279.92달러)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-17 12:00</b> · <a href='https://www.heygotrade.com/en/news/google-googl-stock-news-december-17-2026/' rel='noopener'>12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함)</a> <small style='color:#a8a8a8'>— Gotrade</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 AMZN</h3><ul><li><p>🆕 <b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)</small></p></li><li><p><b>12-14 12:00</b> · <a href='https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/' rel='noopener'>12-11 AMZN +1.00%(252.39달러) · 기술주 반등</a> <small style='color:#a8a8a8'>— Gotrade</small></p></li></ul>\n"
+     "<h3>🇺🇸 AMZN</h3><ul><li><p>🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기)</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li><li><p><b>12-14 12:00</b> · <a href='https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/' rel='noopener'>12-11 AMZN +1.00%(252.39달러) · 기술주 반등</a> <small style='color:#a8a8a8'>— Gotrade</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 META</h3><ul><li><p>🆕 <b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 META +3.8%(703.80달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)</small></p></li><li><p><b>12-12 07:20</b> · <a href='https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/' rel='noopener'>12-11 +5.9%(687.34달러) · Muse Ember 1.1 성능 결과·Edits 유료 요금제, 단일 원인 없음</a> <small style='color:#a8a8a8'>— MarketBeat</small> <small style='color:#e3b341'>(발행 시각은 수정 시각 기준)</small></p></li></ul>\n"
+     "<h3>🇺🇸 META</h3><ul><li><p>🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 META +1.2%(712.46달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기)</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 META +3.8%(703.80달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 TSLA</h3><ul><li><p>🆕 <b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 TSLA +3.4%(376.03달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)</small></p></li><li><p><b>12-13 05:50</b> · <a href='https://teslanorth.com/2026/12/12/tesla-holiday-update-rolling-out/' rel='noopener'>2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함)</a> <small style='color:#a8a8a8'>— TeslaNorth</small></p></li></ul>\n"
+     "<h3>🇺🇸 TSLA</h3><ul><li><p>🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 TSLA +4.6%(393.33달러) · 기술주 이틀째 상승</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 장중 +3.9%(Fool 스페이스X 기사)와 방향 일치)</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 TSLA +3.4%(376.03달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 CSCO <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262348043-market-movers-csco-20261214' rel='noopener'>12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상)</a> <small style='color:#a8a8a8'>— TradingKey</small> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)</small></p></li><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209' rel='noopener'>12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음)</a> <small style='color:#a8a8a8'>— TradingKey</small> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)</small></p></li></ul>\n"
+     "<h3>🇺🇸 CSCO <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262348043-market-movers-csco-20261214' rel='noopener'>12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상)</a> <small style='color:#a8a8a8'>— TradingKey</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-14 15:47</b> · <a href='https://www.tradingkey.com/news/market-movers/262342526-market-movers-csco-20261209' rel='noopener'>12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음)</a> <small style='color:#a8a8a8'>— TradingKey</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정 · 전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 PLTR <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-15 22:36</b> · <a href='https://www.macroaxis.com/in-the-news/PLTR' rel='noopener'>12-14 팔란티어 −2.19%(S&amp;P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도</a> <small style='color:#a8a8a8'>— Macroaxis</small> <small style='color:#e3b341'>(원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음)</small></p></li></ul>\n"
+     "<h3>🇺🇸 PLTR <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-15 22:36</b> · <a href='https://www.macroaxis.com/in-the-news/PLTR' rel='noopener'>12-14 팔란티어 −2.19%(S&amp;P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도</a> <small style='color:#a8a8a8'>— Macroaxis</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음 · 전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 PANW <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일)</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
+     "<h3>🇺🇸 PANW <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-17 05:17</b> · <a href='https://journalarta.com/en/2026/12/17/palo-alto-networks-gains-as-ai-attacks-intensify-demand-for-cyber-defenses/' rel='noopener'>12-15 팔로알토 +2.21%(439.64달러) · AI 공격 증가로 보안 수요, 차세대 보안 ARR 97.3억 달러(+66%)</a> <small style='color:#a8a8a8'>— Journal Arta</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(작은 매체 · 등락률은 전날 수집분(Fed Up Report +2.18%)과 근소 차이)</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일)</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ],
     [
-     34896,
+     35011,
      "",
-     "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small></p></li></ul>\n"
+     "<h3>🇺🇸 CRWD</h3><ul><li><p>🆕 <b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처)</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "0e92d90679a101f32886492ec654ba3ea8d6a6930d640a1b87e45f983f1370d9",
-   "sha256_new": "912c06d9b386d690f0c9ef169f944d590ac956cbec728499afbd39b50bff0928"
+   "sha256_old": "bce575b34055921f7728712db675a1759455a393638ee7719cf53cbf1018fce0",
+   "sha256_new": "f55b9cc63483fa7e35f54b9e428f3381046c1920bf90cd5ba0a7c05b9177a0d5"
   }
  },
  "decisions": [
@@ -178,7 +198,7 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.8501,
+   "weight_pct": 4.7092,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -188,17 +208,17 @@
   },
   {
    "tickers": [
-    "AAPL"
+    "META"
    ],
    "kind": "other",
-   "ticker": "AAPL",
-   "weight_pct": 8.5716,
+   "ticker": "META",
+   "weight_pct": 3.5245,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "영향 5.0 🇺🇸 AAPL · 12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함)",
+   "text": "미확인 12-22 Ⓜ META 배당 지급 · Meta IR 영향 0.4",
    "page": "index.html",
-   "list": "nwk"
+   "list": "wk"
   },
   {
    "tickers": [
@@ -206,11 +226,11 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 8.5716,
+   "weight_pct": 8.0736,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "영향 2.0 🇺🇸 AAPL · 🆕 12-18 07:47 · 애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러) — Motley Fool (단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fo",
+   "text": "영향 4.9 🇺🇸 AAPL · 12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함 · 전날 수집",
    "page": "index.html",
    "list": "nwk"
   },
@@ -220,25 +240,53 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 5.3266,
+   "weight_pct": 5.3248,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "영향 2.0 🇺🇸 GOOGL · 🆕 12-18 00:45 · 구글, Workspace용 AI 에이전트 'Gemini minis' 공개 · 12-17 GOOGL +5.23%(279.92달러) — Motley Fool (주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · ",
+   "text": "영향 3.0 🇺🇸 GOOGL · 🆕 12-19 06:55 · 12-18 GOOGL +0.92%(282.49달러) · 지수(나스닥 +1.92%)보다 약한 상승 — Motley Fool (단일 출처 · 시세표 GOOG(C주) +1.2%(278.61달러)와는 종류가 다름)",
    "page": "index.html",
    "list": "nwk"
   },
   {
    "tickers": [
-    "GOOGL"
+    "MSFT"
    ],
    "kind": "other",
-   "ticker": "GOOGL",
-   "weight_pct": 5.3266,
+   "ticker": "MSFT",
+   "weight_pct": 5.4883,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "영향 2.0 🇺🇸 GOOGL · 12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
+   "text": "영향 2.0 🇺🇸 MSFT · 🆕 12-19 06:55 · 12-18 MSFT +2.95%(452.15달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (Fool 마감 시황 시세표(+2.9%)와 일치 · 단일 출처(같은 매체))",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "AAPL"
+   ],
+   "kind": "other",
+   "ticker": "AAPL",
+   "weight_pct": 8.0736,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 2.0 🇺🇸 AAPL · 🆕 12-19 06:55 · 12-18 AAPL +2.75%(337.76달러) · 마이크론 85억 달러 메모리 공급 계약(자체 5G 모뎀용)·마이크론 버지니아 10억 달러 투자 — Motley Fool (주가는 Fool 마감 시황 시세표(+2.7%)와 일치",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.3243,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 1.7 🇺🇸 TSLA · 🆕 12-19 07:13 · 12-18 TSLA +4.6%(393.33달러) · 기술주 이틀째 상승 — Motley Fool (단일 출처(Fool 시세표) · 장중 +3.9%(Fool 스페이스X 기사)와 방향 일치)",
    "page": "index.html",
    "list": "nwk"
   },
@@ -248,7 +296,35 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.8501,
+   "weight_pct": 4.7092,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 1.6 🇺🇸 AMZN · 🆕 12-19 07:13 · 12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (단일 출처(Fool 시세표) · 시세표 시각 미표기)",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "META"
+   ],
+   "kind": "other",
+   "ticker": "META",
+   "weight_pct": 3.5245,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "영향 1.5 🇺🇸 META · 🆕 12-19 07:13 · 12-18 META +1.2%(712.46달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (단일 출처(Fool 시세표) · 시세표 시각 미표기)",
+   "page": "index.html",
+   "list": "nwk"
+  },
+  {
+   "tickers": [
+    "AMZN"
+   ],
+   "kind": "other",
+   "ticker": "AMZN",
+   "weight_pct": 4.7092,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -262,7 +338,7 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.5083,
+   "weight_pct": 3.5245,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -276,7 +352,7 @@
    ],
    "kind": "other",
    "ticker": "CSCO",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
@@ -290,7 +366,7 @@
    ],
    "kind": "other",
    "ticker": "TSLA",
-   "weight_pct": 3.4479,
+   "weight_pct": 3.3243,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -307,9 +383,9 @@
    ],
    "kind": "earnings",
    "ticker": "AAPL",
-   "weight_pct": 8.5716,
+   "weight_pct": 8.0736,
    "in_top10": true,
-   "effect_pctp": 0.5143,
+   "effect_pctp": 0.4844,
    "keep": true,
    "text": "추정 1월 말 Ⓐ AAPL · Ⓜ MSFT · Ⓜ META · Ⓣ TSLA12월 분기 실적 · 날짜 미발표 (예년 기준 추정)",
    "page": "schedule.html",
@@ -323,9 +399,9 @@
    ],
    "kind": "earnings",
    "ticker": "GOOGL",
-   "weight_pct": 5.3266,
+   "weight_pct": 5.3248,
    "in_top10": true,
-   "effect_pctp": 0.3196,
+   "effect_pctp": 0.3195,
    "keep": true,
    "text": "추정 2월 초 Ⓖ GOOGL · Ⓐ AMZN · Ⓟ PLTR4분기 실적 · 날짜 미발표 (추정)",
    "page": "schedule.html",
@@ -338,9 +414,9 @@
    ],
    "kind": "earnings",
    "ticker": "PANW",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
-   "effect_pctp": 0.1901,
+   "effect_pctp": 0.1869,
    "keep": false,
    "text": "추정 2월 중순 Ⓟ PANW · Ⓒ CSCO회계 2분기 실적 (PANW 02-12 무렵 추정) · 날짜 미발표 (MarketScreener 추정)",
    "page": "schedule.html",
@@ -352,9 +428,9 @@
    ],
    "kind": "earnings",
    "ticker": "CRWD",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
-   "effect_pctp": 0.1901,
+   "effect_pctp": 0.1869,
    "keep": false,
    "text": "추정 3월 초 Ⓒ CRWD4분기 실적 (03-02 무렵 추정) · 날짜 미발표 (추정)",
    "page": "schedule.html",
@@ -366,11 +442,11 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 8.5716,
+   "weight_pct": 8.0736,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 07:47 · 애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러) — Motley Fool (단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fool 시황 시세표와 일치)",
+   "text": "🆕 12-19 06:55 · 12-18 AAPL +2.75%(337.76달러) · 마이크론 85억 달러 메모리 공급 계약(자체 5G 모뎀용)·마이크론 버지니아 10억 달러 투자 — Motley Fool (주가는 Fool 마감 시황 시세표(+2.7%)와 일치 · 계약 내용은 단일 출처)",
    "page": "market.html",
    "list": "news7"
   },
@@ -380,11 +456,25 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 8.5716,
+   "weight_pct": 8.0736,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함)",
+   "text": "12-18 07:47 · 애플, 마이크론과 85억 달러 첨단 메모리 칩 계약으로 협력 확대(12-16 발표) · 12-17 AAPL +0.66%(328.73달러) — Motley Fool 미확인 (단일 출처(계약 원문 열어 보지 못함) · 주가는 같은 날 Fool 시황 시세표와 일치 ·",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "AAPL"
+   ],
+   "kind": "other",
+   "ticker": "AAPL",
+   "weight_pct": 8.0736,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 02:09 · 12-14 AAPL −1.77%(332.67달러) · 메모리 원가 상승(12월 분기 총이익률 45~46% 안내)·연준 인상·AI 지출 우려 — Journal Arta 미확인 (작은 매체, 다른 출처로 숫자 대조 안 함 · 전날 수집분)",
    "page": "market.html",
    "list": "news7"
   },
@@ -394,11 +484,11 @@
    ],
    "kind": "other",
    "ticker": "MSFT",
-   "weight_pct": 5.6203,
+   "weight_pct": 5.4883,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 07:34 · 12-17 MSFT +4.0%(439.20달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)",
+   "text": "🆕 12-19 06:55 · 12-18 MSFT +2.95%(452.15달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (Fool 마감 시황 시세표(+2.9%)와 일치 · 단일 출처(같은 매체))",
    "page": "market.html",
    "list": "news7"
   },
@@ -408,11 +498,25 @@
    ],
    "kind": "other",
    "ticker": "MSFT",
-   "weight_pct": 5.6203,
+   "weight_pct": 5.4883,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-16 17:47 · MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사) — Motley Fool",
+   "text": "12-18 07:34 · 12-17 MSFT +4.0%(439.20달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "MSFT"
+   ],
+   "kind": "other",
+   "ticker": "MSFT",
+   "weight_pct": 5.4883,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 17:47 · MSFT 2026년 약 −11%로 상장 뒤 11번째 하락 해 예상 · 필자는 큰 반등보다 완만한 해 전망(의견 기사) — Motley Fool 미확인 (전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -422,11 +526,11 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 5.3266,
+   "weight_pct": 5.3248,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 00:45 · 구글, Workspace용 AI 에이전트 'Gemini minis' 공개 · 12-17 GOOGL +5.23%(279.92달러) — Motley Fool (주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처)",
+   "text": "🆕 12-19 06:55 · 12-18 GOOGL +0.92%(282.49달러) · 지수(나스닥 +1.92%)보다 약한 상승 — Motley Fool (단일 출처 · 시세표 GOOG(C주) +1.2%(278.61달러)와는 종류가 다름)",
    "page": "market.html",
    "list": "news7"
   },
@@ -436,11 +540,25 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 5.3266,
+   "weight_pct": 5.3248,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade (단일 출처)",
+   "text": "12-18 00:45 · 구글, Workspace용 AI 에이전트 'Gemini minis' 공개 · 12-17 GOOGL +5.23%(279.92달러) — Motley Fool 미확인 (주가는 같은 날 Fool 시황 시세표(GOOG +5.1%)와 근사 · 제품 소식은 단일 출처 · 전",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "GOOGL"
+   ],
+   "kind": "other",
+   "ticker": "GOOGL",
+   "weight_pct": 5.3248,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-17 12:00 · 12-16 GOOGL +1.31%(266.00달러) · 종목 고유 재료 없이 기술주 동반 상승(QQQ +1.98%보다 약함) — Gotrade 미확인 (단일 출처 · 전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -450,11 +568,11 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.8501,
+   "weight_pct": 4.7092,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 07:34 · 12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)",
+   "text": "🆕 12-19 07:13 · 12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (단일 출처(Fool 시세표) · 시세표 시각 미표기)",
    "page": "market.html",
    "list": "news7"
   },
@@ -464,11 +582,25 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.8501,
+   "weight_pct": 4.7092,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-14 12:00 · 12-11 AMZN +1.00%(252.39달러) · 기술주 반등 — Gotrade",
+   "text": "12-18 07:34 · 12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "AMZN"
+   ],
+   "kind": "other",
+   "ticker": "AMZN",
+   "weight_pct": 4.7092,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-14 12:00 · 12-11 AMZN +1.00%(252.39달러) · 기술주 반등 — Gotrade 미확인 (전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -478,11 +610,11 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.5083,
+   "weight_pct": 3.5245,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 07:34 · 12-17 META +3.8%(703.80달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)",
+   "text": "🆕 12-19 07:13 · 12-18 META +1.2%(712.46달러) · 기술주 이틀째 상승(종목 고유 재료 없음) — Motley Fool (단일 출처(Fool 시세표) · 시세표 시각 미표기)",
    "page": "market.html",
    "list": "news7"
   },
@@ -492,11 +624,11 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.5083,
+   "weight_pct": 3.5245,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-12 07:20 · 12-11 +5.9%(687.34달러) · Muse Ember 1.1 성능 결과·Edits 유료 요금제, 단일 원인 없음 — MarketBeat (발행 시각은 수정 시각 기준)",
+   "text": "12-18 07:34 · 12-17 META +3.8%(703.80달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)",
    "page": "market.html",
    "list": "news7"
   },
@@ -506,11 +638,11 @@
    ],
    "kind": "other",
    "ticker": "TSLA",
-   "weight_pct": 3.4479,
+   "weight_pct": 3.3243,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "🆕 12-18 07:34 · 12-17 TSLA +3.4%(376.03달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처)",
+   "text": "🆕 12-19 07:13 · 12-18 TSLA +4.6%(393.33달러) · 기술주 이틀째 상승 — Motley Fool (단일 출처(Fool 시세표) · 장중 +3.9%(Fool 스페이스X 기사)와 방향 일치)",
    "page": "market.html",
    "list": "news7"
   },
@@ -520,11 +652,11 @@
    ],
    "kind": "other",
    "ticker": "TSLA",
-   "weight_pct": 3.4479,
+   "weight_pct": 3.3243,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-13 05:50 · 2026 홀리데이 업데이트(2026.44.25) 배포 시작 · 산타 모드·라이트쇼·Grok 문자(제품 소식, 주가 재료 약함) — TeslaNorth",
+   "text": "12-18 07:34 · 12-17 TSLA +3.4%(376.03달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)",
    "page": "market.html",
    "list": "news7"
   },
@@ -534,11 +666,11 @@
    ],
    "kind": "other",
    "ticker": "CSCO",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-14 15:47 · 12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상) — TradingKey (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)",
+   "text": "12-14 15:47 · 12-14 시스코 장 초반 +3.69% · AI 인프라·스플렁크 통합 기대(시각 표기 시간대 미상) — TradingKey 미확인 (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정 · 전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -548,11 +680,11 @@
    ],
    "kind": "other",
    "ticker": "CSCO",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-14 15:47 · 12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음) — TradingKey (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정)",
+   "text": "12-14 15:47 · 12-09 +3.04% 마감 · AI 인프라 수요·네트워크 교체 주기(시각 표기에 시간대 없음) — TradingKey 미확인 (원문 시각 12-14 2:47 PM, 시간대 미표기 → 싱가포르 시각 가정 · 전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -562,11 +694,11 @@
    ],
    "kind": "other",
    "ticker": "PLTR",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-15 22:36 · 12-14 팔란티어 −2.19%(S&P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도 — Macroaxis (원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음)",
+   "text": "12-15 22:36 · 12-14 팔란티어 −2.19%(S&P −1.15%와 동행) · 같은 날 펜타곤 드론 AI 대회 수상 보도 — Macroaxis 미확인 (원문 시각 미표기 → 확인 시각(늦은 쪽)으로 적음 · 전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -576,11 +708,25 @@
    ],
    "kind": "other",
    "ticker": "PANW",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-16 07:04 · 12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일) — The Fed Up Report(Substack)",
+   "text": "12-17 05:17 · 12-15 팔로알토 +2.21%(439.64달러) · AI 공격 증가로 보안 수요, 차세대 보안 ARR 97.3억 달러(+66%) — Journal Arta 미확인 (작은 매체 · 등락률은 전날 수집분(Fed Up Report +2.18%)과 근소 차이)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "PANW"
+   ],
+   "kind": "other",
+   "ticker": "PANW",
+   "weight_pct": 3.1149,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 07:04 · 12-15 팔로알토 +2.18% · 지수 하락 속 사이버보안 강세(근원 PPI 충격일) — The Fed Up Report(Substack) 미확인 (전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },
@@ -590,11 +736,25 @@
    ],
    "kind": "other",
    "ticker": "CRWD",
-   "weight_pct": 3.1682,
+   "weight_pct": 3.1149,
    "in_top10": false,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "12-16 07:04 · 12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등 — The Fed Up Report(Substack)",
+   "text": "🆕 12-19 07:13 · 12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수 — Motley Fool (장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처)",
+   "page": "market.html",
+   "list": "news7"
+  },
+  {
+   "tickers": [
+    "CRWD"
+   ],
+   "kind": "other",
+   "ticker": "CRWD",
+   "weight_pct": 3.1149,
+   "in_top10": false,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "12-16 07:04 · 12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등 — The Fed Up Report(Substack) 미확인 (전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   }

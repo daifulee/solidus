@@ -1,7 +1,7 @@
 {
  "version": "regime_live_v0.1",
- "date": "2026-12-18",
- "generated_utc": "2026-12-17T23:39Z",
+ "date": "2026-12-19",
+ "generated_utc": "2026-12-18T22:57Z",
  "info_only": true,
  "note": "정보용 · 비중에 안 씀 (사전등록 검정 377개 중 채택 0)",
  "status": {
@@ -55,8 +55,21 @@
    },
    "이익수정(OpenAP)": "2025-11-30"
   },
-  "알림": [],
-  "input_csv": "regime_input_gold_breadth_2026-12-18.csv"
+  "알림": [
+   "FRED DGS10 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED SP500 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED CBBTCUSD 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED VIXCLS 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED BAA10Y 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED WRESBAL 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED WTREGEN 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED RRPONTSYD 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2026-10-18: HTTP Error 403: Forbidden",
+   "FRED WALCL 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2026-10-17: HTTP Error 403: Forbidden",
+   "FRED NFCI 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-10-12: HTTP Error 403: Forbidden",
+   "FRED DTWEXBGS 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-10-12: HTTP Error 403: Forbidden",
+   "FRED ICSA 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2026-10-13: HTTP Error 403: Forbidden"
+  ],
+  "input_csv": "regime_input_gold_breadth_2026-12-19.csv"
  },
  "axis": {
   "confirmed": {
@@ -67,7 +80,7 @@
    "Ia": 0.336,
    "Ie": -0.2052,
    "I": 0.095,
-   "LQ": 0.093,
+   "LQ": 0.1031,
    "MF": -0.6215,
    "SE": -0.158,
    "p": {
@@ -88,7 +101,7 @@
     "g_SE_breadth": 0.7219,
     "g_LQ_res": 0.1183,
     "g_LQ_cb": -0.0766,
-    "g_LQ_loan": 0.0997,
+    "g_LQ_loan": 0.124,
     "g_LQ_sloos": 0.0701
    },
    "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -97,35 +110,35 @@
    "month": "2026-12",
    "window": "realtime",
    "provisional": true,
-   "G": 0.0765,
+   "G": 0.1085,
    "Ia": 0.5507,
-   "Ie": -0.112,
-   "I": 0.2533,
-   "LQ": 0.102,
-   "MF": -0.7674,
-   "SE": 0.155,
+   "Ie": -1.0958,
+   "I": -0.253,
+   "LQ": 0.1379,
+   "MF": -0.7566,
+   "SE": 0.1708,
    "p": {
-    "goldilocks": 0.2122,
-    "reflation": 0.3183,
-    "stagflation": 0.2817,
-    "disinfl": 0.1878
+    "goldilocks": 0.3258,
+    "reflation": 0.2173,
+    "stagflation": 0.1828,
+    "disinfl": 0.274
    },
-   "top": "reflation",
-   "p_max": 0.3183,
+   "top": "goldilocks",
+   "p_max": 0.3258,
    "mixed": true,
    "groups": {
     "g_MF_cred": 0.01,
     "g_MF_usd": -0.9722,
     "g_MF_tp": 0.2152,
-    "g_MF_btc": -1.4661,
-    "g_SE_vol": -0.726,
-    "g_SE_breadth": 0.8524,
+    "g_MF_btc": -1.4359,
+    "g_SE_vol": -0.7073,
+    "g_SE_breadth": 0.8546,
     "g_LQ_res": 0.2351,
     "g_LQ_cb": -0.0289,
-    "g_LQ_loan": -0.0431,
+    "g_LQ_loan": 0.0425,
     "g_LQ_sloos": 0.07
    },
-   "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
+   "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
   },
   "trail": [
    {
@@ -136,7 +149,7 @@
     "Ia": -0.2014,
     "Ie": -1.344,
     "I": -0.7715,
-    "LQ": 0.4734,
+    "LQ": 0.4728,
     "MF": -0.3097,
     "SE": -0.1723,
     "p": {
@@ -157,7 +170,7 @@
      "g_SE_breadth": -0.4975,
      "g_LQ_res": -0.1522,
      "g_LQ_cb": 0.3081,
-     "g_LQ_loan": 0.5329,
+     "g_LQ_loan": 0.5313,
      "g_LQ_sloos": 0.4259
     },
     "label_ko": "약한 D(성장↓·물가↓) 침체"
@@ -170,7 +183,7 @@
     "Ia": -0.5075,
     "Ie": -0.6756,
     "I": -0.5957,
-    "LQ": 0.6887,
+    "LQ": 0.6891,
     "MF": -0.2669,
     "SE": 0.2912,
     "p": {
@@ -191,7 +204,7 @@
      "g_SE_breadth": 0.1645,
      "g_LQ_res": -0.0951,
      "g_LQ_cb": 0.5525,
-     "g_LQ_loan": 0.7504,
+     "g_LQ_loan": 0.7514,
      "g_LQ_sloos": 0.4252
     },
     "label_ko": "중립 · D(성장↓·물가↓) 침체 쪽"
@@ -204,7 +217,7 @@
     "Ia": -0.3239,
     "Ie": -0.7618,
     "I": -0.5291,
-    "LQ": 0.5529,
+    "LQ": 0.5532,
     "MF": 0.0621,
     "SE": 0.3965,
     "p": {
@@ -225,7 +238,7 @@
      "g_SE_breadth": 0.6259,
      "g_LQ_res": -0.0822,
      "g_LQ_cb": 0.4552,
-     "g_LQ_loan": 0.8011,
+     "g_LQ_loan": 0.802,
      "g_LQ_sloos": 0.135
     },
     "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
@@ -238,7 +251,7 @@
     "Ia": -0.0381,
     "Ie": -1.3061,
     "I": -0.6613,
-    "LQ": 0.3515,
+    "LQ": 0.361,
     "MF": -0.4333,
     "SE": -0.4931,
     "p": {
@@ -259,7 +272,7 @@
      "g_SE_breadth": 0.5874,
      "g_LQ_res": 0.0335,
      "g_LQ_cb": -0.0002,
-     "g_LQ_loan": 0.6595,
+     "g_LQ_loan": 0.6823,
      "g_LQ_sloos": 0.1348
     },
     "label_ko": "약한 G(성장↑·물가↓) 골디락스"
@@ -272,7 +285,7 @@
     "Ia": 0.3016,
     "Ie": -0.4355,
     "I": -0.0396,
-    "LQ": 0.1317,
+    "LQ": 0.1296,
     "MF": -0.34,
     "SE": -0.2234,
     "p": {
@@ -293,7 +306,7 @@
      "g_SE_breadth": -0.0098,
      "g_LQ_res": -0.0468,
      "g_LQ_cb": -0.3204,
-     "g_LQ_loan": 0.5343,
+     "g_LQ_loan": 0.5295,
      "g_LQ_sloos": 0.1346
     },
     "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
@@ -306,7 +319,7 @@
     "Ia": 0.6788,
     "Ie": 0.6487,
     "I": 0.7075,
-    "LQ": 0.0983,
+    "LQ": 0.0969,
     "MF": -0.4009,
     "SE": -0.3865,
     "p": {
@@ -327,7 +340,7 @@
      "g_SE_breadth": -0.8862,
      "g_LQ_res": 0.3042,
      "g_LQ_cb": -0.3348,
-     "g_LQ_loan": 0.448,
+     "g_LQ_loan": 0.4446,
      "g_LQ_sloos": -0.1951
     },
     "label_ko": "약한 O(성장↑·물가↑) 과열"
@@ -340,7 +353,7 @@
     "Ia": 1.1282,
     "Ie": 0.7554,
     "I": 0.9911,
-    "LQ": -0.0984,
+    "LQ": -0.1057,
     "MF": -0.2504,
     "SE": 0.1276,
     "p": {
@@ -361,7 +374,7 @@
      "g_SE_breadth": -0.3059,
      "g_LQ_res": 0.063,
      "g_LQ_cb": -0.5928,
-     "g_LQ_loan": 0.4766,
+     "g_LQ_loan": 0.4592,
      "g_LQ_sloos": -0.1949
     },
     "label_ko": "약한 O(성장↑·물가↑) 과열"
@@ -374,7 +387,7 @@
     "Ia": 0.2173,
     "Ie": 0.2521,
     "I": 0.2673,
-    "LQ": 0.0199,
+    "LQ": 0.0237,
     "MF": -0.4463,
     "SE": 0.2384,
     "p": {
@@ -395,7 +408,7 @@
      "g_SE_breadth": 0.1029,
      "g_LQ_res": 0.2927,
      "g_LQ_cb": -0.2228,
-     "g_LQ_loan": 0.1592,
+     "g_LQ_loan": 0.1683,
      "g_LQ_sloos": -0.1946
     },
     "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -408,7 +421,7 @@
     "Ia": -0.0211,
     "Ie": -0.3105,
     "I": -0.1427,
-    "LQ": 0.1147,
+    "LQ": 0.1244,
     "MF": -0.2376,
     "SE": 0.3215,
     "p": {
@@ -429,7 +442,7 @@
      "g_SE_breadth": -0.0397,
      "g_LQ_res": -0.0521,
      "g_LQ_cb": -0.3155,
-     "g_LQ_loan": 0.167,
+     "g_LQ_loan": 0.1901,
      "g_LQ_sloos": 0.4614
     },
     "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
@@ -442,7 +455,7 @@
     "Ia": -0.3072,
     "Ie": -0.0734,
     "I": -0.1672,
-    "LQ": 0.2695,
+    "LQ": 0.2806,
     "MF": -0.1902,
     "SE": -0.1034,
     "p": {
@@ -463,7 +476,7 @@
      "g_SE_breadth": -0.9727,
      "g_LQ_res": -0.0082,
      "g_LQ_cb": -0.058,
-     "g_LQ_loan": 0.2356,
+     "g_LQ_loan": 0.2622,
      "g_LQ_sloos": 0.4607
     },
     "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
@@ -476,7 +489,7 @@
     "Ia": 0.1373,
     "Ie": 0.2311,
     "I": 0.2164,
-    "LQ": 0.3438,
+    "LQ": 0.3594,
     "MF": -0.1721,
     "SE": 0.2638,
     "p": {
@@ -497,7 +510,7 @@
      "g_SE_breadth": 0.0797,
      "g_LQ_res": 0.0748,
      "g_LQ_cb": -0.0461,
-     "g_LQ_loan": 0.3194,
+     "g_LQ_loan": 0.3566,
      "g_LQ_sloos": 0.46
     },
     "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -510,7 +523,7 @@
     "Ia": 0.336,
     "Ie": -0.2052,
     "I": 0.095,
-    "LQ": 0.093,
+    "LQ": 0.1031,
     "MF": -0.6215,
     "SE": -0.158,
     "p": {
@@ -531,7 +544,7 @@
      "g_SE_breadth": 0.7219,
      "g_LQ_res": 0.1183,
      "g_LQ_cb": -0.0766,
-     "g_LQ_loan": 0.0997,
+     "g_LQ_loan": 0.124,
      "g_LQ_sloos": 0.0701
     },
     "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -540,35 +553,35 @@
     "month": "2026-12",
     "window": "realtime",
     "provisional": true,
-    "G": 0.0765,
+    "G": 0.1085,
     "Ia": 0.5507,
-    "Ie": -0.112,
-    "I": 0.2533,
-    "LQ": 0.102,
-    "MF": -0.7674,
-    "SE": 0.155,
+    "Ie": -1.0958,
+    "I": -0.253,
+    "LQ": 0.1379,
+    "MF": -0.7566,
+    "SE": 0.1708,
     "p": {
-     "goldilocks": 0.2122,
-     "reflation": 0.3183,
-     "stagflation": 0.2817,
-     "disinfl": 0.1878
+     "goldilocks": 0.3258,
+     "reflation": 0.2173,
+     "stagflation": 0.1828,
+     "disinfl": 0.274
     },
-    "top": "reflation",
-    "p_max": 0.3183,
+    "top": "goldilocks",
+    "p_max": 0.3258,
     "mixed": true,
     "groups": {
      "g_MF_cred": 0.01,
      "g_MF_usd": -0.9722,
      "g_MF_tp": 0.2152,
-     "g_MF_btc": -1.4661,
-     "g_SE_vol": -0.726,
-     "g_SE_breadth": 0.8524,
+     "g_MF_btc": -1.4359,
+     "g_SE_vol": -0.7073,
+     "g_SE_breadth": 0.8546,
      "g_LQ_res": 0.2351,
      "g_LQ_cb": -0.0289,
-     "g_LQ_loan": -0.0431,
+     "g_LQ_loan": 0.0425,
      "g_LQ_sloos": 0.07
     },
-    "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
+    "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
    }
   ]
  },
@@ -577,8 +590,8 @@
   "fred_fail": [],
   "alfred_new": [],
   "alfred_fail": [],
-  "gspc_last": "2026-12-17",
-  "rsp_spy_last": "2026-12-17"
+  "gspc_last": "2026-12-18",
+  "rsp_spy_last": "2026-12-18"
  },
  "notes": [],
  "reference": {

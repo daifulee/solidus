@@ -10,54 +10,49 @@
      ""
     ],
     [
-     65455,
+     65468,
      "현재 비중 가상 낙폭",
      "모델 낙폭"
     ],
     [
-     65739,
-     "<span class='sg' data-dayhold='1'>모델 일간 <b style='color:#d29922'>계산 보류</b> (🇺🇸 미국 종가 12-16 그대로 · 새 종가 없음)",
-     "<span class='sg'>모델 일간 <b style='color:#f0883e'>+0.72%</b> (12-17 → 12-18)"
-    ],
-    [
-     67151,
+     67133,
      "Tech10 ",
      ""
     ],
     [
-     67610,
+     67592,
      "Tech10 ",
      ""
     ],
     [
-     124453,
+     124615,
      "Tech10",
      "QQQ"
     ],
     [
-     125455,
+     125617,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "08cb24bd16e7e5d849ab03d7a457bfd49cd1724a5a523e836563a753db31276e",
-   "sha256_new": "77a3375aaadbf6ab7e11ddc037f3c2ab415c033a4795e1ec65dabe8142d7be72"
+   "sha256_old": "22e652afc65b86b91a22b30273109d9cac1804d38f9d6fec3790200dbd57afe9",
+   "sha256_new": "fd39e37fc4cd85dcb68e0c4740843d93ad16eb7e391463fc75311677a3530366"
   },
   "schedule.html": {
    "edits": [
     [
-     40981,
+     41229,
      "Tech10",
      "QQQ"
     ],
     [
-     41988,
+     42231,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "331a9d7aedca2c8c36d2256e83e98007b9b483fa77648144edbb985965af90d3",
-   "sha256_new": "97cfe7aa7049aef719023f1b8192cbb8427d89b798bd498071e4c89e0878ccaf"
+   "sha256_old": "3fa41320c0034c9c3936a8e7011ae6c4db71f118e7a4e144cd139be36138e416",
+   "sha256_new": "0bf2a1a79cee516dae402865347079fc14a1340b22b7c5b6745acdf3075db210"
   },
   "method.html": {
    "edits": [
@@ -83,39 +78,39 @@
      ""
     ]
    ],
-   "sha256_old": "d3299fed49f455bdb902dd4dc5575a7e910f2df66601b072277d24a874965a08",
-   "sha256_new": "4b143bc1ccd1c6c20ae649858826481106c602a67f1eb082b28e2d9d60e75c32"
+   "sha256_old": "e47568fd7878808f32fe3056bf935199a9abb2a120bd122ac048ffed74c4694c",
+   "sha256_new": "7e89d05840ce06fd9811b791aea7f864e8d51dc25dec5b7fbe33c3f954143716"
   },
   "perf.html": {
    "edits": [
     [
-     95816,
+     95823,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     96217,
+     96224,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     100056,
+     100063,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     100135,
+     100142,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     220080,
+     220087,
      "~2026-12-08",
      "~2026-12"
     ]
    ],
-   "sha256_old": "1162d266c33a4b0edf2fa0460997a8df0777ed0d7f78d02dd34b72b45d89738c",
-   "sha256_new": "bb8d3ccf8225e82ed1fc8d0dcd2f72e7456e64b11bd225f37f610a5393d7c371"
+   "sha256_old": "c03951ba9f31df639254dc5bf4f47c2714c8f7b94ccca407f6d37f9f9d62c8e7",
+   "sha256_new": "bb31bfdf3fb1e2b5dc36bb6e672e7a739a43f61c00b8226365542751e2286c61"
   },
   "market.html": {
    "edits": [
@@ -125,11 +120,9 @@
      ""
     ]
    ],
-   "sha256_old": "fb20cf5640778d8c045a2d211c9b496bc6a4103d1a4cf1207a82e008e468bc73",
-   "sha256_new": "8056639974d288040ffda69cdf3fcdb98c652879939216bbd9ebea45641a6e77"
+   "sha256_old": "3153f2ee94d884590e05e8b460a079fd228c17678316ca9c33ad83d3ff53eb25",
+   "sha256_new": "7cd939640b5315b0aa20517899ce2b69ae4813eaffa67eb79a1aaeaae84058fb"
   }
  },
- "hold": [
-  "🇺🇸 미국 종가 12-16 그대로 · 새 종가 없음"
- ]
+ "hold": []
 }

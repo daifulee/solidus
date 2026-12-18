@@ -6,17 +6,17 @@
    "edits": [
     [
      25797,
-     "<text x='182.7' y='124.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111' data-inlab='1'>QQQM</text><text x='182.7' y='138.5' text-anchor='middle' font-size='11.5' fill='#111'>44.4%</text>",
+     "<text x='181.3' y='117.6' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111' data-inlab='1'>QQQM</text><text x='181.3' y='131.6' text-anchor='middle' font-size='11.5' fill='#111'>41.3%</text>",
      ""
     ],
     [
      28033,
      "",
-     "<polyline points='211.5,122.4 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>44.4%</tspan></text>"
+     "<polyline points='209.2,112.7 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>41.3%</tspan></text>"
     ]
    ],
-   "sha256_old": "d94afcb80cb3dc9b9f7b8af5939981ba9ae3d31e457cfdffe8b3884dce5b64db",
-   "sha256_new": "4291459e34eb05cc247ac4115d9117fcdce2792395b6b6abfb91cfa3d78bce3e"
+   "sha256_old": "da7c5a0552f85cade5a1b39f619f0361d0c3c87febda5bcb3a5d3061171786e3",
+   "sha256_new": "f41ef50bb8a843861ce34c3bed3be421ffaebd93e6314a125b277647edecc2dd"
   }
  }
 }
