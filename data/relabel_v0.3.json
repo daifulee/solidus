@@ -281,8 +281,8 @@
      "Tech10 원문 시세 갱신"
     ]
    ],
-   "sha256_old": "97343116a3ca7025a23a6fc0e904114d563abda5d0c9df1528899b665ffa1440",
-   "sha256_new": "dca81a10b8e3157aef9d112a30e44787987a965ef204e87bab02d9a9f1582a2f"
+   "sha256_old": "0f6a636e0b30e2452ac50713727973e83f31280a1d9cdd70bf16f9ca7785fcd2",
+   "sha256_new": "502ffb7aa88f9eb4389cd6a7ef1bba1e9bf649b9faba6e117c4c3f27677a77d8"
   },
   "b/2026-12-18.html": {
    "edits": [
@@ -412,8 +412,8 @@
      "QQQ 구성 비중(Tech10 순위 입력)"
     ]
    ],
-   "sha256_old": "8eb5ca9fbf982652ba1e55aca870b75ebfd90d624a673cc640700c547ac2abf9",
-   "sha256_new": "2c6df16be5f589848bcb5ee027f1f90b58117566f0cb56601b2b74464c6adbc3"
+   "sha256_old": "5014f8c5a08e7a780e00806a0d2c0f531dbed6a937ee12556cc1af8403b2d8ec",
+   "sha256_new": "7f9ae7120bebe9b399a178d7b41a1cf206fa546ae5f5670fa2c43c7acd19d817"
   },
   "archive.html": {
    "edits": [
@@ -659,8 +659,8 @@
      "Tech10 주식"
     ]
    ],
-   "sha256_old": "c002873200e8a99256804e1f173eb4b4f3dc524b229791f29ada1d7ad72190b2",
-   "sha256_new": "6c1a631e13be4c81cd10f0755465d2bf4f6d3f4b06632600bd044022e036e927"
+   "sha256_old": "832b72a30b2a040e951e6ec7f2d98140217d2259ca0f4514d82ac7e695b9bab9",
+   "sha256_new": "13d9b0184ac2429b16a6bac3cf5524c10abc31af4c76612c1c2106914ee18336"
   },
   "method.html": {
    "edits": [
@@ -818,8 +818,8 @@
      "Tech10 원문"
     ]
    ],
-   "sha256_old": "8747c8ba0417db1ecb9a4af0e97ee7e4410ab04b7ac4169e1af709a1e9e5549c",
-   "sha256_new": "4eb90c8506cf338e74612bfe860bb4de728cc05d0c52b3955588f32920c51bd3"
+   "sha256_old": "6bb01208f3f12ad554965fe29b44b777af6fade9a2dfabd3454ba660e488f282",
+   "sha256_new": "e5241a4ae80c603e7d075f7dcb424b7a1366ebdabfbcd9d6152fd5c357b7aa6d"
   },
   "stocks.html": {
    "edits": [
