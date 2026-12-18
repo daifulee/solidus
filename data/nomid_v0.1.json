@@ -1,0 +1,49 @@
+{
+ "version": "nomid_v0.1",
+ "generator": "0.9.7.28",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     29455,
+     "",
+     "<div class='tgc'><span class='sg'>판정 비중 변경: <b style='color:#8b949e'>없음</b><span class=sp> ·</span></span> <span class='sg'>판정일 아님</span></div>"
+    ],
+    [
+     29531,
+     "",
+     "<div class='s' data-rbnote='1' style='font-size:.7em;color:#8b949e;margin:0 0 3px'>01-04 판정 규칙으로 돌린 추정: σ = 🇺🇸 QQQM 종가(12-16) σ20 40.6% · σ60 31.9% → QQQ 몫 39.4% · 매일 바뀜 · 매매 아님</div>"
+    ],
+    [
+     29970,
+     "",
+     "<p class='meta' data-usline='1' style='margin:4px 0 0;font-size:.72em'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 🇺🇸 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>"
+    ]
+   ],
+   "sha256_old": "8b27ebd81edc6e0fbe6eb09b4a825f0f3d41cc2daba1ad110954804c35488797",
+   "sha256_new": "788841058f28d0ab525bf350924a02ec4efc0462ace25cc30860335800ed88f6"
+  },
+  "stocks.html": {
+   "edits": [
+    [
+     44894,
+     "→ 01-04 예상 비중(총자산 기준) <b>35.5%</b>",
+     "→ QQQ 몫 = min(80%, 16% ÷ 40.6%) = <b>39.4%</b>(안 A 몫 안에서의 비율) × 안 A 몫 90%(K-GATE OFF면 90%) = 총자산 기준 <b>35.5%</b>(= 위 01-04 예상 · 대시보드 알약)"
+    ]
+   ],
+   "sha256_old": "7cac8223c5e538a59d06fc8420ceabb4d4637475ef71de45d1381bfbc6f894c8",
+   "sha256_new": "1e89f81500af2cc186f869d91128b6735ee3c648782a5f6d7372337c823067f1"
+  },
+  "b/2026-12-17.html": {
+   "edits": [
+    [
+     13084,
+     "",
+     "<p class='meta' data-usline='1'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 🇺🇸 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>"
+    ]
+   ],
+   "sha256_old": "ed1cd2f292c155b1081cdb2e1764ab84791408bb880dfaae4032648d60701e9a",
+   "sha256_new": "800f29656234d5759da775a3cdf9b73c6d9aba332298adb05fd88af3a8eff958"
+  }
+ }
+}
