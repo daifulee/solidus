@@ -1,7 +1,7 @@
 {
  "version": "regime_live_v0.1",
- "date": "2026-12-19",
- "generated_utc": "2026-12-18T22:57Z",
+ "date": "2026-12-20",
+ "generated_utc": "2026-12-19T22:46Z",
  "info_only": true,
  "note": "정보용 · 비중에 안 씀 (사전등록 검정 377개 중 채택 0)",
  "status": {
@@ -69,7 +69,7 @@
    "FRED DTWEXBGS 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-10-12: HTTP Error 403: Forbidden",
    "FRED ICSA 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2026-10-13: HTTP Error 403: Forbidden"
   ],
-  "input_csv": "regime_input_gold_breadth_2026-12-19.csv"
+  "input_csv": "regime_input_gold_breadth_2026-12-20.csv"
  },
  "axis": {
   "confirmed": {
@@ -115,8 +115,8 @@
    "Ie": -1.0958,
    "I": -0.253,
    "LQ": 0.1379,
-   "MF": -0.7566,
-   "SE": 0.1708,
+   "MF": -0.7387,
+   "SE": 0.1331,
    "p": {
     "goldilocks": 0.3258,
     "reflation": 0.2173,
@@ -130,9 +130,9 @@
     "g_MF_cred": 0.01,
     "g_MF_usd": -0.9722,
     "g_MF_tp": 0.2152,
-    "g_MF_btc": -1.4359,
+    "g_MF_btc": -1.3858,
     "g_SE_vol": -0.7073,
-    "g_SE_breadth": 0.8546,
+    "g_SE_breadth": 0.8047,
     "g_LQ_res": 0.2351,
     "g_LQ_cb": -0.0289,
     "g_LQ_loan": 0.0425,
@@ -558,8 +558,8 @@
     "Ie": -1.0958,
     "I": -0.253,
     "LQ": 0.1379,
-    "MF": -0.7566,
-    "SE": 0.1708,
+    "MF": -0.7387,
+    "SE": 0.1331,
     "p": {
      "goldilocks": 0.3258,
      "reflation": 0.2173,
@@ -573,9 +573,9 @@
      "g_MF_cred": 0.01,
      "g_MF_usd": -0.9722,
      "g_MF_tp": 0.2152,
-     "g_MF_btc": -1.4359,
+     "g_MF_btc": -1.3858,
      "g_SE_vol": -0.7073,
-     "g_SE_breadth": 0.8546,
+     "g_SE_breadth": 0.8047,
      "g_LQ_res": 0.2351,
      "g_LQ_cb": -0.0289,
      "g_LQ_loan": 0.0425,

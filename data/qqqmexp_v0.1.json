@@ -1,7 +1,7 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-19_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-20_v0.1.csv",
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
  "asof": "2026-12-18",
  "pages": {
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "5c4aa1568e32eba783e864d41fbc54fa6b708ca460e0be66ed0ff3f278c12ebf",
-   "sha256_new": "92b84553c59edfe4833ffe1a316e991a52e63bb5c8d04db603f8fbe48da55d19"
+   "sha256_old": "c4bc789086669529f5cd8ac7a852392bcb56e33d12426f4d6b2278f532d5eee0",
+   "sha256_new": "32e74e495cde2c3e35d07721d17257069ee4a7f970cb87023fd773d6b3ac65c7"
   },
   "index.html": {
    "edits": [
@@ -46,7 +46,7 @@
     [
      30617,
      "10.4",
-     "3.1"
+     "0.0"
     ],
     [
      31037,
@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "a66f91f035c65cebe22ff1d17da2aee424538d986e5400067d4e83504fee9c99",
-   "sha256_new": "efd3246d6f562e0c47d02f809d13759872e8143c163be3504cd484ea2c501ce1"
+   "sha256_old": "0e6ad5221282334c6cb15c80a9fbbd86aff713cfdd7a1a6a45733819017a60e0",
+   "sha256_new": "9f2481ce95bae42f59f18eefec467b0076600354b52c509c1910496c421cd2b6"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "f74827d2c017f48fb56799f6d8dd019009be720ec8d07dabaeba2228f13eb29c",
-   "sha256_new": "45f10b3637766626b044ce7c7615261bf02ee2df159eb243d89eaf1f473f7ff7"
+   "sha256_old": "63a5a404c1bbf2ec5419d5136a5f8689ecd69231e1c73f92170b8a721af8b897",
+   "sha256_new": "4fd17ec11423961313109ecbde5ffe4bd380d4fc66b689211fb4753c85a94884"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "7acc1306c33040227c79a94673ea4c5763d5063717ff16041e60f2b1c68354ec",
-   "sha256_new": "b76950cc4b225de555f1d641d5e1934940c0bbf305117e4a9a22535c67b65da5"
+   "sha256_old": "878983be8e1a4be3a169f9a38f5fec2858a1c33e98371eb49b650b94a6ecaf15",
+   "sha256_new": "549076601d5b70e5b3cd6788c3e60329618bcba76ecbe063de5c6cd7c989ee12"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "031f0edfd05f677ac1e776535dea7ad49d884960405cbbf045b43041756a5349",
-   "sha256_new": "58daf361bcc3a142818e7e4194d190c0b1419e68369528613bb29764f7b22b14"
+   "sha256_old": "e462befe0a0d3aa92760d006ae49080c83aa36b4297a7b363518eea3af69970a",
+   "sha256_new": "298aad8331d713cf56910f2503a6da8eb47f2bf00c5084b799772e26c1567831"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "075261823ad00a03b9c1915ed4f5380da89c1ccf9863240bbd58071d4723f878",
-   "sha256_new": "477742f71db1728acf95ab9c7c4f75c0538e75b02387b1f30dd9000193f7004a"
+   "sha256_old": "d77cd1abb127bb550817c726a6c8e8c195e1b3538575d5d1a36215d2ae6c7d98",
+   "sha256_new": "920a84fe6547ee378efef71bc111d4683a4606bae82ed1bb7bc17451d09acd0a"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "dc0107032b11cd3f03673e3813c0853cfdb68fb2d2621a1b52517c8cfb959e53",
-   "sha256_new": "0dbf6e61175309cd319fc81d91009d50ea750c89686f95ac0187b5af78784295"
+   "sha256_old": "aad7c0407876d4e66f7e2749279745b68d362e993d40be6f6fa7f883e4e2e964",
+   "sha256_new": "7b6d58456c49b6f5b123a327d087d9f98eda7198b5ee839f0e631592eee115c8"
   },
   "stocks.html": {
    "edits": [
@@ -156,30 +156,25 @@
      "매도 시 보유기간 과세분 = 배당소득(50% 할인 가정)"
     ],
     [
-     41108,
+     41099,
      "<p class='meta' data-q10sum='1'>상위 10 합계 <b>47.50%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
      ""
     ],
     [
-     91591,
+     91582,
      "<div class='s' data-proxy='GOOGL' style='font-size:.72em;color:#8b949e;margin:2px 0'>가격·지표 = GOOGL 가격으로 대리 · QQQ 비중 = GOOGL+GOOG 회사 합산</div>",
      ""
     ],
     [
-     134248,
-     "<ul class='q10n'><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li></ul><details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul></details>",
-     "<ul class='q10n'><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li><li>날짜 미상 · <a href='https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm' rel='noopener'>마이크론 FQ1(2027) 매출 636.1억 달러·비GAAP EPS 39.93달러 · FQ2 매출 가이던스 680억±15억 달러</a> <small>언론보도: Micron 보도자료(SEC 8-K)</small></li></ul>"
-    ],
-    [
-     149407,
+     149019,
      "<details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul></details>",
      "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "56a9bd43c0237511bc65d63a6ba56ec29c2fa80d3fd88505ebd31543b4342957",
-   "sha256_new": "110f9da235d1084f76e8b1d37d305d2ea3209674b64728a51256cebaffaa99e1"
+   "sha256_old": "47f87302778467204d66246c1ed8eb67492bc64c04acb6e1acfd6d1db0e9e66c",
+   "sha256_new": "0bc8fe3003b6e2402a3f05e0b70189fe6f42dc64d47d0decc8a7bc35835af543"
   },
-  "b/2026-12-19.html": {
+  "b/2026-12-20.html": {
    "edits": [
     [
      11095,
@@ -187,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "00b82cb0c7a531f6a9fc64179f3d76df613e7bf258e9605d7a947ed058a66d97",
-   "sha256_new": "1d3cf15f39982cc9f4305d968b0e49123f1823f97bb60edb7d870af6d13f7f0e"
+   "sha256_old": "aeb4d993432b96e600421d3278d3e9fdb9849a1347fd49e3a7e82883572acc3c",
+   "sha256_new": "51325070c54e655fc33fe30a4f52f88f05884c53d312f1aeee8d4436c6468b00"
   }
  },
  "sigma": {

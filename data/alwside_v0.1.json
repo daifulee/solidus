@@ -20,20 +20,20 @@
      "표류 = 판정 뒤 시세 변동"
     ],
     [
-     89532,
+     89399,
      "지난 배분 후 변화",
      "시세 표류"
     ],
     [
-     91770,
+     91637,
      "지난 배분 후 변화",
      "시세 표류"
     ]
    ],
-   "sha256_old": "f41ef50bb8a843861ce34c3bed3be421ffaebd93e6314a125b277647edecc2dd",
-   "sha256_new": "18890218f22005f33d6fcb9c7f9e4bfd3722bb81c68b8aa31a96846e79676d9e"
+   "sha256_old": "8d0390875158a01ed466b32a1bf136d768205a7bf02c67eb1c0f5d60704b4435",
+   "sha256_new": "bc48d5fa470a1caa9fe253ec9f613af26a67429b6cff1d730e5c07da77ccd8e4"
   },
-  "b/2026-12-19.html": {
+  "b/2026-12-20.html": {
    "edits": [
     [
      13255,
@@ -51,8 +51,8 @@
      "판정 뒤 시세로 표류한 모델 비중"
     ]
    ],
-   "sha256_old": "a9e64c6975cc10b51205e5a8ec18c3274700e09d8b373e8e5a588cf7cdb7beb4",
-   "sha256_new": "987f90b7b98c96b0464eb41dec42ddd2a15694eea67c01cecf040820c9fbe11a"
+   "sha256_old": "818851e453c312b62f1f9df633a2d6dfabdf639f8d85eed43c56c948875f7fbe",
+   "sha256_new": "770c2beb91d2559798be04162baa205f881f8ecc172289704ad0590ce7715e56"
   }
  }
 }

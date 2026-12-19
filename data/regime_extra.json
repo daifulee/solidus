@@ -1,7 +1,7 @@
 {
  "version": "regime_extra_v0.2",
  "fallback": [],
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "info_only": true,
  "note": "SOL-REGIME01 v0.9 산출물 그대로 · 정보용 · 비중에 안 씀 · 중요도는 결과를 본 뒤 등록(오염)",
  "importance": [
@@ -127,7 +127,7 @@
   },
   "site": {
    "path": "/mnt/project-files/solidus/runner/regime/v09_out/regime_v09_site_v0.1.json",
-   "sha256": "ebd4f4e20bed5ca5a214c7a7a2c9427f1322b40b75e5d08a5257d2c26ca1ec7c"
+   "sha256": "e358cd957e82ecd4b60fd2916ee3ebb772ad182d4cda20029f756d9fa4198475"
   }
  }
 }
