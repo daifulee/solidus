@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "afac88de0b5a3929632cc5e5e32f9c1991e2e498e7a51f74af89786388db4489",
-   "sha256_new": "d830ac9b55fa318b6b87305aca8a9007042199c567b5cf2a8e937412ae118172"
+   "sha256_old": "ac2ff0f94789c71dbb5b5875fd873d28415ff4614a9caeb4664c26b6798e4d85",
+   "sha256_new": "2502bafea4b7e05099c35f9c7b0872fe1e33018c049d0f0d55be725fcf7433a7"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "ca28a4dbb548fecae9592fa55f4099f12a7148cc10e6e59c62eb97e26f6635b8",
-   "sha256_new": "46658ae30e2028d3b592300ae6832954e83f2c841eb2638be479c1b4ea807e8f"
+   "sha256_old": "12d44cc1430318b893e7b37a4e54898d14a5098b9f941ec71d167fdc739855d8",
+   "sha256_new": "0ebd165bc4bc63445993cd2acd0eaf45cf0cd56084ce7eb9ffedfe90741d3186"
   },
   "method.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "e462befe0a0d3aa92760d006ae49080c83aa36b4297a7b363518eea3af69970a",
-   "sha256_new": "298aad8331d713cf56910f2503a6da8eb47f2bf00c5084b799772e26c1567831"
+   "sha256_old": "e9c6e80cacf0492d2145ce0760afd2ba2dcacd572f01852be1619d6d8f5e5c85",
+   "sha256_new": "b3e06bbcf83ac9b0c23d21ec5c952e4748d5767884c52ef5c2b98c43cd007e18"
   },
   "research.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "58c18dda19548b98bccd706db4eca22df25bfe131c02b439908804e4df808642",
-   "sha256_new": "3ee7853fdcaeaa25f77279f69c870117625b15d2bd5e0ac57a4e64b876a83a8d"
+   "sha256_old": "369ac4cb3d2dde4fa23d8f5eba9bac391755d260c03e4453214247f427a850f5",
+   "sha256_new": "e22a0f32bca67946d9eac140975b190a61f5f10495eab17f7dafca2c623f2157"
   },
   "stocks.html": {
    "edits": [
@@ -182,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "1dc7c4479cefb66796c7ad25f87cdc8b82e11ec7a67db2866d2de19f5e26c6b6",
-   "sha256_new": "eb6d46ed6743e2904cbd40d302dd9d18ab593226b565d3fd48738258dce15ff2"
+   "sha256_old": "0188ed07fda31f8478d9964b36cd481bb96735cd2690892011202244ccf0697b",
+   "sha256_new": "e5d23dd27aad7924389bdb47c93ba47f56108cb8ac7ef6cbcefdd70efd56c3eb"
   }
  },
  "sigma": {

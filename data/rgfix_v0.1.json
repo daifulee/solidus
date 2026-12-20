@@ -15,8 +15,8 @@
      "<h2>🧾 데이터 완결도"
     ]
    ],
-   "sha256_old": "22298663ed517da010bff0b3e6262a2a6437d87fd98bdcaca581a90a1394e339",
-   "sha256_new": "c9b4dd74d93c300d31f0fa0218395423e3d2f8ab2f0f04fb5c91394b8e26ad6e"
+   "sha256_old": "b539198a66f264c4967b79fe71bd07ffbbfee6ca6b74bad2118716698d46722d",
+   "sha256_new": "e2ffd913792795eeb34305b9be80020f77fbdf64019f3e9dc34ec6d3839d6fa6"
   },
   "schedule.html": {
    "edits": [
@@ -36,8 +36,8 @@
      "자료별 상태는 🧾 완결도 표"
     ]
    ],
-   "sha256_old": "5b2d32c9c3672061d311370499f2752556ced8c33f595ce3fa57448d669e48ea",
-   "sha256_new": "864ba48d69e96403d48b872458e0bd8aaf776b815e130bbb2f0d6bc90da7baf9"
+   "sha256_old": "911ec8e46f6de9175a53eec2d4e7ba79a2be990fd5c5955571a2820e46f5b931",
+   "sha256_new": "9d4290ada2ebb14b6d39d9ac9c866a5bcb034be4f543e25fd10549c453ab5539"
   },
   "regime.html": {
    "edits": [
@@ -77,8 +77,8 @@
      ""
     ]
    ],
-   "sha256_old": "adc481eea70b93f020833e394eeb12ccad71c1c7df81a8a9facb2d31248727a7",
-   "sha256_new": "404284a7236d42b226f02a071be3acd764ca390a769062a3b4932256e6cee894"
+   "sha256_old": "d502246668321a43ec607c4bf242207a46786da640d5eb0904a023bfd0b7c03b",
+   "sha256_new": "20e18d7305f35483e3fa07d06836620723de2dccab7cd4c244a2c7300a92a0a3"
   }
  }
 }

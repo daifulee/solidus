@@ -190,8 +190,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "634298ff42c4e504e675416d374b9c9630acadff0462656d6601a851510de740",
-   "sha256_new": "518583e5dde71ad8c8a8e6df3aa0822a5e440e0d819a74fea56ebb6e358d1e45"
+   "sha256_old": "115966e42155aa55ec286cffeb0f7b5cf299fb6a7695dbb7cf9ff7f38315b72a",
+   "sha256_new": "b524cbbfee77e8fd3107b4b779aa8991a4f43efb960e84143c0d3cf960847598"
   },
   "market.html": {
    "edits": [
@@ -351,8 +351,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "46658ae30e2028d3b592300ae6832954e83f2c841eb2638be479c1b4ea807e8f",
-   "sha256_new": "28cdde1a253c65701334760596df823db461a3d49eda963427ac3be92babc03c"
+   "sha256_old": "0ebd165bc4bc63445993cd2acd0eaf45cf0cd56084ce7eb9ffedfe90741d3186",
+   "sha256_new": "14ea9d60d583de6266d8649c5d1b4cc7afe3be722119e300bc59245012530950"
   },
   "method.html": {
    "edits": [
@@ -644,8 +644,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "298aad8331d713cf56910f2503a6da8eb47f2bf00c5084b799772e26c1567831",
-   "sha256_new": "2a8a8f7c7cbe1ab4c3d7394ded9ec127e210f5ee0736b93589901700f822b5d3"
+   "sha256_old": "b3e06bbcf83ac9b0c23d21ec5c952e4748d5767884c52ef5c2b98c43cd007e18",
+   "sha256_new": "8debe72c33bfd3f77937ccbe1ded51153fd35054f4feabe4e3abe88db7fa7c60"
   },
   "research.html": {
    "edits": [
@@ -726,8 +726,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "3ee7853fdcaeaa25f77279f69c870117625b15d2bd5e0ac57a4e64b876a83a8d",
-   "sha256_new": "0e7c3638557ee8a4c72ea24291de17dd139489eee1608029b552f0d7eb852f80"
+   "sha256_old": "e22a0f32bca67946d9eac140975b190a61f5f10495eab17f7dafca2c623f2157",
+   "sha256_new": "b8848f7058bb79cf939e80ca6edcd4a7c6c934007dc5260d2f66e22aba79eefa"
   },
   "stocks.html": {
    "edits": [
@@ -928,8 +928,8 @@
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "eb6d46ed6743e2904cbd40d302dd9d18ab593226b565d3fd48738258dce15ff2",
-   "sha256_new": "711b818e5059bb50e4ccaafefad1f7636ee4ffbcae06e3bd4b19373010cbcfce"
+   "sha256_old": "e5d23dd27aad7924389bdb47c93ba47f56108cb8ac7ef6cbcefdd70efd56c3eb",
+   "sha256_new": "54388312bacb45bd7e672c4020a9259ede58e5496335d02539aa40eaaeb93626"
   }
  }
 }

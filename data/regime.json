@@ -1,7 +1,7 @@
 {
  "version": "regime_live_v0.1",
  "date": "2026-12-20",
- "generated_utc": "2026-12-19T22:46Z",
+ "generated_utc": "2026-12-20T06:34Z",
  "info_only": true,
  "note": "정보용 · 비중에 안 씀 (사전등록 검정 377개 중 채택 0)",
  "status": {
@@ -30,20 +30,20 @@
    "S&P500": -0.838,
    "미10년물": 0.2922,
    "금": -1.9194,
-   "BTC": -0.9712
+   "BTC": -0.9629
   },
   "자료_기준일": {
    "S&P500": "2026-12-16",
-   "미10년물(DGS10)": "2026-12-16",
-   "BTC(CBBTCUSD)": "2026-12-16",
+   "미10년물(DGS10)": "2026-12-17",
+   "BTC(CBBTCUSD)": "2026-12-19",
    "금(GC=F)": "2026-12-16",
    "시장폭(RSP/SPY) 마지막 완결 월": "2026-11-30",
    "필요한 시장폭 월": "2026-11-30",
-   "VIXCLS": "2026-12-16",
-   "BAA10Y": "2026-12-16",
+   "VIXCLS": "2026-12-17",
+   "BAA10Y": "2026-12-17",
    "WRESBAL": "2026-12-16",
    "WTREGEN": "2026-12-16",
-   "RRPONTSYD": "2026-12-17",
+   "RRPONTSYD": "2026-12-18",
    "WALCL": "2026-12-16",
    "NFCI": "2026-12-11",
    "DTWEXBGS": "2026-12-11",
@@ -56,18 +56,7 @@
    "이익수정(OpenAP)": "2025-11-30"
   },
   "알림": [
-   "FRED DGS10 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED SP500 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED CBBTCUSD 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED VIXCLS 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED BAA10Y 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED WRESBAL 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED WTREGEN 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED RRPONTSYD 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2026-10-18: HTTP Error 403: Forbidden",
-   "FRED WALCL 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2026-10-17: HTTP Error 403: Forbidden",
-   "FRED NFCI 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-10-12: HTTP Error 403: Forbidden",
-   "FRED DTWEXBGS 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-10-12: HTTP Error 403: Forbidden",
-   "FRED ICSA 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2026-10-13: HTTP Error 403: Forbidden"
+   "FRED SP500 받기 실패: 받기 실패 https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-17: HTTP Error 404: Not Found"
   ],
   "input_csv": "regime_input_gold_breadth_2026-12-20.csv"
  },
@@ -115,7 +104,7 @@
    "Ie": -1.0958,
    "I": -0.253,
    "LQ": 0.1379,
-   "MF": -0.7387,
+   "MF": -0.7267,
    "SE": 0.1331,
    "p": {
     "goldilocks": 0.3258,
@@ -130,7 +119,7 @@
     "g_MF_cred": 0.01,
     "g_MF_usd": -0.9722,
     "g_MF_tp": 0.2152,
-    "g_MF_btc": -1.3858,
+    "g_MF_btc": -1.3523,
     "g_SE_vol": -0.7073,
     "g_SE_breadth": 0.8047,
     "g_LQ_res": 0.2351,
@@ -558,7 +547,7 @@
     "Ie": -1.0958,
     "I": -0.253,
     "LQ": 0.1379,
-    "MF": -0.7387,
+    "MF": -0.7267,
     "SE": 0.1331,
     "p": {
      "goldilocks": 0.3258,
@@ -573,7 +562,7 @@
      "g_MF_cred": 0.01,
      "g_MF_usd": -0.9722,
      "g_MF_tp": 0.2152,
-     "g_MF_btc": -1.3858,
+     "g_MF_btc": -1.3523,
      "g_SE_vol": -0.7073,
      "g_SE_breadth": 0.8047,
      "g_LQ_res": 0.2351,
