@@ -1,15 +1,22 @@
 {
- "as_of": "2026-12-20",
- "total": 33,
+ "as_of": "2026-12-21",
+ "total": 32,
  "kept": 11,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
    "target": "경제",
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+   "target": "경제",
+   "score": 5.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
    "url": "https://journalarta.com/en/2026/12/16/apple-inc-aapl-falls-1-77-to-332-67-as-memory-costs-and-fed-rate-hike-weigh-on-tech/",
@@ -17,20 +24,6 @@
    "score": 4.9,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × AAPL 비중 5.8% ÷ 최대 종목 5.9% 0.98 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://biz.sbs.co.kr/amp/article/20000352584",
-   "target": "경제",
-   "score": 3.0,
-   "kind": "index",
-   "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-   "target": "경제",
-   "score": 2.5,
-   "kind": "reg",
-   "why": "규제·입법 · reg 5 × 경제 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
@@ -45,6 +38,13 @@
    "score": 1.49,
    "kind": "index",
    "why": "지수 흐름 · index 3 × GOOGL 비중 5.9% ÷ 최대 종목 5.9% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://financefeeds.com/gold-price-today-3657-sunday-futures-reopen-3-of-13-analysts-see-gains-bull-3747-bear-3570/",
+   "target": "KRX 금",
+   "score": 1.0,
+   "kind": "price",
+   "why": "가격 움직임 · price 1 × KRX 금 비중 24.4% ÷ 최대 종목 5.9% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
@@ -138,12 +138,6 @@
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
-   "target": "KRX 금",
-   "score": 0.5,
-   "kind": "price"
-  },
-  {
    "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
    "target": "MSFT",
    "score": 0.5,
@@ -198,6 +192,12 @@
    "kind": "price"
   },
   {
+   "url": "https://www.fnnews.com/news/202612201825345775",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "macro"
+  },
+  {
    "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242",
    "target": "315930",
    "score": 0.0,
@@ -208,12 +208,6 @@
    "target": "315930",
    "score": 0.0,
    "kind": "fx"
-  },
-  {
-   "url": "https://news.mtn.co.kr/article/2026121319215415378",
-   "target": "315930",
-   "score": 0.0,
-   "kind": "index"
   }
  ]
 }

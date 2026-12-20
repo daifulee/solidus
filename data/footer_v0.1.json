@@ -5,23 +5,23 @@
   "index.html": {
    "edits": [
     [
-     96148,
+     96228,
      "시스템 상태 색: ",
      ""
     ],
     [
-     96265,
+     96345,
      "",
      "<p class='meta'>버전·감사 상태(통합 C09 조건부 통과·운용판 미승인)는 맨 위 버전 줄 한 곳에만 적는다</p>"
     ],
     [
-     96265,
+     96345,
      "<p class='meta' data-more='1' style='margin:10px 0 2px'>더 보기(위 메뉴에 없는 쪽)</p><div class='sub'><a href='method.html'>📏 규칙·용어</a><a href='market.html'>🛰️ 시세 점검·출처</a><a href='archive.html'>📚 지난 브리핑</a></div>",
      "<div class='sub'><a href='stocks.html'>📊 세부종목</a><a href='market.html'>🌐 시장 상세</a><a href='market.html#news'>📰 뉴스·리포트</a><a href='method.html'>📏 규칙·용어</a><a href='archive.html'>📚 지난 브리핑</a></div>"
     ]
    ],
-   "sha256_old": "9a769a8d77584961367a2245679c6d426c895e84fda8acc1e6538fa4d1648d1f",
-   "sha256_new": "1dc65c4be0d3f4148121face17e3a6b16f5c822f1dfd6e7dc6251d3c737e4b90"
+   "sha256_old": "cabdc377b555c0d95a40602918dadffe8d60219263b01eac5a0e78bac58e044a",
+   "sha256_new": "f4927b64cea74f948880acf01bd1551d10f2fdfa065a5aac296496ef6758a5f8"
   }
  }
 }

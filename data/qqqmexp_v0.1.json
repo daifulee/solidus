@@ -1,7 +1,7 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-20_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-21_v0.1.csv",
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
  "asof": "2026-12-18",
  "pages": {
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "c4bc789086669529f5cd8ac7a852392bcb56e33d12426f4d6b2278f532d5eee0",
-   "sha256_new": "32e74e495cde2c3e35d07721d17257069ee4a7f970cb87023fd773d6b3ac65c7"
+   "sha256_old": "c3a3d821b4a1ca0e86659051d68efacf5b56272438673eb5373edc26cc968fd0",
+   "sha256_new": "5404fd2484c37e17053bc1882c30feafeb3f41ee254aa619cd6ef35c9627394e"
   },
   "index.html": {
    "edits": [
@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "699e841dfd11af3c6f8543a00a0ce4057ce8787742671588f31f3881f668b3f5",
-   "sha256_new": "9a769a8d77584961367a2245679c6d426c895e84fda8acc1e6538fa4d1648d1f"
+   "sha256_old": "f3b72a95a3c3052dea1be280f8e696296102bd54f23ff793f7a3279d8fff7f53",
+   "sha256_new": "cabdc377b555c0d95a40602918dadffe8d60219263b01eac5a0e78bac58e044a"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "41f0fe83e85dab56b07e47373a30699980aaebeddec367601b2c14f4aa267ac1",
-   "sha256_new": "09bf9f5201c7ec425bb362fdf202c6b10a4f52bfcebbf527d673a2c451b90494"
+   "sha256_old": "3bf6d87a2f674faad9fc95f403bc29ff6b9cb5261966a128edb3c026c0b660fc",
+   "sha256_new": "b59d1b55c6cf5f32a9baec85ad19dd5c8318a2f56dd8ef30af97466f5904f48f"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "878983be8e1a4be3a169f9a38f5fec2858a1c33e98371eb49b650b94a6ecaf15",
-   "sha256_new": "549076601d5b70e5b3cd6788c3e60329618bcba76ecbe063de5c6cd7c989ee12"
+   "sha256_old": "1f005771c7a52d43f0afc0b96bc9289a12055790689ee66a9d83eecc348dddc4",
+   "sha256_new": "da40946e9f12b9dfebc840d63ecb01468d57848fb535edb7546bc1a32df57b26"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "e9c6e80cacf0492d2145ce0760afd2ba2dcacd572f01852be1619d6d8f5e5c85",
-   "sha256_new": "b3e06bbcf83ac9b0c23d21ec5c952e4748d5767884c52ef5c2b98c43cd007e18"
+   "sha256_old": "15d52897b292ff02cc01772aaa423ac90baee8ece56639a7918c8cd231f32a17",
+   "sha256_new": "7a944ce21f38fcfda7c7040071fcc9b59d0560e582a3a8b8918434b5cf5d83cb"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "d77cd1abb127bb550817c726a6c8e8c195e1b3538575d5d1a36215d2ae6c7d98",
-   "sha256_new": "920a84fe6547ee378efef71bc111d4683a4606bae82ed1bb7bc17451d09acd0a"
+   "sha256_old": "9a553c872e8574deff4aea45f6e272f1f06374dcef09275a4d270455375be611",
+   "sha256_new": "ca54f2fc3ebaf0228d817452bf6b54840f43e9211611428b4f947dc664166591"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "a216f050c5efe94cf64840257b485c9cd856bf2d2fe7335091d317fe9b9e471b",
-   "sha256_new": "6901e9285c3a0f44d9ec1df07ba8b95bced3501487c4f9ca05977664bccf17ec"
+   "sha256_old": "e725c8a71f5269d47e51ecbf5119480a69ba4946fabb98a1f6d8b1419a56e7c2",
+   "sha256_new": "1b43c3160c32b7dd4453863d132ecc8b30a1e4570aefae9dc0c6af36fb60016b"
   },
   "stocks.html": {
    "edits": [
@@ -171,10 +171,10 @@
      "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "47f87302778467204d66246c1ed8eb67492bc64c04acb6e1acfd6d1db0e9e66c",
-   "sha256_new": "0bc8fe3003b6e2402a3f05e0b70189fe6f42dc64d47d0decc8a7bc35835af543"
+   "sha256_old": "c2dd3b7e036cc947b5bf149f1b8e6f2e68757fb97c8f0c7d0c333cf5e0fbb7f8",
+   "sha256_new": "171f580a2091001b0618b750de435d58c7fdb210c14bd86b5adef82308c8baa7"
   },
-  "b/2026-12-20.html": {
+  "b/2026-12-21.html": {
    "edits": [
     [
      11095,
@@ -182,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "96201a350c7a78ed01bea22eaeb6f30766e7b9e97ffac616631b7cde489a4c17",
-   "sha256_new": "94648c1be07900922d46d3c5c99a2c03f8d11cefbad4c96ce557cf501de355d0"
+   "sha256_old": "cbc88fa6b6e5632bf78f26884acad1a4f7fb0375633d6f821b13314d362aa0a8",
+   "sha256_new": "e36b8e6e601dd37bdd7e3c107358888b057bc32a94894e9c20f6e559ab98afeb"
   }
  },
  "sigma": {

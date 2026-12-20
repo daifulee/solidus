@@ -25,34 +25,34 @@
      ""
     ],
     [
-     124480,
+     124562,
      "Tech10",
      "QQQ"
     ],
     [
-     125482,
+     125564,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "cdaf46694732639db43467e802fd209d167dee1ea6e2de41d2b801f83a664ac4",
-   "sha256_new": "fd7edeff9dba066b3d750563014f3f8b49c2cfe9234a300b0160310b0ed83a74"
+   "sha256_old": "31342cbb2a0f1fbc731cd2de34ef140e00fed84b415b2c891ff4ee65f437f96d",
+   "sha256_new": "91dc7ab8b8e35927f6f85dad6b1e284ba570f7220b1127af62ee8d92acb90f63"
   },
   "schedule.html": {
    "edits": [
     [
-     39224,
+     39843,
      "Tech10",
      "QQQ"
     ],
     [
-     40226,
+     40850,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "d38b47f92837a3c2f6f0d3fb150f08af5d2d1f2862c814e17c77dc2b945f1d73",
-   "sha256_new": "581856fd024b90a72203de23cbbb3781dcaca13c25a059b24117444deaa514dc"
+   "sha256_old": "a0d94c053b7c20840f14c6e9614040ff52b43c11ba0d0d3db5cd65c22fc2dc71",
+   "sha256_new": "842e0dd6f4c10fd88d11d0a585868c61b4f14987314a0e1fe6f7e55c58e859ac"
   },
   "method.html": {
    "edits": [
@@ -78,8 +78,8 @@
      ""
     ]
    ],
-   "sha256_old": "3bd2d3b9266ff88ac72e8ac050fbb38578a5bd30f1a97bfd35926db384b35726",
-   "sha256_new": "6c3ded0faffedf07337492dbbf27e257e5776d8f43d1d808a7257837329f8754"
+   "sha256_old": "ecfa656e247967ba910761d8821522acc314e2756508f0531838ee4da0bd3a13",
+   "sha256_new": "88cc8730be0074011eae5f633ba4ee51a48885c47b40038190d212f79d093c6e"
   },
   "perf.html": {
    "edits": [
@@ -109,8 +109,8 @@
      "~2026-12"
     ]
    ],
-   "sha256_old": "af0743250c5f92dcb0c533fa3e4c0f9ab82f5b9a639d70a20aefbccc9740a7c4",
-   "sha256_new": "cd3d9e53169ae00dc4a3698d50702eb0d501444c8b5dfb7fcd0afa6bd005c109"
+   "sha256_old": "d99a4bb57f91aba43b2e080e9a89111935b9523b1d8233c2d793f7f5e5feda98",
+   "sha256_new": "7ad8ae79a63e68044867c3bf704d66fa78216964cbd01f3974f316636513bd7a"
   },
   "market.html": {
    "edits": [
@@ -120,8 +120,8 @@
      ""
     ]
    ],
-   "sha256_old": "217e81307951359d0c8d208b7a7289dcfaa6865cb488a4aafc49f76caf01c4a7",
-   "sha256_new": "725be5adbb2ebc58b6d22511e942e2bfd30cb3d83029f647d6c1ad22b0e7c11f"
+   "sha256_old": "e8f9db5574ee4d346b71f4918dac5bb6e7f08042a780d73213cb2e087203dd0a",
+   "sha256_new": "2cb16a3815a9b1d8a1161f45faa94ea3f6d78ec9c962eb3e7581f6b116b986b0"
   }
  },
  "hold": []
