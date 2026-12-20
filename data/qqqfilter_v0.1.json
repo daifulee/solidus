@@ -80,8 +80,8 @@
      ""
     ]
    ],
-   "sha256_old": "e40d7d1ff28617bb76c7a56e908b49a37c6d3f5dc54a158b61bef4103bcb35bc",
-   "sha256_new": "cc97045bcb326c23f4850738deb3e73506810b80f23b12cdba642b97670858e4"
+   "sha256_old": "b2921781a4c42b6d818e33c538116dac57d5892274ce828bddbb93d9a8ee5bc9",
+   "sha256_new": "4c200a9d182eccb4766067dd63c215f299d2ceb525d7c487cd8f11c18a6649ee"
   },
   "schedule.html": {
    "edits": [
@@ -126,8 +126,8 @@
      ""
     ]
    ],
-   "sha256_old": "acd3511aab0df6bcfb1c4e7cad8d27e7c2a77b865b16f1a1a7149b2c9d79af57",
-   "sha256_new": "8008ada1428381fb4e9c98173af5e8d68c92b1c9ac55686b91d10d00ad444c11"
+   "sha256_old": "f6adf90ba3530a65c5645c6e8c0e3af1014cbfd70b51fe42720f2a6b926ee4c7",
+   "sha256_new": "79a719cb35b07147c884787295b31ebfe9874756dc28c920466be01cc17b7fba"
   },
   "market.html": {
    "edits": [
@@ -187,8 +187,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-13 20:01</b> · <a href='https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears' rel='noopener'>사이버보안주 급등 속 크라우드스트라이크 올해 약 +95%, 11-17~12-11 +5.4% · 웨드부시 목표가 상향 대상 포함</a> <small style='color:#a8a8a8'>— AI Weekly(FT·벤징가 인용)</small> <small style='color:#e3b341'>(단일 출처 · 작은 매체(인용 보도) · 목표가 숫자 없음)</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "e419c0eed99eb3fd5dc2b3c84f0dcea2ce6a4b1e98caacb16f0ee5ae55878e6c",
-   "sha256_new": "cbacf5d7f63515abb6af369f7e96652b6d8637a2a429b255d1091991d9ece95e"
+   "sha256_old": "1c9c55ace1977e46c85bf3f09fbf43a529b56519caaa8b3b01e9269ba64762c2",
+   "sha256_new": "ed624359dc18c69dd7c41d0ae0325a62b3438cddde745d3e83201a6bad6de45d"
   }
  },
  "decisions": [
