@@ -190,8 +190,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "025c7cbc3690432d5eea4e7ea3e621990326ef3af48209910e7554c961855b2b",
-   "sha256_new": "a1a2342a5a0145c1b2fa58719e353a450b76831b19d5375aea257d2bb2351902"
+   "sha256_old": "5623841709761486db09291fab39eddc6055b0342cb10ee5b93c62c6430fbe5d",
+   "sha256_new": "4bba16247d22fd134ae7b105e7a7d73c6049ade4276ba064846a9b3a235e5c12"
   },
   "market.html": {
    "edits": [
@@ -351,8 +351,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "373d0f884a6ae3993de5f29316751f1ed2692aa20809baf2a8fd3f436b8f06d9",
-   "sha256_new": "1a54f3c509d744d29431d316dd9a66ba3421be91cf5894b35c622bc302eee5cd"
+   "sha256_old": "09bf9f5201c7ec425bb362fdf202c6b10a4f52bfcebbf527d673a2c451b90494",
+   "sha256_new": "762231b1dce93fcc977813086bd7ebb45d7763237383c881928fa1af701e4f8d"
   },
   "method.html": {
    "edits": [
@@ -696,38 +696,38 @@
      "content:'K-Top5TR'"
     ],
     [
-     38352,
+     38350,
      "🥇 KRX 금 1kg 전 거래일 종가",
      "KRX 금 1kg 전 거래일 종가"
     ],
     [
-     38744,
+     38742,
      "I1 RP T+1 민감도 · 💵 달러 RP 약관",
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ],
     [
-     39454,
+     39452,
      "🇰🇷 KTop5",
      "315930"
     ],
     [
-     39761,
+     39759,
      "🥇 KRX 금 1kg 종가",
      "KRX 금 1kg 종가"
     ],
     [
-     40601,
+     40599,
      "💵 달러 RP 대리 금리(SOFR)",
      "달러 RP 대리 금리(SOFR)"
     ],
     [
-     44457,
+     44455,
      "🇺🇸 QQQ",
      "QQQ"
     ]
    ],
-   "sha256_old": "3ddeda74943d407dbdd1277dbcc4ac8cf058a5c95470ce37fbfdba9015fae4f4",
-   "sha256_new": "bf1d6f8ac565f7bbd72634eb1759a0f580e19843639e45c42316b9e709c16ca6"
+   "sha256_old": "6901e9285c3a0f44d9ec1df07ba8b95bced3501487c4f9ca05977664bccf17ec",
+   "sha256_new": "d38b47f92837a3c2f6f0d3fb150f08af5d2d1f2862c814e17c77dc2b945f1d73"
   },
   "stocks.html": {
    "edits": [
@@ -908,28 +908,28 @@
      "달러 RP 대리 금리(SOFR)"
     ],
     [
-     63874,
+     63172,
      " 🥇 KRX 금·금시장 ",
      " KRX 금·금시장 "
     ],
     [
-     65191,
+     64489,
      "🇰🇷 KTop5·코스피 ",
      "🇰🇷 315930·코스피 "
     ],
     [
-     68823,
+     68153,
      "🥇 KRX 금 1kg 전 거래일 종가",
      "KRX 금 1kg 전 거래일 종가"
     ],
     [
-     69210,
+     68540,
      "I1 RP T+1 민감도 · 💵 달러 RP 약관",
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "8189dc045424208d5e92caa7604741da2a1d5e418ed449ca755aaea4c785f264",
-   "sha256_new": "1b8652c99c83db8ebfbb72baea53505d965bfc78f46bcdd6f8363722eed2b973"
+   "sha256_old": "94648c1be07900922d46d3c5c99a2c03f8d11cefbad4c96ce557cf501de355d0",
+   "sha256_new": "b28bed693fb0b0e5824b24c3810cce82ade1aa601442fb1382e06a06a01c0381"
   }
  }
 }

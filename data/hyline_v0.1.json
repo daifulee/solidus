@@ -1,0 +1,17 @@
+{
+ "version": "hyline_v0.1",
+ "generator": "0.9.7.35",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     97007,
+     "<p class='meta' data-hy='1' style='margin:0 0 6px;font-size:12.5px;color:#e6edf3'>🏦 하이일드 스프레드 <b style='color:#f0883e'>넓어짐</b>(3.71%, 3개월 +1.03%p · 12-17 자료 · 단일 출처) · 과거 이 칸 S&amp;P500 3개월 뒤 오른 달 <b>37%</b>(94개월) · 좁아짐 칸 90%(142개월, 2007~) <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span> <small style='color:#8b949e'>비중에 안 씀</small></p>",
+     ""
+    ]
+   ],
+   "sha256_old": "3a9f247f1cdc786d3e046a0519524bee6556c7d2cec9ef84548910539f64a0a3",
+   "sha256_new": "e276ad6b98d53a180ff21fdf18042900acbce684cbd859ea85dc458142815841"
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-20",
- "total": 35,
- "kept": 12,
+ "total": 33,
+ "kept": 11,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
@@ -31,13 +31,6 @@
    "score": 2.5,
    "kind": "reg",
    "why": "규제·입법 · reg 5 × 경제 1.00 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears",
-   "target": "PANW",
-   "score": 1.63,
-   "kind": "short",
-   "why": "대형 공매도 표명 · short 4 × PANW 비중 2.4% ÷ 최대 종목 5.9% 0.41 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
@@ -90,12 +83,6 @@
   }
  ],
  "dropped": [
-  {
-   "url": "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears",
-   "target": "CRWD",
-   "score": 0.86,
-   "kind": "rating"
-  },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
    "target": "TSLA",
