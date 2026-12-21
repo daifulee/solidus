@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-21",
- "total": 32,
+ "total": 31,
  "kept": 11,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
@@ -157,12 +157,6 @@
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-   "target": "AMZN",
-   "score": 0.39,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/",
    "target": "AMZN",
    "score": 0.39,
    "kind": "price"

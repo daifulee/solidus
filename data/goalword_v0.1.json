@@ -20,8 +20,8 @@
      "12-08 판정 목표"
     ]
    ],
-   "sha256_old": "c40c1b35a799ede65d6e96bdf26d444d2ef25d01e9cd4f9a745a0399df207598",
-   "sha256_new": "552384e9e8106c70a3ef44ace3969aed3b110b7d1036df98aca0ce3840de74d3"
+   "sha256_old": "44be2469a195e15a6b8ea57503ceef4f831a5a2eb5b6fb656d22417cc7d7b49e",
+   "sha256_new": "58972de8cbe4fbdaa61d7b3be088929b4c236dd524c0b34fc18ef21456dc913d"
   },
   "market.html": {
    "edits": [
@@ -31,8 +31,8 @@
      "12-08 판정 목표"
     ]
    ],
-   "sha256_old": "668d3490b313233cd136a4583155bdd3bf311466dc1607ab8d9a30e4358cd631",
-   "sha256_new": "5fb8a439d8d259295630ebd1411cf0eb2d955c103375f7d7b7c79c49844b95b7"
+   "sha256_old": "d09f3afcb1c8d014ad6d36cd765f3d2bc5c5a896983523725a217cd500090cb1",
+   "sha256_new": "747c036ae114a340d74d49fd3316098d1156dfd4b8fda5d6c79c0662fee28114"
   },
   "b/2026-12-21.html": {
    "edits": [
@@ -52,8 +52,8 @@
      "모델 현재 = 12-08 판정 목표에 그 뒤 시세 변동을 반영한 모델 보유"
     ]
    ],
-   "sha256_old": "2dbce1144d978f9adaf186c2f5cbd66f91056f69adbfaac68258f7a3cfe99cec",
-   "sha256_new": "690ab35f054eb858f4ac6bfa98167314ee4bdf931195140c8d4db4edcd6969ac"
+   "sha256_old": "dcb88525b0e89111e3c3d684b4904165ac78b34f7471784a29f2b4042c730bba",
+   "sha256_new": "86acf63208bb049e44d2603cf2b6ab78d3824befee6ba3bc6e6576316e5c6afd"
   }
  }
 }

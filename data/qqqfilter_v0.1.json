@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "30e11d87fa910ea00c44ba7a354d4acd40eb4367f7715d718fc91461ce4fff24",
-   "sha256_new": "40e4b0d2eeb8b6cdb52f4c20a9cc17b9f6f90f629e21677f89ba462dbb2b1487"
+   "sha256_old": "2189eacacee6dae332c2e037f6faecf3df1b8636f044e8b2fca465321068e5f1",
+   "sha256_new": "7f30aa7bf8bf4eb7351dcbfeea1a26818617cb54277cb9c38c9aeae91caded39"
   },
   "schedule.html": {
    "edits": [
@@ -121,14 +121,14 @@
      ""
     ]
    ],
-   "sha256_old": "fa390e28705e232ecfc3dbbc2e2d1f3a4caac434940c1f342ddc91b440259ee3",
-   "sha256_new": "15eeca88cdc340c677b63ee8bd83145f2d440172852d29340773fa6a4a029900"
+   "sha256_old": "14e081abb07e8dfed04fe245b41c820e85e94e80b79fe20eff9e3958ffbd8759",
+   "sha256_new": "914a392619216ffc7502994ef74b8e828554bf32755ec197a3a8394ab062e9ab"
   },
   "market.html": {
    "edits": [
     [
      34635,
-     "\n<p class='meta' data-qf='news7'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 23건</p>",
+     "\n<p class='meta' data-qf='news7'>종목 뉴스는 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 22건</p>",
      ""
     ],
     [
@@ -149,7 +149,7 @@
     [
      34814,
      "",
-     "<h3>🇺🇸 AMZN <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li><li><p><b>12-14 12:00</b> · <a href='https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-14-2026/' rel='noopener'>12-11 AMZN +1.00%(252.39달러) · 기술주 반등</a> <small style='color:#a8a8a8'>— Gotrade</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
+     "<h3>🇺🇸 AMZN <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 AMZN +1.9%(264.38달러) · 기술주 이틀째 상승(종목 고유 재료 없음)</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(단일 출처(Fool 시세표) · 시세표 시각 미표기 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-18 07:34</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/' rel='noopener'>12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)</small></p></li></ul>\n"
     ],
     [
      34814,
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "e7ba6a6f2233584660d7143beccd3b09f942f402a8bb11a06f04a543d107cd23",
-   "sha256_new": "c89ec574349b4b7f6f24f32c90750cf600a7fc8a9ab4971cd3f51101e13be84e"
+   "sha256_old": "ec4c76c4c5b9cf16f9ca6eb5c565048b3640f51e0998d839d59e33c7e6b12b22",
+   "sha256_new": "9a0d05626ac8c6f2d4754d7cb0b0b1d3d1b555867974c099f61bdd352df1d84f"
   }
  },
  "decisions": [
@@ -568,20 +568,6 @@
    "effect_pctp": 0.0,
    "keep": false,
    "text": "12-18 07:34 · 12-17 AMZN +3.7%(259.43달러) · 엔비디아 주도 기술주 급반등일 — Motley Fool 미확인 (Fool 시세표 값(시각 미표기) · 종목 고유 재료 없음 · 단일 출처 · 전날 수집분)",
-   "page": "market.html",
-   "list": "news7"
-  },
-  {
-   "tickers": [
-    "AMZN"
-   ],
-   "kind": "other",
-   "ticker": "AMZN",
-   "weight_pct": 4.7092,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
-   "text": "12-14 12:00 · 12-11 AMZN +1.00%(252.39달러) · 기술주 반등 — Gotrade 미확인 (전날 수집분(오늘 다시 열지 않음))",
    "page": "market.html",
    "list": "news7"
   },

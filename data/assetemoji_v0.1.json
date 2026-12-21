@@ -195,8 +195,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "24444d3ea5e3820186141c07d5d247d95bf33d1696f80f955865aa57a1f991d9",
-   "sha256_new": "0beb4340a3ce377e404ff189ef8a37acfbb4471cc36293dbb3b684e971419ee7"
+   "sha256_old": "6699e285cb3111efdc70e442be21c5e91aa8817010a5122fbb487bf340758062",
+   "sha256_new": "660105054b8e059444fd31a390ca282ffefe1f838fe18f14f5d0e592a6fa7f3f"
   },
   "market.html": {
    "edits": [
@@ -341,8 +341,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "faec0ba67e74a1bd657e951f05eabb0728fb71c600d958100e1614d11d56060c",
-   "sha256_new": "2fbdbb6550d5a99f43fa3ced70c8da9963fa91026fe85200e74d36582558c322"
+   "sha256_old": "adbf79bd178fbfadb94b08014159f53ece8c9d2a7ae0a8bcd61eb354c8c6627c",
+   "sha256_new": "34981b6067e20adc2ab7c689aca826955ee6a8be3f17a4a246a5208462bbdc7e"
   },
   "method.html": {
    "edits": [
@@ -726,8 +726,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "2add843594b5f76935013127fea572e409d65fbcbefc8307ba7cf2b7d0af8f9d",
-   "sha256_new": "5d9f0dc321c310d71aabcdb7db492f555facc2ccedac486f2cca926c36e54bac"
+   "sha256_old": "af5f6d6bf385cd1bd5d5cd64232333ae0ff92ef135aa9efbca5a78f0ac52da97",
+   "sha256_new": "8869f91f239c4abc00095c54108e7fc2f327beded9db3fdd4f3e57c8a8cb8720"
   },
   "stocks.html": {
    "edits": [
@@ -913,28 +913,28 @@
      "달러 RP 대리 금리(SOFR)"
     ],
     [
-     63250,
+     62938,
      " 🥇 KRX 금·금시장",
      " KRX 금·금시장"
     ],
     [
-     64543,
+     64231,
      "🇰🇷 KTop5·코스피",
      "🇰🇷 315930·코스피"
     ],
     [
-     67824,
+     67512,
      "🥇 KRX 금 1kg 전 거래일 종가",
      "KRX 금 1kg 전 거래일 종가"
     ],
     [
-     68211,
+     67899,
      "I1 RP T+1 민감도 · 💵 달러 RP 약관",
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "a93d6c519f84d5bee417471118360c1f9d8f7a69614f08a179186c5b812c9bc3",
-   "sha256_new": "c7e527cedc3d56993def13742f3b7d33e2a80a4a6382eb61fd8464afe744db09"
+   "sha256_old": "1cf3c8e81dafabd597dbd67a1b7a3525e558870c4f4e58b5add66109dc71990d",
+   "sha256_new": "03f9a47e9efa12d2c9fd20f901bc9b98443948c48ffe8e7240e0ffb4d2851972"
   }
  }
 }
