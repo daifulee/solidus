@@ -6,22 +6,22 @@
    "edits": [
     [
      29069,
-     "<span class='cp on' data-cur='41.3' data-tgt='45.9'>QQQ 비중 41.3% <small>목표 45.9% (−4.6%p)</small></span>",
-     "<span class='cp dn'>QQQ ▼ −4.6%p <small>(목표 45.9%)</small></span>"
+     "<span class='cp dn' data-cur='47.5' data-tgt='45.9'>QQQ 비중 47.5% <small>목표 45.9% (+1.6%p)</small></span>",
+     "<span class='cp on'>QQQ ▲ +1.6%p <small>(목표 45.9%)</small></span>"
     ],
     [
      29173,
-     "<span class='cp dn' data-cur='24.4' data-tgt='22.0'>달러 RP 비중 24.4% <small>목표 22.0% (+2.4%p)</small></span>",
-     "<span class='cp on'>달러 RP ▲ +2.4%p <small>(목표 22.0%)</small></span>"
+     "<span class='cp on' data-cur='21.3' data-tgt='22.0'>달러 RP 비중 21.3% <small>목표 22.0% (−0.7%p)</small></span>",
+     "<span class='cp dn'>달러 RP ▼ −0.7%p <small>(목표 22.0%)</small></span>"
     ],
     [
      29279,
-     "<span class='cp dn' data-cur='24.4' data-tgt='22.0'>KRX 금 비중 24.4% <small>목표 22.0% (+2.4%p)</small></span>",
-     "<span class='cp on'>KRX 금 ▲ +2.4%p <small>(목표 22.0%)</small></span>"
+     "<span class='cp on' data-cur='21.3' data-tgt='22.0'>KRX 금 비중 21.3% <small>목표 22.0% (−0.7%p)</small></span>",
+     "<span class='cp dn'>KRX 금 ▼ −0.7%p <small>(목표 22.0%)</small></span>"
     ]
    ],
-   "sha256_old": "0edfd8ef55206474325771d6241de0a9c99752a464099170aec4a0215926c1a1",
-   "sha256_new": "833faf343f0f1d7261cf938eee554506a92bd9fb108c7ae54f5c469342cac29a"
+   "sha256_old": "c3212111daa10f2476d35b9e65397f646577150f3cd51e172be3d528bafc1cee",
+   "sha256_new": "b3d3a76acd236d44b4dbb6aa9ad5b3be2f19714a29850bedcbbeeef2028f6e26"
   }
  }
 }

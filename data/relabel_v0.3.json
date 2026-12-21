@@ -1,7 +1,7 @@
 {
  "version": "relabel_v0.3",
  "generator": "0.9.7.5",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "pages": {
   "index.html": {
    "edits": [
@@ -12,8 +12,8 @@
     ],
     [
      25286,
-     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 161.2,220.1 L138.2,182.6 A50,50 0 0 0 112.2,90.0 Z' fill='#a371f7'><title>QQQM 41.3% (QQQ, 달러)</title></path><path d='M160.6,220.5 A94,94 0 0 1 34.0,192.4 L70.5,167.9 A50,50 0 0 0 137.8,182.8 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 24.4%</title></path><text x='96.4' y='206.3' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='96.4' y='220.3' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M33.6,191.8 A94,94 0 0 1 18.1,136.6 L62.0,138.2 A50,50 0 0 0 70.3,167.6 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='42.7' y='155.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='42.7' y='169.5' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M18.1,135.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 62.0,137.8 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 24.4%</title></path><text x='62.1' y='84.1' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='62.1' y='98.1' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M112.0,39.0 A101,101 0 1 1 27.9,196.0 L31.3,193.8 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 65.6%</title></path><path d='M27.9,196.0 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 31.3,193.8 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 34.4%</title></path><g data-dmix='1' data-usd='65.6' data-krw='34.4' data-inv='65.6' data-cash='34.4'><title>달러 65.6% · 원화 34.4% · 투자 65.6% · 현금 34.4%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 66%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 34%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 66%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 34%</text></g><polyline points='209.2,112.7 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>41.3%</tspan></text></svg>",
-     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 145.6,52.2 L129.9,93.3 A50,50 0 0 0 112.2,90.0 Z' fill='#00a4ef'><title>MSFT 5.9% (Tech10 주식, 달러)</title></path><path d='M146.3,52.5 A94,94 0 0 1 174.9,70.2 L145.5,102.9 A50,50 0 0 0 130.2,93.4 Z' fill='#34a853'><title>GOOGL 5.9% (Tech10 주식, 달러)</title></path><path d='M175.5,70.7 A94,94 0 0 1 195.6,97.0 L156.5,117.1 A50,50 0 0 0 145.8,103.1 Z' fill='#a2aaad'><title>AAPL 5.8% (Tech10 주식, 달러)</title></path><path d='M195.9,97.7 A94,94 0 0 1 204.7,124.6 L161.3,131.8 A50,50 0 0 0 156.6,117.5 Z' fill='#e31937'><title>TSLA 4.9% (Tech10 주식, 달러)</title></path><path d='M204.8,125.3 A94,94 0 0 1 205.3,151.8 L161.6,146.3 A50,50 0 0 0 161.4,132.2 Z' fill='#febd69'><title>AMZN 4.6% (Tech10 주식, 달러)</title></path><path d='M205.2,152.6 A94,94 0 0 1 198.6,176.6 L158.1,159.5 A50,50 0 0 0 161.6,146.7 Z' fill='#7b61ff'><title>META 4.4% (Tech10 주식, 달러)</title></path><path d='M198.3,177.3 A94,94 0 0 1 190.2,192.2 L153.6,167.8 A50,50 0 0 0 157.9,159.8 Z' fill='#00c2a8'><title>CSCO 3.0% (Tech10 주식, 달러)</title></path><path d='M189.7,192.8 A94,94 0 0 1 179.9,205.0 L148.1,174.6 A50,50 0 0 0 153.4,168.1 Z' fill='#f0f0f0'><title>PLTR 2.8% (Tech10 주식, 달러)</title></path><path d='M179.4,205.5 A94,94 0 0 1 169.4,214.5 L142.5,179.6 A50,50 0 0 0 147.8,174.9 Z' fill='#c47dff'><title>PANW 2.4% (Tech10 주식, 달러)</title></path><path d='M168.8,214.9 A94,94 0 0 1 161.2,220.1 L138.2,182.6 A50,50 0 0 0 142.2,179.8 Z' fill='#ff5c8a'><title>CRWD 1.7% (Tech10 주식, 달러)</title></path><path d='M160.6,220.5 A94,94 0 0 1 34.0,192.4 L70.5,167.9 A50,50 0 0 0 137.8,182.8 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 24.4%</title></path><text x='96.4' y='206.3' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='96.4' y='220.3' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M33.6,191.8 A94,94 0 0 1 18.1,136.6 L62.0,138.2 A50,50 0 0 0 70.3,167.6 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='42.7' y='155.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='42.7' y='169.5' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M18.1,135.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 62.0,137.8 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 24.4%</title></path><text x='62.1' y='84.1' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='62.1' y='98.1' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M112.0,39.0 A101,101 0 1 1 27.9,196.0 L31.3,193.8 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 65.6%</title></path><path d='M27.9,196.0 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 31.3,193.8 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 34.4%</title></path><g data-dmix='1' data-usd='65.6' data-krw='34.4' data-inv='65.6' data-cash='34.4'><title>달러 65.6% · 원화 34.4% · 투자 65.6% · 현금 34.4%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 66%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 34%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 66%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 34%</text></g><polyline points='130.6,40.7 222.0,30.0 232.0,30.0' fill='none' stroke='#00a4ef' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#00a4ef'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#00a4ef' font-weight='700'>MSFT</tspan> <tspan font-weight='700'>5.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.2%)</tspan></text><polyline points='165.1,54.1 222.0,54.7 232.0,54.7' fill='none' stroke='#34a853' stroke-width='1.4'/><circle cx='232.0' cy='54.7' r='3.2' fill='#34a853'/><text x='239' y='59.2' font-size='13' fill='#ececec'><tspan fill='#34a853' font-weight='700'>GOOGL</tspan> <tspan font-weight='700'>5.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.2%)</tspan></text><polyline points='192.3,78.7 222.0,79.3 232.0,79.3' fill='none' stroke='#a2aaad' stroke-width='1.4'/><circle cx='232.0' cy='79.3' r='3.2' fill='#a2aaad'/><text x='239' y='83.8' font-size='13' fill='#ececec'><tspan fill='#a2aaad' font-weight='700'>AAPL</tspan> <tspan font-weight='700'>5.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.0%)</tspan></text><polyline points='208.0,108.6 222.0,104.0 232.0,104.0' fill='none' stroke='#e31937' stroke-width='1.4'/><circle cx='232.0' cy='104.0' r='3.2' fill='#e31937'/><text x='239' y='108.5' font-size='13' fill='#ececec'><tspan fill='#e31937' font-weight='700'>TSLA</tspan> <tspan font-weight='700'>4.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.9%)</tspan></text><polyline points='213.0,138.4 222.0,128.7 232.0,128.7' fill='none' stroke='#febd69' stroke-width='1.4'/><circle cx='232.0' cy='128.7' r='3.2' fill='#febd69'/><text x='239' y='133.2' font-size='13' fill='#ececec'><tspan fill='#febd69' font-weight='700'>AMZN</tspan> <tspan font-weight='700'>4.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.2%)</tspan></text><polyline points='209.4,166.6 222.0,153.3 232.0,153.3' fill='none' stroke='#7b61ff' stroke-width='1.4'/><circle cx='232.0' cy='153.3' r='3.2' fill='#7b61ff'/><text x='239' y='157.8' font-size='13' fill='#ececec'><tspan fill='#7b61ff' font-weight='700'>META</tspan> <tspan font-weight='700'>4.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (10.5%)</tspan></text><polyline points='200.7,188.3 222.0,178.0 232.0,178.0' fill='none' stroke='#00c2a8' stroke-width='1.4'/><circle cx='232.0' cy='178.0' r='3.2' fill='#00c2a8'/><text x='239' y='182.5' font-size='13' fill='#ececec'><tspan fill='#00c2a8' font-weight='700'>CSCO</tspan> <tspan font-weight='700'>3.0%</tspan><tspan fill='#a8a8a8' font-size='11'> (7.3%)</tspan></text><polyline points='190.5,203.5 222.0,202.7 232.0,202.7' fill='none' stroke='#f0f0f0' stroke-width='1.4'/><circle cx='232.0' cy='202.7' r='3.2' fill='#f0f0f0'/><text x='239' y='207.2' font-size='13' fill='#ececec'><tspan fill='#f0f0f0' font-weight='700'>PLTR</tspan> <tspan font-weight='700'>2.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (6.7%)</tspan></text><polyline points='179.2,215.4 222.0,227.3 232.0,227.3' fill='none' stroke='#c47dff' stroke-width='1.4'/><circle cx='232.0' cy='227.3' r='3.2' fill='#c47dff'/><text x='239' y='231.8' font-size='13' fill='#ececec'><tspan fill='#c47dff' font-weight='700'>PANW</tspan> <tspan font-weight='700'>2.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (5.8%)</tspan></text><polyline points='169.0,223.4 222.0,252.0 232.0,252.0' fill='none' stroke='#ff5c8a' stroke-width='1.4'/><circle cx='232.0' cy='252.0' r='3.2' fill='#ff5c8a'/><text x='239' y='256.5' font-size='13' fill='#ececec'><tspan fill='#ff5c8a' font-weight='700'>CRWD</tspan> <tspan font-weight='700'>1.7%</tspan><tspan fill='#a8a8a8' font-size='11'> (4.1%)</tspan></text></svg>"
+     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 127.2,232.8 L120.1,189.3 A50,50 0 0 0 112.2,90.0 Z' fill='#a371f7'><title>QQQM 47.5% (QQQ, 달러)</title></path><path d='M126.5,232.9 A94,94 0 0 1 25.3,176.4 L65.9,159.4 A50,50 0 0 0 119.7,189.4 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 21.3%</title></path><text x='76.9' y='198.9' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='76.9' y='212.9' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M25.0,175.7 A94,94 0 0 1 20.5,118.5 L63.3,128.6 A50,50 0 0 0 65.7,159.0 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='40.2' y='141.7' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='40.2' y='155.7' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M20.7,117.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 63.4,128.2 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 21.3%</title></path><text x='67.4' y='79.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='67.4' y='93.5' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M112.0,39.0 A101,101 0 1 1 18.7,178.7 L22.4,177.2 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 68.7%</title></path><path d='M18.7,178.7 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 22.4,177.2 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 31.3%</title></path><g data-dmix='1' data-usd='68.7' data-krw='31.3' data-inv='68.7' data-cash='31.3'><title>달러 68.7% · 원화 31.3% · 투자 68.7% · 현금 31.3%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 69%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 31%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 69%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 31%</text></g><polyline points='212.7,132.0 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>47.5%</tspan></text></svg>",
+     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 150.8,54.4 L132.6,94.4 A50,50 0 0 0 112.2,90.0 Z' fill='#34a853'><title>GOOGL 6.8% (Tech10 주식, 달러)</title></path><path d='M151.4,54.7 A94,94 0 0 1 182.7,78.0 L149.6,107.0 A50,50 0 0 0 133.0,94.6 Z' fill='#00a4ef'><title>MSFT 6.8% (Tech10 주식, 달러)</title></path><path d='M183.2,78.6 A94,94 0 0 1 201.7,111.9 L159.7,125.0 A50,50 0 0 0 149.8,107.3 Z' fill='#a2aaad'><title>AAPL 6.6% (Tech10 주식, 달러)</title></path><path d='M201.9,112.6 A94,94 0 0 1 205.9,144.4 L161.9,142.3 A50,50 0 0 0 159.8,125.4 Z' fill='#e31937'><title>TSLA 5.6% (Tech10 주식, 달러)</title></path><path d='M205.9,145.1 A94,94 0 0 1 199.2,175.1 L158.4,158.7 A50,50 0 0 0 161.9,142.7 Z' fill='#febd69'><title>AMZN 5.4% (Tech10 주식, 달러)</title></path><path d='M198.9,175.8 A94,94 0 0 1 184.0,200.4 L150.3,172.1 A50,50 0 0 0 158.2,159.1 Z' fill='#7b61ff'><title>META 5.0% (Tech10 주식, 달러)</title></path><path d='M183.5,201.0 A94,94 0 0 1 169.4,214.4 L142.5,179.6 A50,50 0 0 0 150.0,172.4 Z' fill='#00c2a8'><title>CSCO 3.4% (Tech10 주식, 달러)</title></path><path d='M168.8,214.9 A94,94 0 0 1 153.4,224.4 L134.0,184.9 A50,50 0 0 0 142.2,179.8 Z' fill='#f0f0f0'><title>PLTR 3.2% (Tech10 주식, 달러)</title></path><path d='M152.7,224.7 A94,94 0 0 1 138.3,230.3 L126.0,188.0 A50,50 0 0 0 133.7,185.1 Z' fill='#c47dff'><title>PANW 2.8% (Tech10 주식, 달러)</title></path><path d='M137.5,230.5 A94,94 0 0 1 127.2,232.8 L120.1,189.3 A50,50 0 0 0 125.6,188.1 Z' fill='#ff5c8a'><title>CRWD 1.9% (Tech10 주식, 달러)</title></path><path d='M126.5,232.9 A94,94 0 0 1 25.3,176.4 L65.9,159.4 A50,50 0 0 0 119.7,189.4 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 21.3%</title></path><text x='76.9' y='198.9' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='76.9' y='212.9' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M25.0,175.7 A94,94 0 0 1 20.5,118.5 L63.3,128.6 A50,50 0 0 0 65.7,159.0 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='40.2' y='141.7' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='40.2' y='155.7' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M20.7,117.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 63.4,128.2 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 21.3%</title></path><text x='67.4' y='79.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='67.4' y='93.5' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M112.0,39.0 A101,101 0 1 1 18.7,178.7 L22.4,177.2 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 68.7%</title></path><path d='M18.7,178.7 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 22.4,177.2 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 31.3%</title></path><g data-dmix='1' data-usd='68.7' data-krw='31.3' data-inv='68.7' data-cash='31.3'><title>달러 68.7% · 원화 31.3% · 투자 68.7% · 현금 31.3%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 69%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 31%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 69%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 31%</text></g><polyline points='133.5,41.3 222.0,30.0 232.0,30.0' fill='none' stroke='#34a853' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#34a853'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#34a853' font-weight='700'>GOOGL</tspan> <tspan font-weight='700'>6.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.4%)</tspan></text><polyline points='172.5,59.1 222.0,54.7 232.0,54.7' fill='none' stroke='#00a4ef' stroke-width='1.4'/><circle cx='232.0' cy='54.7' r='3.2' fill='#00a4ef'/><text x='239' y='59.2' font-size='13' fill='#ececec'><tspan fill='#00a4ef' font-weight='700'>MSFT</tspan> <tspan font-weight='700'>6.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.3%)</tspan></text><polyline points='200.2,90.9 222.0,79.3 232.0,79.3' fill='none' stroke='#a2aaad' stroke-width='1.4'/><circle cx='232.0' cy='79.3' r='3.2' fill='#a2aaad'/><text x='239' y='83.8' font-size='13' fill='#ececec'><tspan fill='#a2aaad' font-weight='700'>AAPL</tspan> <tspan font-weight='700'>6.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.0%)</tspan></text><polyline points='212.2,127.4 222.0,104.0 232.0,104.0' fill='none' stroke='#e31937' stroke-width='1.4'/><circle cx='232.0' cy='104.0' r='3.2' fill='#e31937'/><text x='239' y='108.5' font-size='13' fill='#ececec'><tspan fill='#e31937' font-weight='700'>TSLA</tspan> <tspan font-weight='700'>5.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.7%)</tspan></text><polyline points='210.6,161.9 222.0,128.7 232.0,128.7' fill='none' stroke='#febd69' stroke-width='1.4'/><circle cx='232.0' cy='128.7' r='3.2' fill='#febd69'/><text x='239' y='133.2' font-size='13' fill='#ececec'><tspan fill='#febd69' font-weight='700'>AMZN</tspan> <tspan font-weight='700'>5.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.3%)</tspan></text><polyline points='198.4,192.3 222.0,153.3 232.0,153.3' fill='none' stroke='#7b61ff' stroke-width='1.4'/><circle cx='232.0' cy='153.3' r='3.2' fill='#7b61ff'/><text x='239' y='157.8' font-size='13' fill='#ececec'><tspan fill='#7b61ff' font-weight='700'>META</tspan> <tspan font-weight='700'>5.0%</tspan><tspan fill='#a8a8a8' font-size='11'> (10.6%)</tspan></text><polyline points='181.6,213.2 222.0,178.0 232.0,178.0' fill='none' stroke='#00c2a8' stroke-width='1.4'/><circle cx='232.0' cy='178.0' r='3.2' fill='#00c2a8'/><text x='239' y='182.5' font-size='13' fill='#ececec'><tspan fill='#00c2a8' font-weight='700'>CSCO</tspan> <tspan font-weight='700'>3.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (7.2%)</tspan></text><polyline points='165.0,226.0 222.0,202.7 232.0,202.7' fill='none' stroke='#f0f0f0' stroke-width='1.4'/><circle cx='232.0' cy='202.7' r='3.2' fill='#f0f0f0'/><text x='239' y='207.2' font-size='13' fill='#ececec'><tspan fill='#f0f0f0' font-weight='700'>PLTR</tspan> <tspan font-weight='700'>3.2%</tspan><tspan fill='#a8a8a8' font-size='11'> (6.7%)</tspan></text><polyline points='148.1,234.3 222.0,227.3 232.0,227.3' fill='none' stroke='#c47dff' stroke-width='1.4'/><circle cx='232.0' cy='227.3' r='3.2' fill='#c47dff'/><text x='239' y='231.8' font-size='13' fill='#ececec'><tspan fill='#c47dff' font-weight='700'>PANW</tspan> <tspan font-weight='700'>2.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (5.8%)</tspan></text><polyline points='133.9,238.6 222.0,252.0 232.0,252.0' fill='none' stroke='#ff5c8a' stroke-width='1.4'/><circle cx='232.0' cy='252.0' r='3.2' fill='#ff5c8a'/><text x='239' y='256.5' font-size='13' fill='#ececec'><tspan fill='#ff5c8a' font-weight='700'>CRWD</tspan> <tspan font-weight='700'>1.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (4.0%)</tspan></text></svg>"
     ],
     [
      27930,
@@ -56,235 +56,235 @@
      "Tech10 몫"
     ],
     [
-     58073,
+     58076,
      "",
      "<span class='sg'>Tech10 경고등 L·C·K 켜짐(10월 말~)<span class=sp> ·</span></span> "
     ],
     [
-     59976,
+     59918,
      "QQQ 안 A",
      "Tech10 N3·안 A"
     ],
     [
-     60676,
+     60618,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     60849,
+     60797,
      "QQQ σ20·σ60",
      "Tech10 포트폴리오 σ20·σ60"
     ],
     [
-     60920,
+     60868,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     61655,
+     61603,
      "QQQ 안 A",
      "Tech10 N3·안 A"
     ],
     [
-     61804,
+     61752,
      "QQQ σ",
      "Tech10 σ"
     ],
     [
-     62111,
+     62060,
      "QQQ",
      "Tech10"
     ],
     [
-     62224,
+     62173,
      "QQQ",
      "Tech10"
     ],
     [
-     62446,
+     62395,
      "<p class='meta' data-usline='1'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 판정 목표)을 보유 · 그 판정에서 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>",
      ""
     ],
     [
-     64286,
+     64235,
      "QQQ",
      "Tech10"
     ],
     [
-     64707,
+     64656,
      "QQQ",
      "Tech10 주식"
     ],
     [
-     64901,
+     64850,
      "⚖️ 보유 10종목 목표 비중 (QQQ 몫 100% 기준)",
      "⚖️ 기술주 10종목 목표 비중 (Tech10 안 100% 기준)"
     ],
     [
-     65040,
+     64989,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     67002,
+     66947,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     92734,
+     92679,
      "QQQ",
      "Tech10"
     ],
     [
-     93259,
+     93204,
      "QQQ",
      "Tech10"
     ],
     [
-     124546,
+     124350,
      "QQQ",
      "Tech10"
     ],
     [
-     125688,
+     125641,
      "QQQ",
      "Tech10"
     ],
     [
-     129913,
+     129867,
      "QQQ",
      "Tech10"
     ],
     [
-     131863,
+     131817,
      "",
      "(아래 평면의 세로축)"
     ],
     [
-     132246,
+     132200,
      "모형 밖 금리 변화(RS)",
      "금리 충격 RS"
     ],
     [
-     132304,
+     132258,
      "성장·물가 모형으로 설명 안 되는 실질금리 상승(모형 잔차, 시장 기대 대비 서프라이즈 아님).",
      "성장·물가로 설명 안 되는 실질금리 상승."
     ],
     [
-     132623,
+     132577,
      "",
      "(아래 평면)"
     ],
     [
-     133053,
+     133007,
      "",
      "(아래 평면의 가로축)"
     ],
     [
-     133250,
+     133204,
      "모형 밖 금리 변화(RS)",
      "금리 충격 RS"
     ],
     [
-     134847,
+     134801,
      "<div class='rgpl0' data-rgpl0='1'><p>이번 달: <b data-rgl='cur'>중립 · G(성장↑·물가↓) 골디락스 쪽</b></p><p class='meta' data-rgab='1'>약자: G 골디락스(성장↑·물가↓) · O 과열(성장↑·물가↑) · S 스태그플레이션(성장↓·물가↑) · D 침체·디스인플레이션(성장↓·물가↓) · 이름 규칙: 가장 높은 확률 60% 이상 = 그 국면, 40~60% = '약한', 40% 미만 = '중립 · ○ 쪽'(관례값)</p></div>",
-     "<div class='rgpl' data-rgpl='1'><h3>거시 4분면 · 물가(세로) × 성장(가로) · 2026-12 잠정(12-21 자료)</h3><svg viewBox='0 0 520 380' role='img' aria-label='거시 4분면 평면(성장 × 물가)' data-rgsvg='plane' style='width:100%;max-width:760px;height:auto;display:block'><defs><linearGradient id='rgtl' x1='0' x2='1'><stop offset='0' stop-color='#9fd4ff'/><stop offset='1' stop-color='#ff8f8f'/></linearGradient></defs><rect x='34' y='34' width='452' height='312' fill='#0d1117' stroke='#30363d'/><line x1='260.0' y1='34' x2='260.0' y2='346' stroke='#484f58'/><line x1='34' y1='190.0' x2='486' y2='190.0' stroke='#484f58'/><text x='480' y='52' text-anchor='end' font-size='14' fill='#8b949e'>O 과열</text><text x='40' y='52' text-anchor='start' font-size='14' fill='#8b949e'>S 스태그플레이션</text><text x='480' y='338' text-anchor='end' font-size='14' fill='#e6edf3' font-weight=\"700\">G 골디락스</text><text x='40' y='338' text-anchor='start' font-size='14' fill='#8b949e'>D 침체</text><text x='260.0' y='371' text-anchor='middle' font-size='12.5' fill='#8b949e'>성장 G → (z, 축 ±1.2)</text><text x='13' y='190.0' text-anchor='middle' font-size='12.5' fill='#8b949e' transform='rotate(-90 13 190.0)'>물가 I → (z)</text><line x1='239.8' y1='290.3' x2='251.8' y2='267.4' stroke='#a3d1fa' stroke-width='2.2' stroke-linecap='round'/><line x1='251.8' y1='267.4' x2='275.7' y2='258.8' stroke='#accbf0' stroke-width='2.2' stroke-linecap='round'/><line x1='275.7' y1='258.8' x2='282.8' y2='276.0' stroke='#b5c4e6' stroke-width='2.2' stroke-linecap='round'/><line x1='282.8' y1='276.0' x2='273.9' y2='195.1' stroke='#bebedb' stroke-width='2.2' stroke-linecap='round'/><line x1='273.9' y1='195.1' x2='299.8' y2='98.0' stroke='#c6b8d1' stroke-width='2.2' stroke-linecap='round'/><line x1='299.8' y1='98.0' x2='293.7' y2='61.2' stroke='#cfb2c7' stroke-width='2.2' stroke-linecap='round'/><line x1='293.7' y1='61.2' x2='289.0' y2='155.3' stroke='#d8abbd' stroke-width='2.2' stroke-linecap='round'/><line x1='289.0' y1='155.3' x2='278.6' y2='208.6' stroke='#e0a5b3' stroke-width='2.2' stroke-linecap='round'/><line x1='278.6' y1='208.6' x2='298.6' y2='211.7' stroke='#e99fa8' stroke-width='2.2' stroke-linecap='round'/><line x1='298.6' y1='211.7' x2='289.3' y2='161.9' stroke='#f2989e' stroke-width='2.2' stroke-linecap='round'/><line x1='289.3' y1='161.9' x2='276.6' y2='177.7' stroke='#fb9294' stroke-width='2.2' stroke-linecap='round'/><circle cx='239.8' cy='290.3' r='3.6' fill='#9fd4ff'><title>2025-12 확정 · G -0.11 · I -0.77</title></circle><circle cx='251.8' cy='267.4' r='3.6' fill='#a8cef5'><title>2026-01 확정 · G -0.04 · I -0.60</title></circle><circle cx='275.7' cy='258.8' r='3.6' fill='#b0c7eb'><title>2026-02 확정 · G +0.08 · I -0.53</title></circle><circle cx='282.8' cy='276.0' r='3.6' fill='#b9c1e0'><title>2026-03 확정 · G +0.12 · I -0.66</title></circle><circle cx='273.9' cy='195.1' r='3.6' fill='#c2bbd6'><title>2026-04 확정 · G +0.07 · I -0.04</title></circle><circle cx='299.8' cy='98.0' r='3.6' fill='#cbb5cc'><title>2026-05 확정 · G +0.21 · I +0.71</title></circle><circle cx='293.7' cy='61.2' r='3.6' fill='#d3aec2'><title>2026-06 확정 · G +0.18 · I +0.99</title></circle><circle cx='289.0' cy='155.3' r='3.6' fill='#dca8b8'><title>2026-07 확정 · G +0.15 · I +0.27</title></circle><circle cx='278.6' cy='208.6' r='3.6' fill='#e5a2ae'><title>2026-08 확정 · G +0.10 · I -0.14</title></circle><circle cx='298.6' cy='211.7' r='3.6' fill='#ee9ca3'><title>2026-09 확정 · G +0.21 · I -0.17</title></circle><circle cx='289.3' cy='161.9' r='3.6' fill='#f69599'><title>2026-10 확정 · G +0.16 · I +0.22</title></circle><circle cx='276.6' cy='177.7' r='6.5' fill='#ff8f8f'><title>2026-11 확정 · G +0.09 · I +0.10</title></circle><text x='232.8' y='305.3' text-anchor='end' font-size='12' fill='#9fd4ff'>25.12</text><text x='286.6' y='193.7' font-size='12.5' fill='#ff8f8f'>26.11</text><line x1='276.6' y1='177.7' x2='280.4' y2='222.9' stroke='#ff8f8f' stroke-width='1.6' stroke-dasharray='4 4'/><circle cx='280.4' cy='222.9' r='7.5' fill='none' stroke='#ff8f8f' stroke-width='2.2'><title>2026-12 잠정 · G +0.11 · I -0.25</title></circle><text x='291.4' y='214.9' font-size='12.5' fill='#ff8f8f'>26.12 잠정</text><rect x='376' y='17' width='76' height='8' rx='2' fill='url(#rgtl)'/><text x='371' y='25' text-anchor='end' font-size='12' fill='#8b949e'>과거</text><text x='458' y='25' font-size='12' fill='#8b949e'>최근</text></svg><p>이번 달: <b data-rgl='cur'>중립 · G(성장↑·물가↓) 골디락스 쪽</b></p><p class='meta' data-rgab='1'>약자: G 골디락스(성장↑·물가↓) · O 과열(성장↑·물가↑) · S 스태그플레이션(성장↓·물가↑) · D 침체·디스인플레이션(성장↓·물가↓) · 이름 규칙: 가장 높은 확률 60% 이상 = 그 국면, 40~60% = '약한', 40% 미만 = '중립 · ○ 쪽'(관례값)</p></div>"
+     "<div class='rgpl' data-rgpl='1'><h3>거시 4분면 · 물가(세로) × 성장(가로) · 2026-12 잠정(12-22 자료)</h3><svg viewBox='0 0 520 380' role='img' aria-label='거시 4분면 평면(성장 × 물가)' data-rgsvg='plane' style='width:100%;max-width:760px;height:auto;display:block'><defs><linearGradient id='rgtl' x1='0' x2='1'><stop offset='0' stop-color='#9fd4ff'/><stop offset='1' stop-color='#ff8f8f'/></linearGradient></defs><rect x='34' y='34' width='452' height='312' fill='#0d1117' stroke='#30363d'/><line x1='260.0' y1='34' x2='260.0' y2='346' stroke='#484f58'/><line x1='34' y1='190.0' x2='486' y2='190.0' stroke='#484f58'/><text x='480' y='52' text-anchor='end' font-size='14' fill='#8b949e'>O 과열</text><text x='40' y='52' text-anchor='start' font-size='14' fill='#8b949e'>S 스태그플레이션</text><text x='480' y='338' text-anchor='end' font-size='14' fill='#e6edf3' font-weight=\"700\">G 골디락스</text><text x='40' y='338' text-anchor='start' font-size='14' fill='#8b949e'>D 침체</text><text x='260.0' y='371' text-anchor='middle' font-size='12.5' fill='#8b949e'>성장 G → (z, 축 ±1.2)</text><text x='13' y='190.0' text-anchor='middle' font-size='12.5' fill='#8b949e' transform='rotate(-90 13 190.0)'>물가 I → (z)</text><line x1='239.8' y1='290.3' x2='251.8' y2='267.4' stroke='#a3d1fa' stroke-width='2.2' stroke-linecap='round'/><line x1='251.8' y1='267.4' x2='275.7' y2='258.8' stroke='#accbf0' stroke-width='2.2' stroke-linecap='round'/><line x1='275.7' y1='258.8' x2='282.8' y2='276.0' stroke='#b5c4e6' stroke-width='2.2' stroke-linecap='round'/><line x1='282.8' y1='276.0' x2='273.9' y2='195.1' stroke='#bebedb' stroke-width='2.2' stroke-linecap='round'/><line x1='273.9' y1='195.1' x2='299.8' y2='98.0' stroke='#c6b8d1' stroke-width='2.2' stroke-linecap='round'/><line x1='299.8' y1='98.0' x2='293.7' y2='61.2' stroke='#cfb2c7' stroke-width='2.2' stroke-linecap='round'/><line x1='293.7' y1='61.2' x2='289.0' y2='155.3' stroke='#d8abbd' stroke-width='2.2' stroke-linecap='round'/><line x1='289.0' y1='155.3' x2='278.6' y2='208.6' stroke='#e0a5b3' stroke-width='2.2' stroke-linecap='round'/><line x1='278.6' y1='208.6' x2='298.6' y2='211.7' stroke='#e99fa8' stroke-width='2.2' stroke-linecap='round'/><line x1='298.6' y1='211.7' x2='289.3' y2='161.9' stroke='#f2989e' stroke-width='2.2' stroke-linecap='round'/><line x1='289.3' y1='161.9' x2='276.6' y2='177.7' stroke='#fb9294' stroke-width='2.2' stroke-linecap='round'/><circle cx='239.8' cy='290.3' r='3.6' fill='#9fd4ff'><title>2025-12 확정 · G -0.11 · I -0.77</title></circle><circle cx='251.8' cy='267.4' r='3.6' fill='#a8cef5'><title>2026-01 확정 · G -0.04 · I -0.60</title></circle><circle cx='275.7' cy='258.8' r='3.6' fill='#b0c7eb'><title>2026-02 확정 · G +0.08 · I -0.53</title></circle><circle cx='282.8' cy='276.0' r='3.6' fill='#b9c1e0'><title>2026-03 확정 · G +0.12 · I -0.66</title></circle><circle cx='273.9' cy='195.1' r='3.6' fill='#c2bbd6'><title>2026-04 확정 · G +0.07 · I -0.04</title></circle><circle cx='299.8' cy='98.0' r='3.6' fill='#cbb5cc'><title>2026-05 확정 · G +0.21 · I +0.71</title></circle><circle cx='293.7' cy='61.2' r='3.6' fill='#d3aec2'><title>2026-06 확정 · G +0.18 · I +0.99</title></circle><circle cx='289.0' cy='155.3' r='3.6' fill='#dca8b8'><title>2026-07 확정 · G +0.15 · I +0.27</title></circle><circle cx='278.6' cy='208.6' r='3.6' fill='#e5a2ae'><title>2026-08 확정 · G +0.10 · I -0.14</title></circle><circle cx='298.6' cy='211.7' r='3.6' fill='#ee9ca3'><title>2026-09 확정 · G +0.21 · I -0.17</title></circle><circle cx='289.3' cy='161.9' r='3.6' fill='#f69599'><title>2026-10 확정 · G +0.16 · I +0.22</title></circle><circle cx='276.6' cy='177.7' r='6.5' fill='#ff8f8f'><title>2026-11 확정 · G +0.09 · I +0.10</title></circle><text x='232.8' y='305.3' text-anchor='end' font-size='12' fill='#9fd4ff'>25.12</text><text x='286.6' y='193.7' font-size='12.5' fill='#ff8f8f'>26.11</text><line x1='276.6' y1='177.7' x2='284.7' y2='221.5' stroke='#ff8f8f' stroke-width='1.6' stroke-dasharray='4 4'/><circle cx='284.7' cy='221.5' r='7.5' fill='none' stroke='#ff8f8f' stroke-width='2.2'><title>2026-12 잠정 · G +0.13 · I -0.24</title></circle><text x='295.7' y='213.5' font-size='12.5' fill='#ff8f8f'>26.12 잠정</text><rect x='376' y='17' width='76' height='8' rx='2' fill='url(#rgtl)'/><text x='371' y='25' text-anchor='end' font-size='12' fill='#8b949e'>과거</text><text x='458' y='25' font-size='12' fill='#8b949e'>최근</text></svg><p>이번 달: <b data-rgl='cur'>중립 · G(성장↑·물가↓) 골디락스 쪽</b></p><p class='meta' data-rgab='1'>약자: G 골디락스(성장↑·물가↓) · O 과열(성장↑·물가↑) · S 스태그플레이션(성장↓·물가↑) · D 침체·디스인플레이션(성장↓·물가↓) · 이름 규칙: 가장 높은 확률 60% 이상 = 그 국면, 40~60% = '약한', 40% 미만 = '중립 · ○ 쪽'(관례값)</p></div>"
     ],
     [
-     197938,
-     "<div class='ltr' data-ltr='1'><h3 id='ltband'>📏 장기 기대수익 <span class='ref'>정보용 · 비중 계산에 안 씀</span></h3><p class='meta' style='margin:4px 0 3px'><b>주황 = 장기 중앙값보다 높음, 파랑 = 낮음, 진할수록 멀다</b></p><div class='tw rgband' style='overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;background:#0d1117;border-radius:6px;padding:6px 6px 4px;margin:0 0 4px;box-sizing:border-box;direction:rtl'><table class='rgbt ltbt' style='direction:ltr;border-collapse:separate;border-spacing:2px;font-size:12px;width:auto'><tr><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'></th><th class='bh' data-m='2025-01' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.01</th><th class='bh' data-m='2025-02' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.02</th><th class='bh' data-m='2025-03' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.03</th><th class='bh' data-m='2025-04' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.04</th><th class='bh' data-m='2025-05' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.05</th><th class='bh' data-m='2025-06' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.06</th><th class='bh' data-m='2025-07' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.07</th><th class='bh' data-m='2025-08' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.08</th><th class='bh' data-m='2025-09' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.09</th><th class='bh' data-m='2025-10' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.10</th><th class='bh' data-m='2025-11' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.11</th><th class='bh' data-m='2025-12' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.12</th><th class='bh' data-m='2026-01' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.01</th><th class='bh' data-m='2026-02' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.02</th><th class='bh' data-m='2026-03' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.03</th><th class='bh' data-m='2026-04' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.04</th><th class='bh' data-m='2026-05' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.05</th><th class='bh' data-m='2026-06' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.06</th><th class='bh' data-m='2026-07' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.07</th><th class='bh' data-m='2026-08' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.08</th><th class='bh' data-m='2026-09' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.09</th><th class='bh' data-m='2026-10' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.10</th><th class='bh' data-m='2026-11' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.11</th><th class='bh' data-m='2026-12' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none;color:#ffd866;font-weight:700'>26.12</th></tr><tr data-lt='MCAPGDP'><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'>주식 시총÷GDP<span style='display:block;font-size:10px;color:#8b949e;font-weight:400'>높을수록 주식 장기 기대수익 낮음 · 분기</span></th><td class='lb' data-m='2025-01' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-01 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-02' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-02 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-03' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-03 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-04' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-04 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-05' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-05 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-06' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-06 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-07' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-07 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-08' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-08 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-09' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-09 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-10' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-10 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2025-11' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-11 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2025-12' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-12 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2026-01' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-01 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-02' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-02 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-03' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-03 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-04' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-04 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-05' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-05 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-06' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-06 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-07' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-07 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-08' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-08 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-09' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-09 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-10' data-k='MCAPGDP' data-v='' title='2026-10 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e'>–</td><td class='lb' data-m='2026-11' data-k='MCAPGDP' data-v='' title='2026-11 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e'>–</td><td class='lb' data-m='2026-12' data-k='MCAPGDP' data-v='' title='2026-12 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e;outline:3px solid #ffd866;outline-offset:-1px'>–</td></tr><tr data-lt='DFII10'><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'>10년 실질금리<span style='display:block;font-size:10px;color:#8b949e;font-weight:400'>DFII10 · 높을수록 채권 실질 기대수익 높음</span></th><td class='lb' data-m='2025-01' data-k='DFII10' data-v='2.2285714285714286' title='2025-01 10년 실질금리: 2.23 · 중앙값 대비 +1.14 (강도 0.68)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#bd5f2e;color:#0d1117'>2.23</td><td class='lb' data-m='2025-02' data-k='DFII10' data-v='2.026842105263158' title='2025-02 10년 실질금리: 2.03 · 중앙값 대비 +0.94 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a4552c;color:#0d1117'>2.03</td><td class='lb' data-m='2025-03' data-k='DFII10' data-v='1.946190476190476' title='2025-03 10년 실질금리: 1.95 · 중앙값 대비 +0.86 (강도 0.51)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#9a512c;color:#0d1117'>1.95</td><td class='lb' data-m='2025-04' data-k='DFII10' data-v='2.038095238095238' title='2025-04 10년 실질금리: 2.04 · 중앙값 대비 +0.95 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a5552c;color:#0d1117'>2.04</td><td class='lb' data-m='2025-05' data-k='DFII10' data-v='2.1104761904761906' title='2025-05 10년 실질금리: 2.11 · 중앙값 대비 +1.02 (강도 0.61)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ae592d;color:#0d1117'>2.11</td><td class='lb' data-m='2025-06' data-k='DFII10' data-v='2.0865' title='2025-06 10년 실질금리: 2.09 · 중앙값 대비 +1.00 (강도 0.59)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ab582d;color:#0d1117'>2.09</td><td class='lb' data-m='2025-07' data-k='DFII10' data-v='2.0081818181818183' title='2025-07 10년 실질금리: 2.01 · 중앙값 대비 +0.92 (강도 0.55)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a2542c;color:#0d1117'>2.01</td><td class='lb' data-m='2025-08' data-k='DFII10' data-v='1.8828571428571428' title='2025-08 10년 실질금리: 1.88 · 중앙값 대비 +0.79 (강도 0.47)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#924e2b;color:#e6edf3'>1.88</td><td class='lb' data-m='2025-09' data-k='DFII10' data-v='1.749047619047619' title='2025-09 10년 실질금리: 1.75 · 중앙값 대비 +0.66 (강도 0.39)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#82472a;color:#e6edf3'>1.75</td><td class='lb' data-m='2025-10' data-k='DFII10' data-v='1.7568181818181818' title='2025-10 10년 실질금리: 1.76 · 중앙값 대비 +0.67 (강도 0.40)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#83472a;color:#e6edf3'>1.76</td><td class='lb' data-m='2025-11' data-k='DFII10' data-v='1.8277777777777777' title='2025-11 10년 실질금리: 1.83 · 중앙값 대비 +0.74 (강도 0.44)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#8c4b2b;color:#e6edf3'>1.83</td><td class='lb' data-m='2025-12' data-k='DFII10' data-v='1.8990909090909092' title='2025-12 10년 실질금리: 1.90 · 중앙값 대비 +0.81 (강도 0.48)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#944f2b;color:#e6edf3'>1.90</td><td class='lb' data-m='2026-01' data-k='DFII10' data-v='1.907' title='2026-01 10년 실질금리: 1.91 · 중앙값 대비 +0.82 (강도 0.48)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#954f2b;color:#e6edf3'>1.91</td><td class='lb' data-m='2026-02' data-k='DFII10' data-v='1.8247368421052632' title='2026-02 10년 실질금리: 1.82 · 중앙값 대비 +0.73 (강도 0.44)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#8b4b2b;color:#e6edf3'>1.82</td><td class='lb' data-m='2026-03' data-k='DFII10' data-v='1.9090909090909092' title='2026-03 10년 실질금리: 1.91 · 중앙값 대비 +0.82 (강도 0.49)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#964f2b;color:#e6edf3'>1.91</td><td class='lb' data-m='2026-04' data-k='DFII10' data-v='1.9368181818181818' title='2026-04 10년 실질금리: 1.94 · 중앙값 대비 +0.85 (강도 0.50)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#99502c;color:#0d1117'>1.94</td><td class='lb' data-m='2026-05' data-k='DFII10' data-v='2.039' title='2026-05 10년 실질금리: 2.04 · 중앙값 대비 +0.95 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a5562c;color:#0d1117'>2.04</td><td class='lb' data-m='2026-06' data-k='DFII10' data-v='2.179047619047619' title='2026-06 10년 실질금리: 2.18 · 중앙값 대비 +1.09 (강도 0.65)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#b75c2e;color:#0d1117'>2.18</td><td class='lb' data-m='2026-07' data-k='DFII10' data-v='2.3531818181818185' title='2026-07 10년 실질금리: 2.35 · 중앙값 대비 +1.26 (강도 0.75)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#cc652f;color:#0d1117'>2.35</td><td class='lb' data-m='2026-08' data-k='DFII10' data-v='2.3971428571428572' title='2026-08 10년 실질금리: 2.40 · 중앙값 대비 +1.31 (강도 0.78)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#d16730;color:#0d1117'>2.40</td><td class='lb' data-m='2026-09' data-k='DFII10' data-v='2.638095238095238' title='2026-09 10년 실질금리: 2.64 · 중앙값 대비 +1.55 (강도 0.92)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ee7332;color:#0d1117'>2.64</td><td class='lb' data-m='2026-10' data-k='DFII10' data-v='2.782380952380952' title='2026-10 10년 실질금리: 2.78 · 중앙값 대비 +1.69 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>2.78</td><td class='lb' data-m='2026-11' data-k='DFII10' data-v='2.7668421052631578' title='2026-11 10년 실질금리: 2.77 · 중앙값 대비 +1.68 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#fe7a33;color:#0d1117'>2.77</td><td class='lb' data-m='2026-12' data-k='DFII10' data-v='2.8484615384615384' title='2026-12 10년 실질금리: 2.85 · 중앙값 대비 +1.76 (강도 1.00) 잠정' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117;outline:3px solid #ffd866;outline-offset:-1px'>2.85</td></tr></table></div><p class='meta' data-ltinfo='1' style='margin:2px 0 8px;font-size:12px'>주식 시총÷GDP = 연준 자금순환표 미국 비금융기업 주식 시장가치 ÷ 명목 GDP(FRED NCBEILQ027S·GDP, 분기, 약 3개월 늦게 공표 · 마지막 2026-07 분기 · 1947년 이후 중앙값 72%, 가장 진한 칸 = 중앙값에서 81%p 이상). 10년 실질금리 = FRED DFII10 달 평균(매일 갱신 · 지금 달은 잠정 · 마지막 2026-12-17 · 2003년 이후 중앙값 1.09%, 가장 진한 칸 = 중앙값에서 1.68%p 이상). 강도 규칙: 전체 이력 중앙값과의 차 ÷ 그 차의 90백분위(화면 전 고정). CAPE 는 무료 출처(Shiller)가 2024-09 에서 끊겨 쓰지 않았다. 과거 분포 위치일 뿐 예측 아님.</p></div>",
+     197891,
+     "<div class='ltr' data-ltr='1'><h3 id='ltband'>📏 장기 기대수익 <span class='ref'>정보용 · 비중 계산에 안 씀</span></h3><p class='meta' style='margin:4px 0 3px'><b>주황 = 장기 중앙값보다 높음, 파랑 = 낮음, 진할수록 멀다</b></p><div class='tw rgband' style='overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;background:#0d1117;border-radius:6px;padding:6px 6px 4px;margin:0 0 4px;box-sizing:border-box;direction:rtl'><table class='rgbt ltbt' style='direction:ltr;border-collapse:separate;border-spacing:2px;font-size:12px;width:auto'><tr><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'></th><th class='bh' data-m='2025-01' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.01</th><th class='bh' data-m='2025-02' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.02</th><th class='bh' data-m='2025-03' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.03</th><th class='bh' data-m='2025-04' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.04</th><th class='bh' data-m='2025-05' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.05</th><th class='bh' data-m='2025-06' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.06</th><th class='bh' data-m='2025-07' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.07</th><th class='bh' data-m='2025-08' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.08</th><th class='bh' data-m='2025-09' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.09</th><th class='bh' data-m='2025-10' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.10</th><th class='bh' data-m='2025-11' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.11</th><th class='bh' data-m='2025-12' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>25.12</th><th class='bh' data-m='2026-01' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.01</th><th class='bh' data-m='2026-02' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.02</th><th class='bh' data-m='2026-03' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.03</th><th class='bh' data-m='2026-04' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.04</th><th class='bh' data-m='2026-05' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.05</th><th class='bh' data-m='2026-06' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.06</th><th class='bh' data-m='2026-07' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.07</th><th class='bh' data-m='2026-08' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.08</th><th class='bh' data-m='2026-09' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.09</th><th class='bh' data-m='2026-10' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.10</th><th class='bh' data-m='2026-11' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none'>26.11</th><th class='bh' data-m='2026-12' style='color:#8b949e;font-weight:500;font-size:11px;padding:2px 2px;text-align:center;white-space:nowrap;border:none;color:#ffd866;font-weight:700'>26.12</th></tr><tr data-lt='MCAPGDP'><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'>주식 시총÷GDP<span style='display:block;font-size:10px;color:#8b949e;font-weight:400'>높을수록 주식 장기 기대수익 낮음 · 분기</span></th><td class='lb' data-m='2025-01' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-01 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-02' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-02 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-03' data-k='MCAPGDP' data-v='196.9954141887743' title='2025-03 주식 시총÷GDP: 197% · 중앙값 대비 +124.87 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>197%</td><td class='lb' data-m='2025-04' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-04 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-05' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-05 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-06' data-k='MCAPGDP' data-v='213.5194628669103' title='2025-06 주식 시총÷GDP: 214% · 중앙값 대비 +141.40 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>214%</td><td class='lb' data-m='2025-07' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-07 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-08' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-08 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-09' data-k='MCAPGDP' data-v='226.21057980064649' title='2025-09 주식 시총÷GDP: 226% · 중앙값 대비 +154.09 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>226%</td><td class='lb' data-m='2025-10' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-10 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2025-11' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-11 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2025-12' data-k='MCAPGDP' data-v='229.40536269135183' title='2025-12 주식 시총÷GDP: 229% · 중앙값 대비 +157.28 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>229%</td><td class='lb' data-m='2026-01' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-01 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-02' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-02 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-03' data-k='MCAPGDP' data-v='220.23592287836556' title='2026-03 주식 시총÷GDP: 220% · 중앙값 대비 +148.11 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>220%</td><td class='lb' data-m='2026-04' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-04 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-05' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-05 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-06' data-k='MCAPGDP' data-v='258.9494988642028' title='2026-06 주식 시총÷GDP: 259% · 중앙값 대비 +186.83 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>259%</td><td class='lb' data-m='2026-07' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-07 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-08' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-08 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-09' data-k='MCAPGDP' data-v='254.66168029038303' title='2026-09 주식 시총÷GDP: 255% · 중앙값 대비 +182.54 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>255%</td><td class='lb' data-m='2026-10' data-k='MCAPGDP' data-v='' title='2026-10 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e'>–</td><td class='lb' data-m='2026-11' data-k='MCAPGDP' data-v='' title='2026-11 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e'>–</td><td class='lb' data-m='2026-12' data-k='MCAPGDP' data-v='' title='2026-12 주식 시총÷GDP: 자료 없음' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#30363d;color:#8b949e;outline:3px solid #ffd866;outline-offset:-1px'>–</td></tr><tr data-lt='DFII10'><th style='color:#c9d1d9;font-weight:500;font-size:12px;padding:0 8px 0 2px;text-align:right;white-space:nowrap;border:none;position:sticky;left:0;background:#0d1117;z-index:1;line-height:1.15;box-shadow:-8px 0 0 #0d1117,2px 0 0 #0d1117'>10년 실질금리<span style='display:block;font-size:10px;color:#8b949e;font-weight:400'>DFII10 · 높을수록 채권 실질 기대수익 높음</span></th><td class='lb' data-m='2025-01' data-k='DFII10' data-v='2.2285714285714286' title='2025-01 10년 실질금리: 2.23 · 중앙값 대비 +1.14 (강도 0.68)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#bd5f2e;color:#0d1117'>2.23</td><td class='lb' data-m='2025-02' data-k='DFII10' data-v='2.026842105263158' title='2025-02 10년 실질금리: 2.03 · 중앙값 대비 +0.94 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a4552c;color:#0d1117'>2.03</td><td class='lb' data-m='2025-03' data-k='DFII10' data-v='1.946190476190476' title='2025-03 10년 실질금리: 1.95 · 중앙값 대비 +0.86 (강도 0.51)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#9a512c;color:#0d1117'>1.95</td><td class='lb' data-m='2025-04' data-k='DFII10' data-v='2.038095238095238' title='2025-04 10년 실질금리: 2.04 · 중앙값 대비 +0.95 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a5552c;color:#0d1117'>2.04</td><td class='lb' data-m='2025-05' data-k='DFII10' data-v='2.1104761904761906' title='2025-05 10년 실질금리: 2.11 · 중앙값 대비 +1.02 (강도 0.61)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ae592d;color:#0d1117'>2.11</td><td class='lb' data-m='2025-06' data-k='DFII10' data-v='2.0865' title='2025-06 10년 실질금리: 2.09 · 중앙값 대비 +1.00 (강도 0.59)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ab582d;color:#0d1117'>2.09</td><td class='lb' data-m='2025-07' data-k='DFII10' data-v='2.0081818181818183' title='2025-07 10년 실질금리: 2.01 · 중앙값 대비 +0.92 (강도 0.55)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a2542c;color:#0d1117'>2.01</td><td class='lb' data-m='2025-08' data-k='DFII10' data-v='1.8828571428571428' title='2025-08 10년 실질금리: 1.88 · 중앙값 대비 +0.79 (강도 0.47)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#924e2b;color:#e6edf3'>1.88</td><td class='lb' data-m='2025-09' data-k='DFII10' data-v='1.749047619047619' title='2025-09 10년 실질금리: 1.75 · 중앙값 대비 +0.66 (강도 0.39)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#82472a;color:#e6edf3'>1.75</td><td class='lb' data-m='2025-10' data-k='DFII10' data-v='1.7568181818181818' title='2025-10 10년 실질금리: 1.76 · 중앙값 대비 +0.67 (강도 0.40)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#83472a;color:#e6edf3'>1.76</td><td class='lb' data-m='2025-11' data-k='DFII10' data-v='1.8277777777777777' title='2025-11 10년 실질금리: 1.83 · 중앙값 대비 +0.74 (강도 0.44)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#8c4b2b;color:#e6edf3'>1.83</td><td class='lb' data-m='2025-12' data-k='DFII10' data-v='1.8990909090909092' title='2025-12 10년 실질금리: 1.90 · 중앙값 대비 +0.81 (강도 0.48)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#944f2b;color:#e6edf3'>1.90</td><td class='lb' data-m='2026-01' data-k='DFII10' data-v='1.907' title='2026-01 10년 실질금리: 1.91 · 중앙값 대비 +0.82 (강도 0.48)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#954f2b;color:#e6edf3'>1.91</td><td class='lb' data-m='2026-02' data-k='DFII10' data-v='1.8247368421052632' title='2026-02 10년 실질금리: 1.82 · 중앙값 대비 +0.73 (강도 0.44)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#8b4b2b;color:#e6edf3'>1.82</td><td class='lb' data-m='2026-03' data-k='DFII10' data-v='1.9090909090909092' title='2026-03 10년 실질금리: 1.91 · 중앙값 대비 +0.82 (강도 0.49)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#964f2b;color:#e6edf3'>1.91</td><td class='lb' data-m='2026-04' data-k='DFII10' data-v='1.9368181818181818' title='2026-04 10년 실질금리: 1.94 · 중앙값 대비 +0.85 (강도 0.50)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#99502c;color:#0d1117'>1.94</td><td class='lb' data-m='2026-05' data-k='DFII10' data-v='2.039' title='2026-05 10년 실질금리: 2.04 · 중앙값 대비 +0.95 (강도 0.56)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#a5562c;color:#0d1117'>2.04</td><td class='lb' data-m='2026-06' data-k='DFII10' data-v='2.179047619047619' title='2026-06 10년 실질금리: 2.18 · 중앙값 대비 +1.09 (강도 0.65)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#b75c2e;color:#0d1117'>2.18</td><td class='lb' data-m='2026-07' data-k='DFII10' data-v='2.3531818181818185' title='2026-07 10년 실질금리: 2.35 · 중앙값 대비 +1.26 (강도 0.75)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#cc652f;color:#0d1117'>2.35</td><td class='lb' data-m='2026-08' data-k='DFII10' data-v='2.3971428571428572' title='2026-08 10년 실질금리: 2.40 · 중앙값 대비 +1.31 (강도 0.78)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#d16730;color:#0d1117'>2.40</td><td class='lb' data-m='2026-09' data-k='DFII10' data-v='2.638095238095238' title='2026-09 10년 실질금리: 2.64 · 중앙값 대비 +1.55 (강도 0.92)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ee7332;color:#0d1117'>2.64</td><td class='lb' data-m='2026-10' data-k='DFII10' data-v='2.782380952380952' title='2026-10 10년 실질금리: 2.78 · 중앙값 대비 +1.69 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117'>2.78</td><td class='lb' data-m='2026-11' data-k='DFII10' data-v='2.7668421052631578' title='2026-11 10년 실질금리: 2.77 · 중앙값 대비 +1.68 (강도 1.00)' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#fe7a33;color:#0d1117'>2.77</td><td class='lb' data-m='2026-12' data-k='DFII10' data-v='2.847857142857143' title='2026-12 10년 실질금리: 2.85 · 중앙값 대비 +1.76 (강도 1.00) 잠정' style='min-width:44px;height:30px;padding:0 2px;text-align:center;font-weight:700;font-size:12px;border:none;border-radius:3px;white-space:nowrap;background:#ff7a33;color:#0d1117;outline:3px solid #ffd866;outline-offset:-1px'>2.85</td></tr></table></div><p class='meta' data-ltinfo='1' style='margin:2px 0 8px;font-size:12px'>주식 시총÷GDP = 연준 자금순환표 미국 비금융기업 주식 시장가치 ÷ 명목 GDP(FRED NCBEILQ027S·GDP, 분기, 약 3개월 늦게 공표 · 마지막 2026-07 분기 · 1947년 이후 중앙값 72%, 가장 진한 칸 = 중앙값에서 81%p 이상). 10년 실질금리 = FRED DFII10 달 평균(매일 갱신 · 지금 달은 잠정 · 마지막 2026-12-18 · 2003년 이후 중앙값 1.09%, 가장 진한 칸 = 중앙값에서 1.68%p 이상). 강도 규칙: 전체 이력 중앙값과의 차 ÷ 그 차의 90백분위(화면 전 고정). CAPE 는 무료 출처(Shiller)가 2024-09 에서 끊겨 쓰지 않았다. 과거 분포 위치일 뿐 예측 아님.</p></div>",
      ""
     ],
     [
-     233402,
+     233831,
      "QQQ 최신 종가",
      "Tech10 10종목 최신 종가"
     ],
     [
-     233524,
+     233953,
      "QQQ 종가 두 번째 출처",
      "Tech10 종가 두 번째 출처"
     ],
     [
-     234012,
+     234441,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     234648,
+     235077,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     234879,
+     235308,
      "QQQ σ20·σ60",
      "Tech10 포트폴리오 σ20·σ60"
     ],
     [
-     234934,
+     235363,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     235218,
+     235647,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     235227,
+     235656,
      "QQQ σ20·σ60",
      "Tech10 포트폴리오 σ20·σ60"
     ],
     [
-     235266,
+     235695,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     235322,
+     235751,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     236159,
+     236588,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     237597,
+     238099,
      "QQQ σ20·σ60",
      "Tech10 포트폴리오 σ20·σ60"
     ],
     [
-     237975,
+     238478,
      "명세대로",
      "Tech10 명세 v1.3대로"
     ],
     [
-     238082,
+     238585,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     239723,
+     240226,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     239994,
+     240497,
      "세부종목 = QQQ 상위 10",
      "Tech10 원문 대조 해당 없음(세부종목 = QQQ 상위 10)"
     ],
     [
-     240083,
+     240586,
      "외부 원문 시세 갱신",
      "Tech10 원문 시세 갱신"
     ]
    ],
-   "sha256_old": "9ccdc899f2bc26b7e22e72ae920974b04f7e12b7e9e4752341ef678377b7c820",
-   "sha256_new": "2189eacacee6dae332c2e037f6faecf3df1b8636f044e8b2fca465321068e5f1"
+   "sha256_old": "fe73dd41b29cc8b820b836d1d7769a938bc904b7b53a102ca97d377aa8d4d427",
+   "sha256_new": "e0b5e70c5895513a79e80729673dfb47be430cfb8727bdc59a7914f8630a92e9"
   },
-  "b/2026-12-21.html": {
+  "b/2026-12-22.html": {
    "edits": [
     [
      12673,
@@ -308,8 +308,8 @@
     ],
     [
      14384,
-     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 161.2,220.1 L138.2,182.6 A50,50 0 0 0 112.2,90.0 Z' fill='#a371f7'><title>QQQM 41.3% (QQQ, 달러)</title></path><path d='M160.6,220.5 A94,94 0 0 1 34.0,192.4 L70.5,167.9 A50,50 0 0 0 137.8,182.8 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 24.4%</title></path><text x='96.4' y='206.3' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='96.4' y='220.3' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M33.6,191.8 A94,94 0 0 1 18.1,136.6 L62.0,138.2 A50,50 0 0 0 70.3,167.6 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='42.7' y='155.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='42.7' y='169.5' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M18.1,135.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 62.0,137.8 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 24.4%</title></path><text x='62.1' y='84.1' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='62.1' y='98.1' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M112.0,39.0 A101,101 0 1 1 27.9,196.0 L31.3,193.8 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 65.6%</title></path><path d='M27.9,196.0 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 31.3,193.8 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 34.4%</title></path><g data-dmix='1' data-usd='65.6' data-krw='34.4' data-inv='65.6' data-cash='34.4'><title>달러 65.6% · 원화 34.4% · 투자 65.6% · 현금 34.4%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 66%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 34%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 66%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 34%</text></g><polyline points='209.2,112.7 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>41.3%</tspan></text></svg>",
-     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 145.6,52.2 L129.9,93.3 A50,50 0 0 0 112.2,90.0 Z' fill='#a03fab'><title>MSFT 5.9% (Tech10 주식, 달러)</title></path><path d='M146.3,52.5 A94,94 0 0 1 174.9,70.2 L145.5,102.9 A50,50 0 0 0 130.2,93.4 Z' fill='#bf5fc9'><title>GOOGL 5.9% (Tech10 주식, 달러)</title></path><path d='M175.5,70.7 A94,94 0 0 1 195.6,97.0 L156.5,117.1 A50,50 0 0 0 145.8,103.1 Z' fill='#988af2'><title>AAPL 5.8% (Tech10 주식, 달러)</title></path><path d='M195.9,97.7 A94,94 0 0 1 204.7,124.6 L161.3,131.8 A50,50 0 0 0 156.6,117.5 Z' fill='#315fcf'><title>TSLA 4.9% (Tech10 주식, 달러)</title></path><path d='M204.8,125.3 A94,94 0 0 1 205.3,151.8 L161.6,146.3 A50,50 0 0 0 161.4,132.2 Z' fill='#207e27'><title>AMZN 4.6% (Tech10 주식, 달러)</title></path><path d='M205.2,152.6 A94,94 0 0 1 198.6,176.6 L158.1,159.5 A50,50 0 0 0 161.6,146.7 Z' fill='#cc7200'><title>META 4.4% (Tech10 주식, 달러)</title></path><path d='M198.3,177.3 A94,94 0 0 1 190.2,192.2 L153.6,167.8 A50,50 0 0 0 157.9,159.8 Z' fill='#6fb120'><title>CSCO 3.0% (Tech10 주식, 달러)</title></path><path d='M189.7,192.8 A94,94 0 0 1 179.9,205.0 L148.1,174.6 A50,50 0 0 0 153.4,168.1 Z' fill='#ba2a31'><title>PLTR 2.8% (Tech10 주식, 달러)</title></path><path d='M179.4,205.5 A94,94 0 0 1 169.4,214.5 L142.5,179.6 A50,50 0 0 0 147.8,174.9 Z' fill='#f06397'><title>PANW 2.4% (Tech10 주식, 달러)</title></path><path d='M168.8,214.9 A94,94 0 0 1 161.2,220.1 L138.2,182.6 A50,50 0 0 0 142.2,179.8 Z' fill='#20a5ee'><title>CRWD 1.7% (Tech10 주식, 달러)</title></path><path d='M160.6,220.5 A94,94 0 0 1 34.0,192.4 L70.5,167.9 A50,50 0 0 0 137.8,182.8 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 24.4%</title></path><text x='96.4' y='206.3' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='96.4' y='220.3' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M33.6,191.8 A94,94 0 0 1 18.1,136.6 L62.0,138.2 A50,50 0 0 0 70.3,167.6 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='42.7' y='155.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='42.7' y='169.5' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M18.1,135.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 62.0,137.8 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 24.4%</title></path><text x='62.1' y='84.1' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='62.1' y='98.1' text-anchor='middle' font-size='11.5' fill='#111'>24.4%</text><path d='M112.0,39.0 A101,101 0 1 1 27.9,196.0 L31.3,193.8 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 65.6%</title></path><path d='M27.9,196.0 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 31.3,193.8 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 34.4%</title></path><g data-dmix='1' data-usd='65.6' data-krw='34.4' data-inv='65.6' data-cash='34.4'><title>달러 65.6% · 원화 34.4% · 투자 65.6% · 현금 34.4%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 66%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 34%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 66%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 34%</text></g><polyline points='130.6,40.7 222.0,30.0 232.0,30.0' fill='none' stroke='#a03fab' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a03fab'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a03fab' font-weight='700'>MSFT</tspan> <tspan font-weight='700'>5.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.2%)</tspan></text><polyline points='165.1,54.1 222.0,54.7 232.0,54.7' fill='none' stroke='#bf5fc9' stroke-width='1.4'/><circle cx='232.0' cy='54.7' r='3.2' fill='#bf5fc9'/><text x='239' y='59.2' font-size='13' fill='#ececec'><tspan fill='#bf5fc9' font-weight='700'>GOOGL</tspan> <tspan font-weight='700'>5.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.2%)</tspan></text><polyline points='192.3,78.7 222.0,79.3 232.0,79.3' fill='none' stroke='#988af2' stroke-width='1.4'/><circle cx='232.0' cy='79.3' r='3.2' fill='#988af2'/><text x='239' y='83.8' font-size='13' fill='#ececec'><tspan fill='#988af2' font-weight='700'>AAPL</tspan> <tspan font-weight='700'>5.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.0%)</tspan></text><polyline points='208.0,108.6 222.0,104.0 232.0,104.0' fill='none' stroke='#315fcf' stroke-width='1.4'/><circle cx='232.0' cy='104.0' r='3.2' fill='#315fcf'/><text x='239' y='108.5' font-size='13' fill='#ececec'><tspan fill='#315fcf' font-weight='700'>TSLA</tspan> <tspan font-weight='700'>4.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.9%)</tspan></text><polyline points='213.0,138.4 222.0,128.7 232.0,128.7' fill='none' stroke='#207e27' stroke-width='1.4'/><circle cx='232.0' cy='128.7' r='3.2' fill='#207e27'/><text x='239' y='133.2' font-size='13' fill='#ececec'><tspan fill='#207e27' font-weight='700'>AMZN</tspan> <tspan font-weight='700'>4.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.2%)</tspan></text><polyline points='209.4,166.6 222.0,153.3 232.0,153.3' fill='none' stroke='#cc7200' stroke-width='1.4'/><circle cx='232.0' cy='153.3' r='3.2' fill='#cc7200'/><text x='239' y='157.8' font-size='13' fill='#ececec'><tspan fill='#cc7200' font-weight='700'>META</tspan> <tspan font-weight='700'>4.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (10.5%)</tspan></text><polyline points='200.7,188.3 222.0,178.0 232.0,178.0' fill='none' stroke='#6fb120' stroke-width='1.4'/><circle cx='232.0' cy='178.0' r='3.2' fill='#6fb120'/><text x='239' y='182.5' font-size='13' fill='#ececec'><tspan fill='#6fb120' font-weight='700'>CSCO</tspan> <tspan font-weight='700'>3.0%</tspan><tspan fill='#a8a8a8' font-size='11'> (7.3%)</tspan></text><polyline points='190.5,203.5 222.0,202.7 232.0,202.7' fill='none' stroke='#ba2a31' stroke-width='1.4'/><circle cx='232.0' cy='202.7' r='3.2' fill='#ba2a31'/><text x='239' y='207.2' font-size='13' fill='#ececec'><tspan fill='#ba2a31' font-weight='700'>PLTR</tspan> <tspan font-weight='700'>2.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (6.7%)</tspan></text><polyline points='179.2,215.4 222.0,227.3 232.0,227.3' fill='none' stroke='#f06397' stroke-width='1.4'/><circle cx='232.0' cy='227.3' r='3.2' fill='#f06397'/><text x='239' y='231.8' font-size='13' fill='#ececec'><tspan fill='#f06397' font-weight='700'>PANW</tspan> <tspan font-weight='700'>2.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (5.8%)</tspan></text><polyline points='169.0,223.4 222.0,252.0 232.0,252.0' fill='none' stroke='#20a5ee' stroke-width='1.4'/><circle cx='232.0' cy='252.0' r='3.2' fill='#20a5ee'/><text x='239' y='256.5' font-size='13' fill='#ececec'><tspan fill='#20a5ee' font-weight='700'>CRWD</tspan> <tspan font-weight='700'>1.7%</tspan><tspan fill='#a8a8a8' font-size='11'> (4.1%)</tspan></text></svg>"
+     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 127.2,232.8 L120.1,189.3 A50,50 0 0 0 112.2,90.0 Z' fill='#a371f7'><title>QQQM 47.5% (QQQ, 달러)</title></path><path d='M126.5,232.9 A94,94 0 0 1 25.3,176.4 L65.9,159.4 A50,50 0 0 0 119.7,189.4 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 21.3%</title></path><text x='76.9' y='198.9' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='76.9' y='212.9' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M25.0,175.7 A94,94 0 0 1 20.5,118.5 L63.3,128.6 A50,50 0 0 0 65.7,159.0 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='40.2' y='141.7' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='40.2' y='155.7' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M20.7,117.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 63.4,128.2 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 21.3%</title></path><text x='67.4' y='79.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='67.4' y='93.5' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M112.0,39.0 A101,101 0 1 1 18.7,178.7 L22.4,177.2 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 68.7%</title></path><path d='M18.7,178.7 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 22.4,177.2 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 31.3%</title></path><g data-dmix='1' data-usd='68.7' data-krw='31.3' data-inv='68.7' data-cash='31.3'><title>달러 68.7% · 원화 31.3% · 투자 68.7% · 현금 31.3%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 69%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 31%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 69%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 31%</text></g><polyline points='212.7,132.0 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>47.5%</tspan></text></svg>",
+     "<svg viewBox='0 0 400 282' role='img' aria-label='모델 현재 비중 도넛' data-order='slot' style='width:100%;height:auto;display:block'><path d='M112.4,46.0 A94,94 0 0 1 150.8,54.4 L132.6,94.4 A50,50 0 0 0 112.2,90.0 Z' fill='#bf5fc9'><title>GOOGL 6.8% (Tech10 주식, 달러)</title></path><path d='M151.4,54.7 A94,94 0 0 1 182.7,78.0 L149.6,107.0 A50,50 0 0 0 133.0,94.6 Z' fill='#a03fab'><title>MSFT 6.8% (Tech10 주식, 달러)</title></path><path d='M183.2,78.6 A94,94 0 0 1 201.7,111.9 L159.7,125.0 A50,50 0 0 0 149.8,107.3 Z' fill='#988af2'><title>AAPL 6.6% (Tech10 주식, 달러)</title></path><path d='M201.9,112.6 A94,94 0 0 1 205.9,144.4 L161.9,142.3 A50,50 0 0 0 159.8,125.4 Z' fill='#315fcf'><title>TSLA 5.6% (Tech10 주식, 달러)</title></path><path d='M205.9,145.1 A94,94 0 0 1 199.2,175.1 L158.4,158.7 A50,50 0 0 0 161.9,142.7 Z' fill='#207e27'><title>AMZN 5.4% (Tech10 주식, 달러)</title></path><path d='M198.9,175.8 A94,94 0 0 1 184.0,200.4 L150.3,172.1 A50,50 0 0 0 158.2,159.1 Z' fill='#cc7200'><title>META 5.0% (Tech10 주식, 달러)</title></path><path d='M183.5,201.0 A94,94 0 0 1 169.4,214.4 L142.5,179.6 A50,50 0 0 0 150.0,172.4 Z' fill='#6fb120'><title>CSCO 3.4% (Tech10 주식, 달러)</title></path><path d='M168.8,214.9 A94,94 0 0 1 153.4,224.4 L134.0,184.9 A50,50 0 0 0 142.2,179.8 Z' fill='#ba2a31'><title>PLTR 3.2% (Tech10 주식, 달러)</title></path><path d='M152.7,224.7 A94,94 0 0 1 138.3,230.3 L126.0,188.0 A50,50 0 0 0 133.7,185.1 Z' fill='#f06397'><title>PANW 2.8% (Tech10 주식, 달러)</title></path><path d='M137.5,230.5 A94,94 0 0 1 127.2,232.8 L120.1,189.3 A50,50 0 0 0 125.6,188.1 Z' fill='#20a5ee'><title>CRWD 1.9% (Tech10 주식, 달러)</title></path><path d='M126.5,232.9 A94,94 0 0 1 25.3,176.4 L65.9,159.4 A50,50 0 0 0 119.7,189.4 Z' fill='#2ea08a' fill-opacity='0.92'><title>달러 RP 21.3%</title></path><text x='76.9' y='198.9' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>달러 RP</text><text x='76.9' y='212.9' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M25.0,175.7 A94,94 0 0 1 20.5,118.5 L63.3,128.6 A50,50 0 0 0 65.7,159.0 Z' fill='#6e7681' fill-opacity='0.92'><title>원화 현금 10.0%</title></path><text x='40.2' y='141.7' text-anchor='middle' font-size='11.5' font-weight='700' fill='#f0f0f0'>원화 현금</text><text x='40.2' y='155.7' text-anchor='middle' font-size='11.5' fill='#f0f0f0'>10.0%</text><path d='M20.7,117.8 A94,94 0 0 1 111.6,46.0 L111.8,90.0 A50,50 0 0 0 63.4,128.2 Z' fill='#e3b341' fill-opacity='0.92'><title>KRX 금 21.3%</title></path><text x='67.4' y='79.5' text-anchor='middle' font-size='11.5' font-weight='700' fill='#111'>KRX 금</text><text x='67.4' y='93.5' text-anchor='middle' font-size='11.5' fill='#111'>21.3%</text><path d='M112.0,39.0 A101,101 0 1 1 18.7,178.7 L22.4,177.2 A97,97 0 1 0 112.0,43.0 Z' fill='#4c8dff' fill-opacity='0.6'><title>달러 자산 68.7%</title></path><path d='M18.7,178.7 A101,101 0 0 1 112.0,39.0 L112.0,43.0 A97,97 0 0 0 22.4,177.2 Z' fill='#e3b341' fill-opacity='0.6'><title>원화 자산 31.3%</title></path><g data-dmix='1' data-usd='68.7' data-krw='31.3' data-inv='68.7' data-cash='31.3'><title>달러 68.7% · 원화 31.3% · 투자 68.7% · 현금 31.3%</title><text x='112' y='120' text-anchor='middle' font-size='12' font-weight='700' fill='#79c0ff' data-c='usd'>달러 69%</text><text x='112' y='135' text-anchor='middle' font-size='12' font-weight='700' fill='#e3b341' data-c='krw'>원화 31%</text><line x1='86' y1='142' x2='138' y2='142' stroke='#555' stroke-width='1'/><text x='112' y='157' text-anchor='middle' font-size='12' font-weight='700' fill='#f0883e' data-c='inv'>투자 69%</text><text x='112' y='172' text-anchor='middle' font-size='12' font-weight='700' fill='#a8a8a8' data-c='cash'>현금 31%</text></g><polyline points='133.5,41.3 222.0,30.0 232.0,30.0' fill='none' stroke='#bf5fc9' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#bf5fc9'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#bf5fc9' font-weight='700'>GOOGL</tspan> <tspan font-weight='700'>6.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.4%)</tspan></text><polyline points='172.5,59.1 222.0,54.7 232.0,54.7' fill='none' stroke='#a03fab' stroke-width='1.4'/><circle cx='232.0' cy='54.7' r='3.2' fill='#a03fab'/><text x='239' y='59.2' font-size='13' fill='#ececec'><tspan fill='#a03fab' font-weight='700'>MSFT</tspan> <tspan font-weight='700'>6.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.3%)</tspan></text><polyline points='200.2,90.9 222.0,79.3 232.0,79.3' fill='none' stroke='#988af2' stroke-width='1.4'/><circle cx='232.0' cy='79.3' r='3.2' fill='#988af2'/><text x='239' y='83.8' font-size='13' fill='#ececec'><tspan fill='#988af2' font-weight='700'>AAPL</tspan> <tspan font-weight='700'>6.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (14.0%)</tspan></text><polyline points='212.2,127.4 222.0,104.0 232.0,104.0' fill='none' stroke='#315fcf' stroke-width='1.4'/><circle cx='232.0' cy='104.0' r='3.2' fill='#315fcf'/><text x='239' y='108.5' font-size='13' fill='#ececec'><tspan fill='#315fcf' font-weight='700'>TSLA</tspan> <tspan font-weight='700'>5.6%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.7%)</tspan></text><polyline points='210.6,161.9 222.0,128.7 232.0,128.7' fill='none' stroke='#207e27' stroke-width='1.4'/><circle cx='232.0' cy='128.7' r='3.2' fill='#207e27'/><text x='239' y='133.2' font-size='13' fill='#ececec'><tspan fill='#207e27' font-weight='700'>AMZN</tspan> <tspan font-weight='700'>5.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (11.3%)</tspan></text><polyline points='198.4,192.3 222.0,153.3 232.0,153.3' fill='none' stroke='#cc7200' stroke-width='1.4'/><circle cx='232.0' cy='153.3' r='3.2' fill='#cc7200'/><text x='239' y='157.8' font-size='13' fill='#ececec'><tspan fill='#cc7200' font-weight='700'>META</tspan> <tspan font-weight='700'>5.0%</tspan><tspan fill='#a8a8a8' font-size='11'> (10.6%)</tspan></text><polyline points='181.6,213.2 222.0,178.0 232.0,178.0' fill='none' stroke='#6fb120' stroke-width='1.4'/><circle cx='232.0' cy='178.0' r='3.2' fill='#6fb120'/><text x='239' y='182.5' font-size='13' fill='#ececec'><tspan fill='#6fb120' font-weight='700'>CSCO</tspan> <tspan font-weight='700'>3.4%</tspan><tspan fill='#a8a8a8' font-size='11'> (7.2%)</tspan></text><polyline points='165.0,226.0 222.0,202.7 232.0,202.7' fill='none' stroke='#ba2a31' stroke-width='1.4'/><circle cx='232.0' cy='202.7' r='3.2' fill='#ba2a31'/><text x='239' y='207.2' font-size='13' fill='#ececec'><tspan fill='#ba2a31' font-weight='700'>PLTR</tspan> <tspan font-weight='700'>3.2%</tspan><tspan fill='#a8a8a8' font-size='11'> (6.7%)</tspan></text><polyline points='148.1,234.3 222.0,227.3 232.0,227.3' fill='none' stroke='#f06397' stroke-width='1.4'/><circle cx='232.0' cy='227.3' r='3.2' fill='#f06397'/><text x='239' y='231.8' font-size='13' fill='#ececec'><tspan fill='#f06397' font-weight='700'>PANW</tspan> <tspan font-weight='700'>2.8%</tspan><tspan fill='#a8a8a8' font-size='11'> (5.8%)</tspan></text><polyline points='133.9,238.6 222.0,252.0 232.0,252.0' fill='none' stroke='#20a5ee' stroke-width='1.4'/><circle cx='232.0' cy='252.0' r='3.2' fill='#20a5ee'/><text x='239' y='256.5' font-size='13' fill='#ececec'><tspan fill='#20a5ee' font-weight='700'>CRWD</tspan> <tspan font-weight='700'>1.9%</tspan><tspan fill='#a8a8a8' font-size='11'> (4.0%)</tspan></text></svg>"
     ],
     [
      17090,
@@ -367,53 +367,53 @@
      "Tech10 10종목 종가"
     ],
     [
-     22833,
+     22906,
      "QQQ σ20·σ60",
      "Tech10 포트폴리오 σ20·σ60"
     ],
     [
-     23329,
+     23403,
      "명세대로",
      "Tech10 명세 v1.3대로"
     ],
     [
-     23410,
+     23484,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ],
     [
-     24861,
+     24935,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     25125,
+     25199,
      "세부종목 = QQQ 상위 10",
      "Tech10 원문 대조 해당 없음(세부종목 = QQQ 상위 10)"
     ],
     [
-     25643,
+     25717,
      "외부 원문 시세 갱신",
      "Tech10 원문 시세 갱신"
     ],
     [
-     66714,
+     66194,
      "QQQ 최신 종가",
      "Tech10 10종목 최신 종가"
     ],
     [
-     66836,
+     66316,
      "QQQ 종가 두 번째 출처",
      "Tech10 종가 두 번째 출처"
     ],
     [
-     67314,
+     66794,
      "QQQ 구성 비중",
      "QQQ 구성 비중(Tech10 순위 입력)"
     ]
    ],
-   "sha256_old": "1437add93beaa42ac93040e7a606b32387be1db8b118126851feeaa45552f45d",
-   "sha256_new": "ae760b30741219824b547ff24763161d5551936c6c66aca8379943ed14f9de55"
+   "sha256_old": "0e3aee36e10fed70dc525c6f14067f5e62c01f4176e1f8f6611fd69088748938",
+   "sha256_new": "2bfcbc3d9c4cd617cd2684b040406ad23fe343b54dffece685fbfd4e6f29868a"
   },
   "archive.html": {
    "edits": [
@@ -481,10 +481,15 @@
      14084,
      "QQQ",
      "Tech10"
+    ],
+    [
+     14265,
+     "QQQ",
+     "Tech10"
     ]
    ],
-   "sha256_old": "247f6db48abb45b17f3582742cb9987c7ef72bd67951456de053e858114379e5",
-   "sha256_new": "d796135ad12297e918f1ad99fbed5de354b20ecfde514c91ee549489d857e1b2"
+   "sha256_old": "ddf533fa348bb017c75bc6a54ee97436eef294ac846fdb9ae89a8bdd561b85ac",
+   "sha256_new": "9561ceae5d8f1e36a8f9ce9ed97f3886c4be2faec4fcfbf5afaac7471174b0dd"
   },
   "market.html": {
    "edits": [
@@ -504,173 +509,173 @@
      "Tech10"
     ],
     [
-     18398,
+     18355,
      "QQQ",
      "Tech10"
     ],
     [
-     19058,
+     19015,
      "QQQ",
      "Tech10"
     ],
     [
-     19853,
+     19538,
      "QQQ",
      "Tech10 주식"
     ],
     [
-     19895,
+     19580,
      "QQQ 엔진",
      "Tech10 엔진"
     ],
     [
-     19934,
+     19619,
      "QQQ",
      "Tech10"
     ],
     [
-     19970,
+     19655,
      "QQQ",
      "Tech10 주식"
     ],
     [
-     20292,
+     19977,
      "QQQ",
      "Tech10"
     ],
     [
-     20458,
+     20143,
      "QQQ",
      "Tech10"
     ],
     [
-     20946,
+     20631,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     21062,
+     20747,
      "QQQ",
      "Tech10"
     ],
     [
-     21135,
+     20820,
      "QQQ σ",
      "Tech10 σ"
     ],
     [
-     21231,
+     20916,
      "QQQ",
      "Tech10"
     ],
     [
-     21710,
+     21395,
      "QQQ",
      "Tech10"
     ],
     [
-     24753,
+     24758,
      "QQQ",
      "Tech10"
     ],
     [
-     25047,
+     25052,
      "QQQ",
      "Tech10"
     ],
     [
-     25354,
+     25359,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     25427,
+     25432,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     25440,
+     25445,
      "외부 그림",
      "Tech10 그림"
     ],
     [
-     25914,
+     25919,
      "QQQ",
      "Tech10"
     ],
     [
-     26092,
+     26097,
      "QQQ",
      "Tech10"
     ],
     [
-     26319,
+     26324,
      "QQQ",
      "Tech10"
     ],
     [
-     26658,
+     26663,
      "QQQ 종가",
      "Tech10 10종목 종가"
     ],
     [
-     28532,
+     28529,
      "QQQ",
      "Tech10"
     ],
     [
-     28665,
+     28662,
      "[QQQ]",
      "[TECH10]"
     ],
     [
-     28719,
+     28717,
      "[QQQ]",
      "[TECH10]"
     ],
     [
-     29663,
+     29661,
      "QQQ",
      "Tech10"
     ],
     [
-     29703,
+     29701,
      "외부 원문 블록",
      "Tech10 블록"
     ],
     [
-     29728,
+     29726,
      "외부 2026-12-17 아침 원문",
      "Tech10 2026-12-17 아침 원문"
     ],
     [
-     29818,
+     29816,
      "QQQ",
      "Tech10"
     ],
     [
-     31178,
+     31176,
      "QQQ",
      "Tech10"
     ],
     [
-     32108,
+     32106,
      "QQQ",
      "Tech10"
     ],
     [
-     33456,
+     33454,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     33840,
+     33838,
      "QQQ",
      "Tech10 주식"
     ]
    ],
-   "sha256_old": "3082a527ddbb606314f165d1ed2bd1b6ed5b9191aebf5cb7aed16da46e1d8f04",
-   "sha256_new": "ec4c76c4c5b9cf16f9ca6eb5c565048b3640f51e0998d839d59e33c7e6b12b22"
+   "sha256_old": "ed6db06f90105c9403a32b4b4ff9f3a8710391cc2c4fbb542d70a8b747f9dad8",
+   "sha256_new": "8861739ff41b2f5ec760fa28cb8aecb58c7c48724ab0ec804e6eb1ff1ee25676"
   },
   "method.html": {
    "edits": [
@@ -751,8 +756,8 @@
      "Tech10"
     ]
    ],
-   "sha256_old": "278c56cc69fc255efada15553d413610ba6928c5b51898d23cc24859c03f4c0b",
-   "sha256_new": "3ed17c3df0140ee86dad809888881ef94f4636e30d95decd04bd42a70f499a44"
+   "sha256_old": "8828e233195a808a52945f36f5cf47078c450d8363049a5be6bb32daaedc8f9f",
+   "sha256_new": "275d0a677e94fd3636b4e81cb9c939d2604a004cf1bc6a5b9e879e763ebdd13a"
   },
   "research.html": {
    "edits": [
@@ -762,8 +767,8 @@
      "Tech10 종가 두 번째 출처"
     ]
    ],
-   "sha256_old": "957d314077c75b2a94d34ae84e130bfa8884060781c38dec31cd4b915e0ac369",
-   "sha256_new": "c5482860a9ce61521d045a2a4aaae4d7b526b2d2bf07901c5dd598664b056e44"
+   "sha256_old": "62d4313af451498dcbf13d7c6b770b0d56d5f6848852deb820620084744c6acd",
+   "sha256_new": "72f5b1e5ab966aea2d52f0bcaca5ce524233cb405005edf5fe80091ed33141e6"
   },
   "schedule.html": {
    "edits": [
@@ -783,53 +788,53 @@
      "Tech10"
     ],
     [
-     15456,
+     15455,
      "QQQ",
      "Tech10"
     ],
     [
-     15522,
+     15521,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     16623,
+     16622,
      "QQQ 안 A",
      "Tech10 N3·안 A"
     ],
     [
-     16676,
+     16675,
      "QQQ",
      "Tech10"
     ],
     [
-     16713,
+     16712,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     18658,
+     18657,
      "QQQ",
      "Tech10"
     ],
     [
-     20942,
+     20941,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     21579,
+     21578,
      "외부 원문",
      "Tech10 원문"
     ],
     [
-     21716,
+     21715,
      "외부 원문",
      "Tech10 원문"
     ]
    ],
-   "sha256_old": "19e2a61aedd397c529a4513ef8b2bc35370d321d3108520e7356d54f0d27ed56",
-   "sha256_new": "14e081abb07e8dfed04fe245b41c820e85e94e80b79fe20eff9e3958ffbd8759"
+   "sha256_old": "7d3d3db515b3808f5616784ea8cc1b02d7ba4038331acfc7ab3ae4d68676c1be",
+   "sha256_new": "4e52e195da8d4f210c9e4bf9cf8fd3e260807b8b5f4cb367989ce6e8da69cff8"
   },
   "stocks.html": {
    "edits": [
@@ -859,28 +864,28 @@
      "Tech10"
     ],
     [
-     25033,
+     25036,
      "QQQ",
      "Tech10"
     ],
     [
-     199881,
+     199369,
      "기존 형식",
      "Tech10 형식"
     ],
     [
-     200379,
+     199867,
      "명세",
      "Tech10 명세"
     ],
     [
-     200741,
+     200229,
      "외부 원문",
      "Tech10 원문"
     ]
    ],
-   "sha256_old": "bf4c828c88cfde75282193a9d971a68a7f2145ba85aba76371e0955103cb190a",
-   "sha256_new": "3ae9e9108dc65f54e5cb2f0d81d30d4c94d4d19e2a9ad501041d21fa9db37f1f"
+   "sha256_old": "7bb0456adecbe520a9e007968ae454fd004d1e5063f57b32ddc11454d50586b6",
+   "sha256_new": "c51351b72d8df6cfbd5b6c44fe4062ce83b39fdf1e8aa2cdfe55ae7ed17a8eda"
   }
  }
 }

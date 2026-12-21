@@ -3,7 +3,7 @@
  "generator": "0.9.7.46",
  "rules": "aux_rules_v0.1.json",
  "rules_sha256": "f520d05abc5216d52c7bf4fc2d4782e1b3a45a47c9485df24d7e82a5f098ca6f",
- "line": "📈 향후 3개월 S&P500 · 지표별 상승확률 61~83%(전체 평균 72.5~72.8%) · 평균과 뚜렷이 다른 지표 0/7 → 쏠림 없음 · 모형 밖 금리 +0.17(연구에서 뒤 3개월 약세가 관찰된 +1 문턱 아래) · 예측 아님(국면 검정 채택 0)",
+ "line": "📈 향후 3개월 S&P500 · 지표별 상승확률 61~83%(전체 평균 72.5~72.8%) · 평균과 뚜렷이 다른 지표 0/7 → 쏠림 없음 · 모형 밖 금리 +0.14(연구에서 뒤 3개월 약세가 관찰된 +1 문턱 아래) · 예측 아님(국면 검정 채택 0)",
  "summary": "보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)",
  "p": {
   "G": 0.8536889901872493,
@@ -23,8 +23,8 @@
   "MF": false,
   "HY": false
  },
- "rs": 0.16664,
- "mf": -0.72666,
+ "rs": 0.14309,
+ "mf": -0.78024,
  "drivers": [
   "비트코인 약세",
   "달러 강세"
@@ -33,18 +33,18 @@
   "index.html": {
    "edits": [
     [
-     96782,
-     "<p class='meta' data-rgfwd3='1' style='margin:0 0 3px;font-size:12px;color:#c9d1d9'>📈 향후 3개월 S&P500 · 지표별 상승확률 61~83%(전체 평균 72.5~72.8%) · 평균과 뚜렷이 다른 지표 0/7 → 쏠림 없음 · 모형 밖 금리 +0.17(연구에서 뒤 3개월 약세가 관찰된 +1 문턱 아래) · 예측 아님(국면 검정 채택 0)</p>",
+     96810,
+     "<p class='meta' data-rgfwd3='1' style='margin:0 0 3px;font-size:12px;color:#c9d1d9'>📈 향후 3개월 S&P500 · 지표별 상승확률 61~83%(전체 평균 72.5~72.8%) · 평균과 뚜렷이 다른 지표 0/7 → 쏠림 없음 · 모형 밖 금리 +0.14(연구에서 뒤 3개월 약세가 관찰된 +1 문턱 아래) · 예측 아님(국면 검정 채택 0)</p>",
      ""
     ],
     [
-     99232,
-     "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p><table data-rgaux='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>보조 지표</th><th style='text-align:right;padding:2px 6px;font-weight:400'>지금</th><th style='text-align:left;padding:2px 6px;font-weight:400'>경제 용어</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>모형 밖 금리</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.17</td><td style='padding:2px 6px;vertical-align:top'><b>금리 충격 작음</b> · 금리 움직임이 대부분 성장·물가로 설명됨</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>금융 여건</td><td style='padding:2px 6px;vertical-align:top' align='right'>-0.73</td><td style='padding:2px 6px;vertical-align:top'><b>금융 여건 조임 쪽</b> · 원인 비트코인 약세·달러 강세 <br><span style='color:#8b949e'>4군 신용 +0.01 · 달러 -0.97 · 기간 프리미엄 +0.22 · 비트코인 -1.35</span></td></tr><tr><td style='padding:2px 6px;vertical-align:top'>하이일드 스프레드</td><td style='padding:2px 6px;vertical-align:top' align='right'>+1.03%p (3.71% · 12-17)</td><td style='padding:2px 6px;vertical-align:top'><b>하이일드 넓어짐</b> · 투기등급 채권 웃돈이 늘어 신용 경계·위험 회피 쪽</td></tr></table>",
+     99260,
+     "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p><table data-rgaux='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>보조 지표</th><th style='text-align:right;padding:2px 6px;font-weight:400'>지금</th><th style='text-align:left;padding:2px 6px;font-weight:400'>경제 용어</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>모형 밖 금리</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.14</td><td style='padding:2px 6px;vertical-align:top'><b>금리 충격 작음</b> · 금리 움직임이 대부분 성장·물가로 설명됨</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>금융 여건</td><td style='padding:2px 6px;vertical-align:top' align='right'>-0.78</td><td style='padding:2px 6px;vertical-align:top'><b>금융 여건 조임 쪽</b> · 원인 비트코인 약세·달러 강세 <br><span style='color:#8b949e'>4군 신용 +0.01 · 달러 -1.07 · 기간 프리미엄 +0.22 · 비트코인 -1.41</span></td></tr><tr><td style='padding:2px 6px;vertical-align:top'>하이일드 스프레드</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.99%p (3.65% · 12-18)</td><td style='padding:2px 6px;vertical-align:top'><b>하이일드 넓어짐</b> · 투기등급 채권 웃돈이 늘어 신용 경계·위험 회피 쪽</td></tr></table>",
      ""
     ]
    ],
-   "sha256_old": "812383b85c317f832dfcd74a378fe97f045db59d44da1bd1a6c3fa701cf07aff",
-   "sha256_new": "a76cab84f146524b71c7be7bfe1a0659b66eb8c95d8522611adaac593e902ea8"
+   "sha256_old": "e2705c30ddd70773e673a78fde981a15af45b6bad645c6ec016075c763c0a5eb",
+   "sha256_new": "9f905c38b705e7ac630c2e237046b3ab7998792807cfd270eb99bb9c3c007f70"
   }
  }
 }
