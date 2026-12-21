@@ -35,8 +35,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "942cf349f6932436fefe3b46e91e0e34d5ce160f6891df9d6a5556414601262d",
-   "sha256_new": "55edd62c5746ecb82f56e521f653924e12ec2ea6c1e4f25ebf6320f007024cd3"
+   "sha256_old": "bb04f86b4d725e5c7bdc5a70cc24d71c5aee00007b779a01583f3d6b4fff71e8",
+   "sha256_new": "7043847978bd9c97dd7832ff51eeb0d3441fe1c03273bf273d9a94ade4eb3279"
   },
   "schedule.html": {
    "edits": [
@@ -51,8 +51,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "709ab704e083194ede1b677cc73c5c64614256685cbbb1e4e5e7c9993b2336ea",
-   "sha256_new": "2a7d01c49f5f10e7ac1719a522a6316632773adfe3b0e55bb1a942b4596a1cf1"
+   "sha256_old": "e56c815d6fb68cc3a551487086b4bf673b3f4316125ba7626309e0b5bbd32d14",
+   "sha256_new": "0a2f5e5c7cb37f708cbd16a83b8055c2f1e7ab5e8351b5fe587da4891eb79688"
   },
   "method.html": {
    "edits": [
@@ -120,8 +120,8 @@
      ""
     ]
    ],
-   "sha256_old": "bf2e854b3212917cb8d7631efd008073bd88f842c0f3930762c1f8053ff85544",
-   "sha256_new": "3c829e63e0c52a9dde7ab78d972e33917e27bc63d52ad1c5d29f504fc44aaea8"
+   "sha256_old": "966d2a480e14b050733e4d702096e18865d788214eb9329ee5afa145d9e07514",
+   "sha256_new": "c07412aea12d85c13425a84732fe5d4037106a6f5e0f7c5c8f4581e09a785486"
   }
  },
  "hold": []
