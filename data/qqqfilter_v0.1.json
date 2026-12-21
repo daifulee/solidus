@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "7eec0fbfcc244be29049dd891fddf7b4991b1dce7192884eb9d4d3cd578eb993",
-   "sha256_new": "4aa3a1123809c46812e41b08a4a7e5d9d13df0ebbe1eec06439dab6800e08f2a"
+   "sha256_old": "30e11d87fa910ea00c44ba7a354d4acd40eb4367f7715d718fc91461ce4fff24",
+   "sha256_new": "40e4b0d2eeb8b6cdb52f4c20a9cc17b9f6f90f629e21677f89ba462dbb2b1487"
   },
   "schedule.html": {
    "edits": [
@@ -121,8 +121,8 @@
      ""
     ]
    ],
-   "sha256_old": "f1fd4473f2f3d026b297b0b3fb190839874312cf380c0642b1737f371ce6d0d2",
-   "sha256_new": "0b99fa5c1fd653087725557d316bd727d89d3c476ba0861ea24ba3aad4209c68"
+   "sha256_old": "fa390e28705e232ecfc3dbbc2e2d1f3a4caac434940c1f342ddc91b440259ee3",
+   "sha256_new": "15eeca88cdc340c677b63ee8bd83145f2d440172852d29340773fa6a4a029900"
   },
   "market.html": {
    "edits": [
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "6c098c4e7d2e8a69d2c1d91efd04a64910f297baceb83749b4f79e4b15ca434d",
-   "sha256_new": "99d2d38de3df61b28c1d002e0332d3893d109801249af7c78e25333a2bb08919"
+   "sha256_old": "e7ba6a6f2233584660d7143beccd3b09f942f402a8bb11a06f04a543d107cd23",
+   "sha256_new": "c89ec574349b4b7f6f24f32c90750cf600a7fc8a9ab4971cd3f51101e13be84e"
   }
  },
  "decisions": [
