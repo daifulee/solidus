@@ -1,0 +1,58 @@
+{
+ "version": "rgfwd_v0.1",
+ "generator": "0.9.7.38",
+ "stats": "/mnt/attach/project-files/solidus/runner/data_ext/rgspark/rgspark_stats_2026-12-21_v0.2.json",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     97169,
+     "과거 이 칸일 때 향후 3개월 S&amp;P500 오름 <b>66%</b> · 내림 34%(91개월, 2007~ · 전체 73%)",
+     "과거 이 칸일 때 같은 3개월 S&amp;P500 오른 달 <b>37%</b>(94개월) · 좁아짐 칸 90%(142개월, 2007~)"
+    ],
+    [
+     119367,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>단계 고조일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>73%</b> · 내림 <b style='color:#c9d1d9'>27%</b>(52개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     121995,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>− 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>83%</b> · 내림 <b style='color:#c9d1d9'>17%</b>(121개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     124641,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>+ 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>66%</b> · 내림 <b style='color:#c9d1d9'>34%</b>(114개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     127279,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>+ 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>62%</b> · 내림 <b style='color:#c9d1d9'>38%</b>(117개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     129917,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>− 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>65%</b> · 내림 <b style='color:#c9d1d9'>35%</b>(54개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     132550,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>− 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>61%</b> · 내림 <b style='color:#c9d1d9'>39%</b>(103개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#6e7681;line-height:1.3'>S&amp;P 오름·내림 비율 미계산</div>"
+    ],
+    [
+     135194,
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>+ = 넓어짐 · 단일 출처<br>+ 쪽일 때 향후 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>66%</b> · 내림 <b style='color:#c9d1d9'>34%</b>(91개월 · 전체 73%)</div>",
+     "<div style='font-size:10px;color:#8b949e;line-height:1.3'>+ = 넓어짐 · 단일 출처<br>넓어짐일 때 같은 3개월 S&amp;P 오름 <b style='color:#c9d1d9'>37%</b> · 내림 <b style='color:#c9d1d9'>63%</b>(94개월, 2007~)</div>"
+    ],
+    [
+     135574,
+     "칸 아래 비율 = 지금 방향과 같았던 과거 달에서 '알 수 있는 날'(시장 값 = 그 달 말 · 물가·모형 밖 금리·경기 = 한 달 뒤 말)부터 63거래일 뒤 S&amp;P500 이 오른·내린 비율(2007-04~, 전체 = 같은 기간 모든 달) · 과거 값 수정치 섞임 · 예측력은 연구 검정에서 탈락 → 참고만",
+     "칸 아래 비율 = 지금 방향일 때 과거 같은 3개월 S&amp;P500 방향(예측 아님)"
+    ]
+   ],
+   "sha256_old": "36da0c9fc07b8dad399331e56c5fad23e9482a3e2137debd24e7da08c869055f",
+   "sha256_new": "3dab42ecc654b888d08d7e6af590ed84178abd7a6a3c08b5c3d0fb1b7bacd7f9"
+  }
+ }
+}

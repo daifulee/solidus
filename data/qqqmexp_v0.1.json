@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "4a541a964fe8675847a494ed977b2687f2486b7f57dad2f63c9c823a92d60581",
-   "sha256_new": "fc74cceaf7a97e2c1fdce0008f705c8dad1335b6e5e57178b3bf990c74eaf859"
+   "sha256_old": "0f50be2b1aa962964fb976ffc8a96987a6eda0d61a3b95dd60b73286cf38afba",
+   "sha256_new": "258521572632bcbe26c17c97cad6ceeb0f98901312068f13daf932ba89b60343"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "221df971ccaebc3eb80db10fc42019403e969351685df353a1d66cd91c6e1bb7",
-   "sha256_new": "2974f57e08c4a16a7b33b4a8b8cd8bac4f63b26594a7c69af2a76b13541c5925"
+   "sha256_old": "4a6c35660ef0467a059958e4930c4b2f2dea9bb4a7493bcbcf933e643ec1e72b",
+   "sha256_new": "46893aaf77d14c09ff574f81a87adb9349dfe0cf368f90ac12a310c3a60b19c1"
   },
   "method.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "4d2a825ad74c93a7c38a0e136e103e504ec93b3fc35f27040d74b8bce362a691",
-   "sha256_new": "84e2bc7fb72fcda69507ca97364dc3beb8b824a065a2d003e38f961cd0a531ef"
+   "sha256_old": "9d8037a6b351b3188e16479e214c1d271050886373ebfb9509cf306805f97a27",
+   "sha256_new": "9eecbf5aab0f15d22214fff44a8ed28f4c7815b1d9560481bd1c34e9a6703f36"
   },
   "stocks.html": {
    "edits": [
@@ -182,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "55d6d5d1895ab6e1c2a93b8160ab1ab3d52aa17343579d68d36a51fc788f9a30",
-   "sha256_new": "49b84f99abddc4929a50504d1ab992c8cfdef297905b219ef57b86c85eb718d5"
+   "sha256_old": "7e6b0649e10b91122dde769e971b98b3a7b7d132acaf21b3b115dd8837b41d00",
+   "sha256_new": "927023ec2af8906ad607e81ba868d6a18c573ca7d70d79cdc247341fbd0c66cf"
   }
  },
  "sigma": {
