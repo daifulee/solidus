@@ -20,8 +20,8 @@
      "<div class='sub'><a href='stocks.html'>📊 세부종목</a><a href='market.html'>🌐 시장 상세</a><a href='market.html#news'>📰 뉴스·리포트</a><a href='method.html'>📏 규칙·용어</a><a href='archive.html'>📚 지난 브리핑</a></div>"
     ]
    ],
-   "sha256_old": "cabdc377b555c0d95a40602918dadffe8d60219263b01eac5a0e78bac58e044a",
-   "sha256_new": "f4927b64cea74f948880acf01bd1551d10f2fdfa065a5aac296496ef6758a5f8"
+   "sha256_old": "cf32b106f870a18e2a2a869c86d51e4fd3b6034deeccc510ef605c278c7da0ba",
+   "sha256_new": "45ccfc4d8a14bca515f7b8ed970fb228039e98796c823eb008de2f33ea0eb420"
   }
  }
 }

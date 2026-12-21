@@ -16,8 +16,8 @@
      "<div><i style='background:#e3b341'></i><b>출처 검증</b><em style='color:#e3b341'>⚠️ 미완료</em><small>미국 10종목 Yahoo 단일 출처</small></div>"
     ]
    ],
-   "sha256_old": "f5927ac126cc43bcd011a418432471756b16b8c17f33f22731cc6bf715152e2a",
-   "sha256_new": "ea2a6fc831a224068c2e5681e45a8ead1165e3ce1e2f65eb0978c1f944726ef0"
+   "sha256_old": "dab2282bedfc8bcde011af0b4bc1f7eaf5ef9be723ef22ac88517e27c376fa3c",
+   "sha256_new": "2b9356743b8e1a716b00c70e2eba2694bb80696561fdd2fc6b7c8c81fe00011c"
   },
   "market.html": {
    "edits": [
@@ -27,8 +27,8 @@
      ""
     ]
    ],
-   "sha256_old": "fdf8a9a7d3cd9f53a1144b61ea139370caeea92edcec532aede6a5813c562632",
-   "sha256_new": "e8f9db5574ee4d346b71f4918dac5bb6e7f08042a780d73213cb2e087203dd0a"
+   "sha256_old": "e3db03a004834d6f9a48a73f2eae6258f7625399e87a09b50e4743ee8332b31f",
+   "sha256_new": "4d46d300425d804bbc1000a2fc6a244f7e7def0e47238683b852434441e512b0"
   }
  },
  "xsource_sha256": "942bb427c734eb64aeedfef4cb03dac88e5799ebe1ddb6966af0e9c163efb17c"
