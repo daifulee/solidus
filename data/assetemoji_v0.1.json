@@ -195,8 +195,8 @@
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "c649db1bdb288a525ff9e3c944b422a205add46f74badd51d38cb391276af319",
-   "sha256_new": "e8179c3b77dbfe7c5dc895457b025e77ab148731b52c8a91570efe9684af06e5"
+   "sha256_old": "9b00582eb9062a0e668ba0caa1ab1c80f2a13fc95c472ef73736391bf688d181",
+   "sha256_new": "aae00ade7505ead34968ff700f98d3ed822d0b0564cc8f4f81d2edf90dfe711f"
   },
   "market.html": {
    "edits": [
@@ -341,8 +341,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "2ee25b55a96cbc6ca5a0a3c82d63a5429373bb0f454c2dbc4c1562e7af076b09",
-   "sha256_new": "e987d6b56998950732655f7f8e10247ac7b64f54f925210adf6121a0e01a49e5"
+   "sha256_old": "2233f9e3579d7111e8a44844fc469a18ca01a5cdb236a9229d6a1e8b0125065b",
+   "sha256_new": "ea23cb77e00400bd92f9c82d7da094058a08b295f38105367a5f0e6e85f0b438"
   },
   "method.html": {
    "edits": [
@@ -726,8 +726,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "bf25196676cbe0e5e2530074b908c89f66d3e2d820ea0f74d534fe1992da81d1",
-   "sha256_new": "599a366772fe1375a0a5cf576c2a95e791be5b43bc7d49e19cb5a9ba773a8959"
+   "sha256_old": "49c61c8b994ae4246d7a51367952246daddf18ce8fc73e086735e7eeb4506797",
+   "sha256_new": "aff54fe186e789cd7e08664a0d1854a5380232d23a4e5b7bc9599b704ed09c42"
   },
   "stocks.html": {
    "edits": [
@@ -933,8 +933,8 @@
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "2256204fa84ec523a1bd5164c9ba1b5eeb7c76aa5ed27a6a9b1e9367c88d134a",
-   "sha256_new": "30b01605bd123507f5f815e0b2bf12a41fc92ee8a72d24ed806e93136fd8cd84"
+   "sha256_old": "713522e078c670ba8e9fed463b71b7a5c024f0245b47f8c555e17b116f26f643",
+   "sha256_new": "5ea63a0f1e60913533a04031818ad2169ac01167c144d26560e3999ecfaf8f32"
   }
  }
 }
