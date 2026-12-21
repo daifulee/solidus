@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "9354f82d7e8a06f62d9f93b94ff8043b3a8be9b3f27ab40b795e94a6932550f1",
-   "sha256_new": "4c2027e65ccda16300778c9a0827ad5fb72bed87712b43fd1935119fb922dc24"
+   "sha256_old": "2d39dd17d2ab6140f28c57fa616f5c7bdb03de02d60dd9e811b84d5c79d2ab7a",
+   "sha256_new": "d7c9e6b118c7648d69b95092633ef1d605fedf7b9f60673aee732882ddbc4b95"
   },
   "schedule.html": {
    "edits": [
@@ -121,8 +121,8 @@
      ""
     ]
    ],
-   "sha256_old": "06b6f64093f3d003ebacc77ae5f75beed844abd883bea88144b8da6936c8215a",
-   "sha256_new": "1e8b5a634d18a0ce7893078790138a24f8ae5bcce44868701fdaca8856ab8223"
+   "sha256_old": "5f170394609d8325ff4948437782113f2625857bf129e699468e3ae91dc08387",
+   "sha256_new": "924b33b6812c192f9c2b49559fb97d5d90d871d4307a7bbe1aab7155ea0b72ca"
   },
   "market.html": {
    "edits": [
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처 · 전날 수집분(오늘 다시 열지 않음))</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "4d241d20054a45b9316cfe9442440b97ee8ae220cb4dfba371ba26fc8773c98a",
-   "sha256_new": "eaff6e43f32fb1791314494366331fa4ca727e0b8971f3ba6e7725b4a386bb68"
+   "sha256_old": "6b1cf81cd5f7baa5fca5afe71bf3dfb2ffd712440d808ea7925da23c95fd06e2",
+   "sha256_new": "4fc365f8eeaf9088052c0e52b232b22da321f02ee2da9924888f0323bb09b526"
   }
  },
  "decisions": [

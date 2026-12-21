@@ -10,8 +10,8 @@
      ""
     ]
    ],
-   "sha256_old": "a7b7905180f3d39f62bf7a2b6db48439da9a9aa423d41058b407ac509a3eca7e",
-   "sha256_new": "5d61dce9c28834b04d33b9d434aad2ae2400204a419743eadda1dff6c1ff656e"
+   "sha256_old": "b47a8d41383c697e0f44e434e8fe9d0d901f9effada929ab52360ccb035aa404",
+   "sha256_new": "680f473cd7df3179abefd0f731a1c874e499e3191a724ab6f4ad0b126605235f"
   },
   "schedule.html": {
    "edits": [
@@ -21,8 +21,8 @@
      ""
     ]
    ],
-   "sha256_old": "eff5e9a2808c8e3f12fbc9dd3a9b21d9f655cad0af1d436bb5d6184ca1c36e98",
-   "sha256_new": "838e2ca02b9bc1b1ea9a856b19aae57bfedc1cb6e77ee5a8a5bcfc014c24d316"
+   "sha256_old": "db5dc6db831bdef78adf9e19f04a35166225e8b214228876aa58900848470bae",
+   "sha256_new": "3ed8f8d40b22ab727a0573cfe624bc62c3b5ea193822f81e8542715e831b06c7"
   }
  }
 }
