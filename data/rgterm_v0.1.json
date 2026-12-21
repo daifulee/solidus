@@ -1,0 +1,25 @@
+{
+ "version": "rgterm_v0.1",
+ "generator": "0.9.7.42",
+ "rules": "term_rules_v0.1.json",
+ "rules_sha256": "b95fc2f82a24538901a92c2a9c61c7f100bb8d431cfb27bbd2be5530021d8783",
+ "summary": "경기는 골디락스 쪽, 시장은 금리 발작",
+ "pages": {
+  "index.html": {
+   "edits": [
+    [
+     96508,
+     "<div data-rgnow='1' data-rgterm='1' style='margin:2px 0 6px;font-size:12.5px;color:#e6edf3'><p class='meta' style='margin:0 0 3px;font-size:13px;color:#e6edf3'>📍 <b>지금 국면 · 경기는 골디락스 쪽, 시장은 금리 발작</b> <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span></p><table data-rgterm-p='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>가격 Q3·금↓</th><th style='text-align:left;padding:2px 6px;font-weight:400'>뜻</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>주가↓ · 10년 금리↑</td><td style='padding:2px 6px;vertical-align:top'><b>금리 발작</b> · 금리 부담이 주가를 누르고, 주식과 채권이 함께 약한 장</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>금↓</td><td style='padding:2px 6px;vertical-align:top'>금도 내림 → 물가 공포보다 실질금리 상승·달러 강세 쪽 압박 · 스태그플레이션 공포였다면 금이 오르는 편이라, 그것과는 다름</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>31거래일째</td><td style='padding:2px 6px;vertical-align:top'>이 칸이 이어진 날 수 · 12-18 자료</td></tr></table><table data-rgterm-m='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>거시 · 골디락스 쪽</th><th style='text-align:left;padding:2px 6px;font-weight:400'>경제 용어</th><th style='text-align:right;padding:2px 6px;font-weight:400'>확률(2026-12 잠정)</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>G 성장↑ · 물가↓</td><td style='padding:2px 6px;vertical-align:top'><b>골디락스</b><span style='color:#8b949e'>(적당한 호황)</span></td><td style='padding:2px 6px;vertical-align:top' align='right'>33%</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>D 성장↓ · 물가↓</td><td style='padding:2px 6px;vertical-align:top'>디플레이션·경기 둔화<span style='color:#8b949e'>(수요가 식는 국면)</span></td><td style='padding:2px 6px;vertical-align:top' align='right'>27%</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>O 성장↑ · 물가↑</td><td style='padding:2px 6px;vertical-align:top'>과열<span style='color:#8b949e'>(리플레이션)</span></td><td style='padding:2px 6px;vertical-align:top' align='right'>22%</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>S 성장↓ · 물가↑</td><td style='padding:2px 6px;vertical-align:top'>스태그플레이션<span style='color:#8b949e'>(경기 둔화 속 물가 상승)</span></td><td style='padding:2px 6px;vertical-align:top' align='right'>18%</td></tr></table><p class='meta' style='margin:2px 0 0;font-size:.72em;color:#8b949e'>⚠️ 용어는 일반적인 해석입니다 · 이 해석으로 앞날을 맞힌다는 검증은 없습니다(국면 검정 채택 0) · 정보용 · 비중에 안 씀</p></div>",
+     "<p class='meta' data-rgnow='1' style='margin:2px 0 6px;font-size:12.5px;color:#e6edf3'>📍 <b>지금 국면</b> · 가격 <b>Q3·금↓</b>(주가↓·10년 금리↑·금↓, 31거래일째 · 12-18 자료) · 거시 <b>중립 · G 쪽</b>(G 33% · D 27% · O 22% · S 18% · 2026-12 잠정) <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span> <small style='color:#8b949e'>비중에 안 씀</small></p>"
+    ],
+    [
+     117860,
+     "D 디플레이션·경기 둔화(성장↓·물가↓)",
+     "D 침체·디스인플레이션(성장↓·물가↓)"
+    ]
+   ],
+   "sha256_old": "11ae6ae17e2cd22f06ded4b4dd1a6c90b0767ef97050b09612d9efe3f1b99b6c",
+   "sha256_new": "a613bb1ad410c123d021f3463f8010b10d8f5dcb17e61f6189afd7b40be1ea7e"
+  }
+ }
+}

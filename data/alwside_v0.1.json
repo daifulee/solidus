@@ -30,8 +30,8 @@
      "시세 표류"
     ]
    ],
-   "sha256_old": "5574b32431f15148ae69425c04c77bb66d2eed99c036c3a6bc01e8035b6634d5",
-   "sha256_new": "3a01c82942ad1284c0ec0b085cf59ea9f6fb38be631aadacdcaa8ced315f8d67"
+   "sha256_old": "a8f1ca61689879ec1a188e5e181a2f9db962669ceda2c1ad9c2627c973bf30f7",
+   "sha256_new": "c8d2b4a971c44cc8e6fb0c1fd8f4883c7cf6d9bbcd69d091898613ba93786814"
   },
   "b/2026-12-21.html": {
    "edits": [
@@ -51,8 +51,8 @@
      "판정 뒤 시세로 표류한 모델 비중"
     ]
    ],
-   "sha256_old": "f55b76511033a5380bf10481628f63944d73d44192e91a12a1fe2259bda2eafa",
-   "sha256_new": "4df31430bbfeca1c2d45cd7a54e2c45f4a640567dbd640937d4385a86fb3f03a"
+   "sha256_old": "ea727385784983d9c17d22dc1304524e662466acc8cb897a19423d802ea993ea",
+   "sha256_new": "aca8120ef5737ec97c9d964c8ff0c4109da3d0d3da083aac3605ed55f676ee5e"
   }
  }
 }
