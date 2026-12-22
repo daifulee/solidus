@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "fcfdb496c31c9a77cdd114fac7e0bbd4f86eb91a16db9a113feb8e94fcd10fcc",
-   "sha256_new": "1cd28cffb669a0254deec742f4f2cb2b91af326c7819ba8d50003c9c55b92395"
+   "sha256_old": "89a3373ff4ff232e38bbef56569feef557ecd01f8d1b5e6a2154646e2ac4fd33",
+   "sha256_new": "27c8029b950df3668d1bf8965dbeeac0d19b9f92bcac8d012b0dd9d3612ad874"
   },
   "schedule.html": {
    "edits": [
@@ -121,8 +121,8 @@
      ""
     ]
    ],
-   "sha256_old": "6e623bb122a2cf6b2a457c9bf0b0c92381a1d2c1b4409f656b17a59960fb69ed",
-   "sha256_new": "0ac7a7c54e0fbef2dd95ed16034714989969e5ea926668f496af60f699103fa0"
+   "sha256_old": "3c052f171ef4ad730ca3d20ca6370bcc39129bbf0adf66ec3b9a34ee2213ca04",
+   "sha256_new": "109fb572646ca87cfc7095d2efc7557c3d55072992a5145d2b46ebbd7b8a9e0f"
   },
   "market.html": {
    "edits": [
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처)</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "c60703df4df63eb6a08248fea9aec34afd16accbf07a6a3ed05a6f4829a827a6",
-   "sha256_new": "6abe90eb7954f99f05198b0df6cd8709d1182f99434869f00a192fc28b0adbda"
+   "sha256_old": "2bbba0fe233d27f1b2830b15998811beb3767de638f7a7a2232e19972095860b",
+   "sha256_new": "2b1b2cdb98b34511ec825564766fdc94e7a2a146e2008ed7304805c0b4a1d704"
   }
  },
  "decisions": [

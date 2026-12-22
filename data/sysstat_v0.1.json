@@ -11,8 +11,8 @@
     ],
     [
      126998,
-     "<i style='background:#3fb950'></i><b>사이트 생성</b><em style='color:#3fb950'>✅ 완료 2026-12-22 12:30 KST</em>",
-     "<i style='background:#6e7681'></i><b>사이트 생성</b><em style='color:#6e7681'>— 2026-12-22 12:30 KST</em>"
+     "<i style='background:#3fb950'></i><b>사이트 생성</b><em style='color:#3fb950'>✅ 완료 2026-12-22 17:23 KST</em>",
+     "<i style='background:#6e7681'></i><b>사이트 생성</b><em style='color:#6e7681'>— 2026-12-22 17:23 KST</em>"
     ],
     [
      127522,
@@ -25,8 +25,8 @@
      ""
     ]
    ],
-   "sha256_old": "ff2e21a06793c5f333af1cb803d17173ca6946719eb095e615a10172286d338f",
-   "sha256_new": "b073326f1acb58a66561cb48bc798b7fa9aa5a77f6babf2f8b446cfe6d4464d9"
+   "sha256_old": "2d76ee5b9d6c6a21bb8922cbd18d5ace11c30efc2e8ba9dd04f375bb5532e9dc",
+   "sha256_new": "2239fa6b45e0cfa6446beaa1245f392ec8a9ee48f528a2de0cc792170a097dac"
   }
  }
 }
