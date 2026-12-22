@@ -45,8 +45,8 @@
      "(KST 기준 매일 08:30 갱신)"
     ]
    ],
-   "sha256_old": "1c831cb6dc9182df86870fa62110d08d24eb1219a3ce4e459746693127cac212",
-   "sha256_new": "231e56946a841ef8ec18d4317aa252c0bab3bd7dde283885d86f317fbfde0d79"
+   "sha256_old": "ff2be4acaca5cb2eec667289e65a28d82b8c242969ae54df4b80db0310b227f8",
+   "sha256_new": "0c0c110ef97ea35f3479937d3506f3f6fe2bc97f5df7dc9891a6857270a8b67a"
   },
   "stocks.html": {
    "edits": [
@@ -72,8 +72,8 @@
      "<p class='meta' data-usline='1'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 🇺🇸 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>"
     ]
    ],
-   "sha256_old": "91c0013399882588d98ed027e6752af1003a7f316dfa1f900b35f64bdd1353e2",
-   "sha256_new": "c0f5d98dcb73213a2edc37eb2efa84d68a6a93faaf8231f4d5419d2d0f97e45c"
+   "sha256_old": "ff2f740a2b7dd5d21fd858c046d52ccf81ce2a386a7880094241d8e6559aead4",
+   "sha256_new": "375c2d103079f454f49ea8394e20e9df4f20fe0fb5c6c795a0210b1ec183de91"
   }
  }
 }

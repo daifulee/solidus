@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "89a3373ff4ff232e38bbef56569feef557ecd01f8d1b5e6a2154646e2ac4fd33",
-   "sha256_new": "27c8029b950df3668d1bf8965dbeeac0d19b9f92bcac8d012b0dd9d3612ad874"
+   "sha256_old": "bebab97f552d2af45e1846482109b52958f2e810a9ed19879fd768671617696f",
+   "sha256_new": "c635014ff5f599d1891b08f2397f21788dd52153c897eecc3cf227aaea373d59"
   },
   "schedule.html": {
    "edits": [
@@ -121,8 +121,8 @@
      ""
     ]
    ],
-   "sha256_old": "3c052f171ef4ad730ca3d20ca6370bcc39129bbf0adf66ec3b9a34ee2213ca04",
-   "sha256_new": "109fb572646ca87cfc7095d2efc7557c3d55072992a5145d2b46ebbd7b8a9e0f"
+   "sha256_old": "227b61cb71fb99091a154c99da3293c8d66b03d046bb442b28feeabe4ffc29a3",
+   "sha256_new": "0f31e635ed13582bbb21f1bd69b9fb6da42cc9ba495f0819a315d7d5c6b89b4d"
   },
   "market.html": {
    "edits": [
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처)</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "2bbba0fe233d27f1b2830b15998811beb3767de638f7a7a2232e19972095860b",
-   "sha256_new": "2b1b2cdb98b34511ec825564766fdc94e7a2a146e2008ed7304805c0b4a1d704"
+   "sha256_old": "f4bfc008078a014d010f42ef086cec0834c6d8f3ec9e446ead4787a3c89c158e",
+   "sha256_new": "2834bc4c771a5d250c82e020ba5b43e85b9228c8ab6b4aa0c7cd407ad22542b1"
   }
  },
  "decisions": [
