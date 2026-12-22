@@ -5,24 +5,24 @@
   "index.html": {
    "edits": [
     [
-     89007,
-     "<p class='meta' data-fxavg='1' style='margin:6px 0 2px;font-size:12.5px'>💵 원달러 <b>1,340.9</b>(12-21) · 1년 평균 1,435.2(<b style='color:#58a6ff'>−6.6%</b>) · 3년 평균 1,402.1(<b style='color:#58a6ff'>−4.4%</b>) <span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> <small style='color:#8b949e'>한국은행·FRED 교차 확인</small><br><small style='color:#8b949e'>목돈 환전 참고(박종훈 기준: 3년 평균 아래면 6~12개월 분할) · Solidus 환전 시점 연구 SOL-07·SOL-17은 기각, 리밸런싱 환전은 1회 전액 · 비중 계산에 안 씀</small></p>",
+     89016,
+     "<p class='meta' data-fxavg='1' style='margin:6px 0 2px;font-size:12.5px'>💵 원달러 <b>1,337.2</b>(12-22) · 1년 평균 1,434.7(<b style='color:#58a6ff'>−6.8%</b>) · 3년 평균 1,402.1(<b style='color:#58a6ff'>−4.6%</b>) <span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> <small style='color:#8b949e'>한국은행·FRED 교차 확인</small><br><small style='color:#8b949e'>목돈 환전 참고(박종훈 기준: 3년 평균 아래면 6~12개월 분할) · Solidus 환전 시점 연구 SOL-07·SOL-17은 기각, 리밸런싱 환전은 1회 전액 · 비중 계산에 안 씀</small></p>",
      ""
     ]
    ],
-   "sha256_old": "8261091febd1279a6e7a35fbc872f2ad02dcd65b48aa45f3bd59b48be1f45686",
-   "sha256_new": "26bfccb5149a40537b12edf3836a87bb0fd85eef4fda8bc3cacae356d6fe27c1"
+   "sha256_old": "0215f8138fab2f950448dd25667a66501280b85eeb5e0615191c5b7a9fa09d1a",
+   "sha256_new": "0cd1e15bffd084aed7cf788353809c48bbf39120215141cf13387d21d4e0d408"
   },
   "schedule.html": {
    "edits": [
     [
-     34658,
+     34659,
      "<p class='meta' data-ustauc='1' style='font-size:12.5px'>🏛️ 미국 국채 입찰: 10년물 12-08 응찰률 <b>2.64</b>배 · 직전 6회 평균 2.60(<b style='color:#f0883e'>+0.04</b>) <small style='color:#8b949e'>단일 출처(TreasuryDirect · FiscalData 아직 미게시)</small> · 30년물 12-10 응찰률 <b>2.57</b>배 · 직전 6회 평균 2.44(<b style='color:#f0883e'>+0.12</b>) <small style='color:#8b949e'>단일 출처(TreasuryDirect · FiscalData 아직 미게시)</small> <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span><br>달러 방아쇠 3(국채 응찰 미달·금 실물 인도 거부·산유국 비달러 결제): <b>해당 뉴스 없음</b> <small style='color:#8b949e'>(오늘 수집 뉴스 제목·요약 낱말 대조 · 출처 TreasuryDirect·FiscalData · 비중 계산에 안 씀)</small></p>",
      ""
     ]
    ],
-   "sha256_old": "7f939d95765c4d1567fd87aedd0d0815f1e3395d0cc95f1f8d9c9e7b610ee364",
-   "sha256_new": "96e6fcac6a21225796e8bd194454aa5d3718b6b80759c38ed4597791fdb7bb2d"
+   "sha256_old": "b881829fb7fe2d2cff2d9c8743e634981ab37b561b77b25735237687f127219a",
+   "sha256_new": "bdbf768b698a63672711fd2b3e72545675a9325c214aac7d0d2bd0fb8e5f4819"
   }
  }
 }

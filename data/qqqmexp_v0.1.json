@@ -1,9 +1,9 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-22_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-23_v0.1.csv",
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "pages": {
   "archive.html": {
    "edits": [
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "a81c43ee93c4d7b1d3dd0d2a7107cdc8592ebab2edf419f58092a99e4eaf6913",
-   "sha256_new": "0e33997381f6cfff1bb83cedd45bf850db780261343b7ec773c57e39edd76a27"
+   "sha256_old": "22f67f0394511f2caf58ac98b3f5e61d474a6c94323f382edd4ff73576bd93ac",
+   "sha256_new": "271718c4aae3057770840258497492512fe927d718b78e022d28d8f49910cbd0"
   },
   "index.html": {
    "edits": [
@@ -31,36 +31,36 @@
     [
      29567,
      "<span class='cp dn' data-last='45.9' data-exp='35.5'>QQQM 예상 <b>35.5%</b> <small>(−10.4%p)</small></span>",
-     "<span class='cp on' data-last='45.9' data-exp='47.5'>QQQM 예상 <b>47.5%</b> <small>(+1.6%p)</small></span>"
+     "<span class='cp on' data-last='45.9' data-exp='49.4'>QQQM 예상 <b>49.4%</b> <small>(+3.5%p)</small></span>"
     ],
     [
      29672,
      "<span class='cp on' data-last='22.0' data-exp='27.3'>달러 RP 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
-     "<span class='cp dn' data-last='22.0' data-exp='21.3'>달러 RP 예상 <b>21.3%</b> <small>(−0.7%p)</small></span>"
+     "<span class='cp dn' data-last='22.0' data-exp='20.3'>달러 RP 예상 <b>20.3%</b> <small>(−1.7%p)</small></span>"
     ],
     [
      29777,
      "<span class='cp on' data-last='22.0' data-exp='27.3'>KRX 금 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
-     "<span class='cp dn' data-last='22.0' data-exp='21.3'>KRX 금 예상 <b>21.3%</b> <small>(−0.7%p)</small></span>"
+     "<span class='cp dn' data-last='22.0' data-exp='20.3'>KRX 금 예상 <b>20.3%</b> <small>(−1.7%p)</small></span>"
     ],
     [
      30617,
      "10.4",
-     "6.2"
+     "1.9"
     ],
     [
      31037,
      "🇺🇸 QQQ 45.9% → <b>35.5%</b> (-10.4%p) · 🇺🇸 달러 RP 22.0% → <b>27.3%</b> (+5.3%p) · 🇰🇷 KRX 금 22.0% → <b>27.3%</b> (+5.3%p)",
-     "🇺🇸 QQQ 45.9% → <b>47.5%</b> (+1.6%p) · 🇺🇸 달러 RP 22.0% → <b>21.3%</b> (-0.7%p) · 🇰🇷 KRX 금 22.0% → <b>21.3%</b> (-0.7%p)"
+     "🇺🇸 QQQ 45.9% → <b>49.4%</b> (+3.5%p) · 🇺🇸 달러 RP 22.0% → <b>20.3%</b> (-1.7%p) · 🇰🇷 KRX 금 22.0% → <b>20.3%</b> (-1.7%p)"
     ],
     [
-     34563,
+     34562,
      " · 01-04부터 QQQM σ 40.6%",
      ""
     ]
    ],
-   "sha256_old": "e8cc3cd1af2a3f52ccb41448052437ebb23114585c700faa638fe50d95331fb4",
-   "sha256_new": "7a2f8c613dbcd56180733e862d730d18f3b6ef511a16fdd617622d2e57d0e4ee"
+   "sha256_old": "93a904e4a490e5a7e40704fe93865c0a3396457d6251f59fccf12981635278ec",
+   "sha256_new": "b5b6f3c3043cddba2e9eaa59f2648e9b9919e0e3b4b0882310da80c4c590736d"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "1bab38a8bb5fb7e2828b6f1ee2be0ee04ffde6437395f5c4933288ee36482a98",
-   "sha256_new": "a59dc10e7f51de571ab931cf9cd1bfffb438ccaba1049639e8eaa3200c20080e"
+   "sha256_old": "0e1cf3ac51e4ec80de0ed232141e9943a25d8aaeca9d1af8911f50c63d80ce5b",
+   "sha256_new": "76c17aa3ad3ca8d35a1921b40ce83b0e92d131d925a13e96aec2dc82dd7908af"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "c58763d9f7eae8cd8146eb23f344af5187b98cb42757fb32d188f1f1dbde9880",
-   "sha256_new": "69e4deb03f0aa26a7d9c296cdf85c482bb91b824d25af8e622759d14058b214a"
+   "sha256_old": "c1ea225e109e0f7f58215030e7b8cc857cf7c5dbf37dcad952e1d6c0f284a2d0",
+   "sha256_new": "659cac31971144134cca39b4bd8e65ee9000ab4dcb02f5d8898542e5eb5b0816"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "243b5fe2d84ed618e50f2a9ed94cea53f939aa80566741007b09a7a184f3af14",
-   "sha256_new": "70be052935fa93cb11b4e939bc1198b415817d7dc2710dcbcfb7726edbd8831c"
+   "sha256_old": "a4c669004d78cd9afa3fd50fefabb0b789104bdfc6b306b82569d1f832ab8b57",
+   "sha256_new": "8a9e8b9704bd13326e52de6c6c179549c5ea21d154fa59eec7f4c7d85720f004"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "79e16ce32a4bcc465ea537dc1e92c220b15ceae3d6c92be0b9596b058f22e46c",
-   "sha256_new": "33ee3481336c9b194ff18995d40da71bf11b20e1dc6bfcdd1c031faa97889911"
+   "sha256_old": "8665010d754f3dc1347e199250eb6ea9d9ce3fa102ce402eb19d594fe47451f8",
+   "sha256_new": "e12ea4f9bc60582207a645628b9fd3132828f0da0a5234288573393bd956949f"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "b773fa657c06da735ae4b8d601cba61e5bea64c393adef7b2872602da48fcef7",
-   "sha256_new": "66ad26bfdb3bea77ab38bbf86b6eacfd4d016242c74bda97c7a172a750732d61"
+   "sha256_old": "9070d93e6412eeac869f5e919eae5398676c319849bf00165d9fe2f9fb880341",
+   "sha256_new": "221afe93445df6bd4f4a749c26f66e56de2b7f3c5ebba24d3a34d2a2f6841d4a"
   },
   "stocks.html": {
    "edits": [
@@ -137,13 +137,13 @@
     ],
     [
      14513,
-     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-18 · 미국 종가 12-21 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
+     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-21 · 미국 종가 12-22 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
      ""
     ],
     [
      15173,
      "12월 판정 입력 σ(Tech10 10종목) <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일은 12-08 비중으로 역산 · 같은 식의 QQQM 실제 종가 σ20 40.6% · σ60 31.9%(12-16, 01-04 판정부터 이 값)",
-     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 50일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-18 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
+     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 49일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-21 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
     ],
     [
      16115,
@@ -151,30 +151,30 @@
      "<p class='jl' data-jl='1'><span class='jt'>판정값</span>카드의 <b>모델 비중</b> 하나뿐입니다. 총자산 대비 비율이고, QQQ 종목은 <span class='rl' data-t='QQQ 실제 보유 비중(회사 단위, 2027-01-04 판정부터 · 현재 목표는 12-08 판정(QTOP 기준))'><span class='ko'>QTOP 시가총액 비중</span></span>으로 정한 몫(N3, 월 1회 판정)에 QQQ 전체 몫을 곱한 값입니다. <span class='rt'>참고</span> 표시 값(수익률·RSI·변동성·복합 모멘텀·지지·저항)은 비중 계산에 쓰지 않습니다.</p>"
     ],
     [
-     37267,
+     37272,
      "매도 시 보유기간 과세분 = 배당소득으로 봄 · 세후 50% 할인 = <b>모델 가정(Commander 가정)</b>, 세법 확정 아님",
      "매도 시 보유기간 과세분 = 배당소득(50% 할인 가정)"
     ],
     [
-     41097,
-     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>47.42%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
+     41121,
+     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>45.84%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
      ""
     ],
     [
-     91361,
+     91427,
      "<div class='s' data-proxy='GOOGL' style='font-size:.72em;color:#8b949e;margin:2px 0'>가격·지표 = GOOGL 가격으로 대리 · QQQ 비중 = GOOGL+GOOG 회사 합산</div>",
      ""
     ],
     [
-     148747,
+     163978,
      "<details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul></details>",
      "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "98d5f500abf711781b65a05a56a1baf60bc1d36da2ab843dfe3a0beb7067f1e8",
-   "sha256_new": "f5bdbaf46d9e75f0bb0fdd52df9121a2594aee8eabe5c5630843f28944066ff6"
+   "sha256_old": "a6de85ccc520dad1f3738c71cdcff65d388aaee9e4a0c670cecc4380023174ae",
+   "sha256_new": "344f5d1ed69dd6fe572382cd15b44132147e0499cfd5e56e18f08bc11091b8fe"
   },
-  "b/2026-12-22.html": {
+  "b/2026-12-23.html": {
    "edits": [
     [
      11095,
@@ -182,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "c7ff9a389871e91032c44f0990fc4ac6fe6a39c494f5fa4371f6cc5710ab8626",
-   "sha256_new": "ce7876be3655303b21b75cc455502d0286808a6439e4ec452d061586ab94ee26"
+   "sha256_old": "12ca5090a093a67f88ad389c3cec744e127ae6d3c14062f49158dff3b16ac215",
+   "sha256_new": "3e20bc206efe96860afd2d6c9562e4d6fc7000d739685de918ff53d916380f85"
   }
  },
  "sigma": {

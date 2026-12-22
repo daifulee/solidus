@@ -5,13 +5,13 @@
   "index.html": {
    "edits": [
     [
-     97029,
-     "<p class='meta' data-hy='1' style='margin:0 0 6px;font-size:12.5px;color:#e6edf3'>🏦 하이일드 스프레드 <b style='color:#f0883e'>넓어짐</b>(3.65%, 3개월 +0.99%p · 12-18 자료 · 단일 출처) · 과거 이 칸 S&amp;P500 3개월 뒤 오른 달 <b>37%</b>(94개월) · 좁아짐 칸 90%(142개월, 2007~) <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span> <small style='color:#8b949e'>비중에 안 씀</small></p>",
+     97038,
+     "<p class='meta' data-hy='1' style='margin:0 0 6px;font-size:12.5px;color:#e6edf3'>🏦 하이일드 스프레드 <b style='color:#f0883e'>넓어짐</b>(3.57%, 3개월 +0.89%p · 12-21 자료 · 단일 출처) · 과거 이 칸 S&amp;P500 3개월 뒤 오른 달 <b>37%</b>(94개월) · 좁아짐 칸 90%(142개월, 2007~) <span class='tg' style='background:#2b2440;color:#c5b8ff'>정보용</span> <small style='color:#8b949e'>비중에 안 씀</small></p>",
      ""
     ]
    ],
-   "sha256_old": "d20d135eb390243bce4667f2c3ffffe34db31e1ad810e680ab1d8832adc07239",
-   "sha256_new": "855ca894e7055d9a23274fe29a0a2c15c86299d1f33fd79a97fb854489164064"
+   "sha256_old": "8e32e7888dff06f4be5cc89622184983ad97261b3c136cd64d1271c3e931de06",
+   "sha256_new": "1f19d6e0a2792705d8b9c7a6440daa5bb9cb5ddaf900a3b73a2658fe2ee311c9"
   }
  }
 }

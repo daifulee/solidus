@@ -5,23 +5,23 @@
   "index.html": {
    "edits": [
     [
-     97042,
+     97051,
      "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p><details class='mf' data-rgtabfold='1'><summary>풀이 표 · 가격 신호 · 거시 확률 · 보조 지표</summary>",
      ""
     ],
     [
-     99495,
+     99504,
      "",
      "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p>"
     ],
     [
-     100654,
+     100663,
      "</details>",
      ""
     ]
    ],
-   "sha256_old": "450558a6c712b3cd8b416280503392aa36c636f46f3dd7b33ca5ee1d8e84beef",
-   "sha256_new": "613ef1fe5e84bc8fc48805642709d0bf223689d4463b6cef99298158f81a3deb"
+   "sha256_old": "40701cb621fe583d4d4be42ced63f8cd7ed194b06b2f7e045c2b347aa6c68064",
+   "sha256_new": "ab64fba129ec4c8c8a06368a987b12a30ec4ead7b8226fefc7e5fbc0420c4d63"
   }
  }
 }
