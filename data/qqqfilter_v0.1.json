@@ -75,8 +75,8 @@
      ""
     ]
    ],
-   "sha256_old": "e0b5e70c5895513a79e80729673dfb47be430cfb8727bdc59a7914f8630a92e9",
-   "sha256_new": "b5938d2fda6cb51f4421b74c47718816ce7d06a372bab7fc5985d2d8a58be7fb"
+   "sha256_old": "fcfdb496c31c9a77cdd114fac7e0bbd4f86eb91a16db9a113feb8e94fcd10fcc",
+   "sha256_new": "1cd28cffb669a0254deec742f4f2cb2b91af326c7819ba8d50003c9c55b92395"
   },
   "schedule.html": {
    "edits": [
@@ -121,8 +121,8 @@
      ""
     ]
    ],
-   "sha256_old": "4e52e195da8d4f210c9e4bf9cf8fd3e260807b8b5f4cb367989ce6e8da69cff8",
-   "sha256_new": "6b2fd0765c0d25fe3af33d2da7e79d3706b51702e9a31910298120eaf59d480c"
+   "sha256_old": "6e623bb122a2cf6b2a457c9bf0b0c92381a1d2c1b4409f656b17a59960fb69ed",
+   "sha256_new": "0ac7a7c54e0fbef2dd95ed16034714989969e5ea926668f496af60f699103fa0"
   },
   "market.html": {
    "edits": [
@@ -182,8 +182,8 @@
      "<h3>🇺🇸 CRWD <span class='wn'>24시간 내 없음</span></h3><ul><li><p><b>12-19 07:13</b> · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/' rel='noopener'>12-18 크라우드스트라이크 +5.82% · AI 수혜를 덜 위험하게 누리려는 사이버보안 매수</a> <small style='color:#a8a8a8'>— Motley Fool</small> <small style='color:#e3b341'>(장중 +6.80~7.95%(Fool 장중 기사, 본문·시세표 값 다름) · 마감 등락은 단일 출처)</small></p></li><li><p><b>12-16 07:04</b> · <a href='https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-76c' rel='noopener'>12-15 크라우드스트라이크 +1.94% · 지수 하락 속 반등</a> <small style='color:#a8a8a8'>— The Fed Up Report(Substack)</small> <span class='wn'>미확인</span> <small style='color:#e3b341'>(전날 수집분(오늘 다시 열지 않음))</small></p></li></ul>\n"
     ]
    ],
-   "sha256_old": "8861739ff41b2f5ec760fa28cb8aecb58c7c48724ab0ec804e6eb1ff1ee25676",
-   "sha256_new": "54adb8996116645506ad3b82dcd508f7129984ca59ce312f1b91da8c0c322710"
+   "sha256_old": "c60703df4df63eb6a08248fea9aec34afd16accbf07a6a3ed05a6f4829a827a6",
+   "sha256_new": "6abe90eb7954f99f05198b0df6cd8709d1182f99434869f00a192fc28b0adbda"
   }
  },
  "decisions": [

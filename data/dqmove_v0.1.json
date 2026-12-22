@@ -20,8 +20,8 @@
      "<h2 id='complete'>🧾 데이터 완결도 · 필수 점검 자료 8개 중 4개 확인 · 판정 입력 7개 중 3개 확인</h2><div class='seg' aria-label='자료 8개 확인 상태'><i title='315930 종가' style='background:#e3b341'>!</i><i title='QQQ 종가' style='background:#e3b341'>!</i><i title='KRX 금 1kg 종가' style='background:#3fb950'>✓</i><i title='원달러 매매기준율(전일, C13)' style='background:#3fb950'>✓</i><i title='OECD 한국 CLI(K-GATE)' style='background:#3fb950'>✓</i><i title='QQQ σ20·σ60' style='background:#e3b341'>!</i><i title='QQQ 구성 비중' style='background:#e3b341'>!</i><i title='달러 RP 대리 금리(SOFR)' style='background:#3fb950'>✓</i></div><p class='meta'>✓ 확인 · ! 검증 미완료 — 순서는 아래 표와 같다</p><p>판정 영향: <b>오늘은 월간 정규 판정 없음(위험 중단 감시는 매일)</b> · 다음 판정(01-04)에는 <span class='kc'><span class='ko'>315930</span></span> 종가 · QQQ 종가 · QQQ σ20·σ60 · <span class='rl' data-t='QQQ 구성 비중'><span class='ko'>QTOP 최신 보유액</span></span> · QQQ 종가 이(가) 그대로면 '검증 미완료 입력 포함 판정'으로 표시 · 확인 = 확정·교차 확인(공식 기관 단일 출처 포함)이고 지연·잠정·민간 단일 출처·추정·대체·결측·미래 관측·검증 실패가 없는 값 · SOFR 은 참고 자료라 판정 입력 분모에서 뺀다</p><div class='dqc'><div class='tw'><table class='dqt'><tr><th>자료</th><th>확인</th><th>값</th><th>관측</th><th>공개·지연</th><th>출처</th><th>검증·태그</th><th>판정 사용</th></tr><tr data-ok='0'><td><b><span class='kc'><span class='ko'>315930</span></span> 종가</b></td><td>⚠️ 검증 미완료</td><td><span class='vv'>62,315원</span></td><td><span class='ob'>2026-12-21</span></td><td>당일 15:30 장 마감 · 지연 1영업일</td><td><b class='sr'>다음 금융 / Yahoo</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span><span class='tg' style='background:#12361f;color:#7ee2a0'>교차 확인</span><span class='tg' style='background:#3d2614;color:#ffb77a'>지연</span> 교차 확인</td><td>K-GATE 슬리브 평가</td></tr><tr data-ok='0'><td><b>QQQ 종가</b></td><td>⚠️ 검증 미완료</td><td><span class='vv'>10/10종목</span></td><td><span class='ob'>2026-12-21 (미국)</span></td><td>다음 날 06:00 KST(미국 마감) · 지연 0(최신 가능값)</td><td><b class='sr'>Yahoo</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>실측</span><span class='tg' style='background:#3d2614;color:#ffb77a'>단일 출처</span> 단일 출처</td><td>모델 현재 비중·다음 N3·안 A</td></tr><tr data-ok='1'><td><b>KRX 금 1kg 종가</b></td><td>✅ 확인</td><td><span class='vv'>157,520원</span></td><td><span class='ob'>2026-12-21</span></td><td>다음 날(KRX OPEN API) · 지연 0 · 정상 공개 시차(KRX 다음 날 공개)</td><td><b class='sr'>KRX OPEN API</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span> 참고</td><td>금 몫 평가</td></tr><tr data-ok='1'><td><b>원달러 매매기준율(전일, C13)</b></td><td>✅ 확인</td><td><span class='vv'>1,340.90</span></td><td><span class='ob'>2026-12-21</span></td><td>당일(한국은행) · 지연 0(최신 가능값)</td><td><b class='sr'>한국은행 ECOS / FRED</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span><span class='tg' style='background:#12361f;color:#7ee2a0'>교차 확인</span> 교차 확인</td><td>원화 환산</td></tr><tr data-ok='1'><td><b>OECD 한국 CLI(K-GATE)</b></td><td>✅ 확인</td><td><span class='vv'>202612 판 · 3개월 변화 -0.89</span></td><td><span class='ob'>202612</span></td><td>월 1회(OECD) · 지연 월간 자료</td><td><b class='sr'>OECD SDMX</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span> 단일 출처(공식)<br><small>↳ 12-31 K-GATE 판정 입력</small></td><td>K-GATE 월말 판정</td></tr><tr data-ok='0'><td><b>QQQ σ20·σ60</b></td><td>⚠️ 검증 미완료</td><td><span class='vv'>σ20 30.3% · σ60 29.3%</span></td><td><span class='ob'>2026-12-21 (미국 종가까지)</span></td><td>실행기 계산 · 지연 —</td><td><b class='sr'>60일 중 역산 50 · 실제 10</b></td><td><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 명세상 역산(허용)<br><small>↳ 명세대로(오류 아님) · 계산 차단 안 함</small></td><td>안 A 주식 비중</td></tr><tr data-ok='0'><td><b><span class='rl' data-t='QQQ 구성 비중'><span class='ko'>QTOP 최신 보유액</span></span></b></td><td>⚠️ 검증 미완료</td><td><span class='vv'>없음</span></td><td><span class='ob'>없음</span></td><td>— · 지연 —</td><td><b class='sr'><span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-18 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 자료 없음(근거 필드 qtop_asof 없음)</span></span></b></td><td><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>결측</span><span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span> 결측<br><small>↳ 모델 보유 비중으로 대체(참고값)</small></td><td>종목 안 비중</td></tr><tr data-ok='1'><td><b>달러 RP 대리 금리(SOFR)</b></td><td>✅ 확인</td><td><span class='vv'>4.18%</span></td><td><span class='ob'>2026-12-18</span></td><td>다음 날(FRED) · 지연 0(최신 가능값)</td><td><b class='sr'>FRED</b></td><td><span class='tg' style='background:#12361f;color:#7ee2a0'>확정</span><span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> 참고</td><td>참고(평가에 안 씀)</td></tr></table></div></div><p class='meta'>수집 12-22 08:30 (실행기 v0.5 한 번 실행) · 지연 = 그 시각에 얻을 수 있는 최신 값과의 차이</p>"
     ]
    ],
-   "sha256_old": "4556ecf3b2f36c2c25857282e091d642a824c6b8a8eccf9657509bda95528edf",
-   "sha256_new": "f8f50a02abf41b7894a162341b3e0d7b9ee60d78493c243714b552ad2870c2cf"
+   "sha256_old": "cba099207950832e12b7d98900c19f759d01991e033a6b22e5db522495c3f9bf",
+   "sha256_new": "d7306f0f447fa69b8fbfad784a37d08ac8261f39669d69147db83afe647bc235"
   },
   "market.html": {
    "edits": [
@@ -31,8 +31,8 @@
      "<p>⚖️ 10종목 목표 비중 표 · 🚀 10 bagger → <a href='index.html#t10w'>📊 대시보드</a></p>"
     ]
    ],
-   "sha256_old": "0f0f61e267227a988edb36158b3e27c48e360d453f509cae5641e2c4f6728e85",
-   "sha256_new": "9fe8caead36affff6f179b9531731d10e9daea8a2ae064372008b7c57e453641"
+   "sha256_old": "e9ae0eb3bc02b3c1b97bbbd912a06f7232ec4e65da2d18f9d24ca72fcd29cc02",
+   "sha256_new": "9d978e77c8245a7c828f31fbaed7a20e4cc70028b87734ba290e2137902c0df3"
   },
   "schedule.html": {
    "edits": [
@@ -47,8 +47,8 @@
      ""
     ]
    ],
-   "sha256_old": "c067df6942206784fbee3db58fb7e3cf31e457d76e4a0e816a7b7efaf5f16a1b",
-   "sha256_new": "17809747932664a031ab7e35d8b308dc25e7741f39505125788cfa3c7ab91c6b"
+   "sha256_old": "a2e7264dbd5eac7421c2ff3d028e753eafc81d6f72a255f58a164ea00ff80ecc",
+   "sha256_new": "5c1fe03e5537cc951bab9473816f1a59aa15dc62c8f2fcc8d7af7ed12a7bf673"
   }
  }
 }
