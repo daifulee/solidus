@@ -12,11 +12,11 @@
     [
      28033,
      "",
-     "<polyline points='213.0,138.0 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>49.4%</tspan></text>"
+     "<polyline points='213.0,137.9 222.0,30.0 232.0,30.0' fill='none' stroke='#a371f7' stroke-width='1.4'/><circle cx='232.0' cy='30.0' r='3.2' fill='#a371f7'/><text x='239' y='34.5' font-size='13' fill='#ececec'><tspan fill='#a371f7' font-weight='700'>QQQM</tspan> <tspan font-weight='700'>49.4%</tspan></text>"
     ]
    ],
-   "sha256_old": "1e10f653b8cbfa59c20da572ae56980f4d6d3411702f32564194d380fa7ecc6b",
-   "sha256_new": "e9a5f71a55355e0e310e1bb856c1b2c47c7a058df3f87d54ebf2ca0d406d77c8"
+   "sha256_old": "bd365d6b262068911a1636676cda73f39c4db9fb50d77b89fcd01104846ebd66",
+   "sha256_new": "762ed7a3763f88568736a56541658deefb3eead0e922871f1df5889e7db355f5"
   }
  }
 }

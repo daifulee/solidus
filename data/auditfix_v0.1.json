@@ -10,49 +10,49 @@
      ""
     ],
     [
-     65482,
+     65198,
      "현재 비중 가상 낙폭",
      "모델 낙폭"
     ],
     [
-     67147,
+     66863,
      "Tech10 ",
      ""
     ],
     [
-     67606,
+     67322,
      "Tech10 ",
      ""
     ],
     [
-     124767,
+     124432,
      "Tech10",
      "QQQ"
     ],
     [
-     125769,
+     125434,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "e7716bf469d4ee1bd9bbdd5af1cd670c5430af6e6596129455f54cc9fedd5b90",
-   "sha256_new": "0215f8138fab2f950448dd25667a66501280b85eeb5e0615191c5b7a9fa09d1a"
+   "sha256_old": "629ce1e1e2be1af2445156848393a73bc80ef8c7b59c7d375af5a1e5427908ee",
+   "sha256_new": "9b8137e282193c7186e33ac1ce2c235237e98ddc164c655a946696f0e037ea05"
   },
   "schedule.html": {
    "edits": [
     [
-     41737,
+     40884,
      "Tech10",
      "QQQ"
     ],
     [
-     42744,
+     41891,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "5d0e24fcb650b4497661035c45b675b3f324eb6d89b36a2b0891e4555aa097a2",
-   "sha256_new": "b881829fb7fe2d2cff2d9c8743e634981ab37b561b77b25735237687f127219a"
+   "sha256_old": "f2697fc68784eef2e6ccb912a6fa2e4d23a9c8526aa2c50291cdf379c5958282",
+   "sha256_new": "a8d94bedf8b3ca30c80155cff03f0b6abd5ea88b30c910b5a9596f8cc8a542fa"
   },
   "method.html": {
    "edits": [
@@ -78,39 +78,39 @@
      ""
     ]
    ],
-   "sha256_old": "8f9af5b46b4af593f168bd5c9c421bde88af9e038fa6a10eb098ad214a35d033",
-   "sha256_new": "00a7eb009f35989edfd7c847d6884b128314d588fff6c0f325e3197f1a61e314"
+   "sha256_old": "9034f532188e2eec1ccb7aa131b4a83fb735c72037121f3ab1dddf6801d35926",
+   "sha256_new": "c1bc8e85af1520a1d7318298a9d67f4e9a08118cc602114c8f7f670c77efc274"
   },
   "perf.html": {
    "edits": [
     [
-     95862,
+     95577,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     96263,
+     95978,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     100102,
+     99817,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     100181,
+     99896,
      "~2026-12-08",
      "~2026-12"
     ],
     [
-     220126,
+     219841,
      "~2026-12-08",
      "~2026-12"
     ]
    ],
-   "sha256_old": "0fd7a4186c5518c1b608e537c582b620e89e792abeae8853b75990307c590047",
-   "sha256_new": "eeda705866139e387774e95a23560dd5d047b9ccf4411ff8d4154d74f73e078a"
+   "sha256_old": "0bf9dfc578b4981ba95046ef445ff0fef87f14cbc5bd935eaf885ed7a3e4a2ca",
+   "sha256_new": "e4e629363de494d75688d671d9bdd8cfe0dd6d0e3b14c07b7d2e94a14792d1a3"
   },
   "market.html": {
    "edits": [
@@ -120,8 +120,8 @@
      ""
     ]
    ],
-   "sha256_old": "39c3a9d9e5aff76f2a08a9aac31d96c040024ada7af5b22ed45061f9fd384cb2",
-   "sha256_new": "d7256c48bdd7a07c9205fcb92043deddabe50ad0cbcf09cdb0fc9e10c381514e"
+   "sha256_old": "624a8a027c79e636127fef6533decc69aa84f2ead93866c30e0b53b2d7ba05bc",
+   "sha256_new": "5406cc8f8d151e9e71a1c3f85efb61839aac66d9f621e99148d1a5d1f6a034ee"
   }
  },
  "hold": []

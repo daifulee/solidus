@@ -1,9 +1,9 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-23_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-24_v0.1.csv",
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "pages": {
   "archive.html": {
    "edits": [
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "22f67f0394511f2caf58ac98b3f5e61d474a6c94323f382edd4ff73576bd93ac",
-   "sha256_new": "271718c4aae3057770840258497492512fe927d718b78e022d28d8f49910cbd0"
+   "sha256_old": "00fbc8aa6785714736404be7d16022ca4a513c1b69e526b64032cc16a4ccd4e1",
+   "sha256_new": "4b12c3db30da743f10be6d0d926195c3f9654456c6527bf8e07f276711915514"
   },
   "index.html": {
    "edits": [
@@ -46,7 +46,7 @@
     [
      30617,
      "10.4",
-     "1.9"
+     "0.0"
     ],
     [
      31037,
@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "93a904e4a490e5a7e40704fe93865c0a3396457d6251f59fccf12981635278ec",
-   "sha256_new": "b5b6f3c3043cddba2e9eaa59f2648e9b9919e0e3b4b0882310da80c4c590736d"
+   "sha256_old": "19076cbd5ce9902d0dbfb2e2c3469643c7ead1c1f263e684676401514e4aa0e4",
+   "sha256_new": "080ae0c4c586da6db2a5eb799f0d05be544ff95f4e80c7baf3b5c299647f68a2"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "0e1cf3ac51e4ec80de0ed232141e9943a25d8aaeca9d1af8911f50c63d80ce5b",
-   "sha256_new": "76c17aa3ad3ca8d35a1921b40ce83b0e92d131d925a13e96aec2dc82dd7908af"
+   "sha256_old": "7a63d12ec659e5da250a0db2d74b37a12c57fce7dd7c19fa2bf69435a591821c",
+   "sha256_new": "cf885a2be810c434a58d247cc3a24a15ddacd17d0f49a7af9da79aa5bbe991ce"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "c1ea225e109e0f7f58215030e7b8cc857cf7c5dbf37dcad952e1d6c0f284a2d0",
-   "sha256_new": "659cac31971144134cca39b4bd8e65ee9000ab4dcb02f5d8898542e5eb5b0816"
+   "sha256_old": "d866bd3312c36259ea67f6cdd9aa3b5583c4897851274d14b80cbcc1fa64b02e",
+   "sha256_new": "60fe29386eaa7f9519a83fb65b5c35802f58c79aa795c869d1f495031ff6fe95"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "a4c669004d78cd9afa3fd50fefabb0b789104bdfc6b306b82569d1f832ab8b57",
-   "sha256_new": "8a9e8b9704bd13326e52de6c6c179549c5ea21d154fa59eec7f4c7d85720f004"
+   "sha256_old": "f22843d15175a15b28db86e9cb64e6e2a12f0d40222389322691e01857ccfc83",
+   "sha256_new": "ba43fcd723fcdf53dea6742b43848c829be57c684d930ec1e5e781951475ddb7"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "8665010d754f3dc1347e199250eb6ea9d9ce3fa102ce402eb19d594fe47451f8",
-   "sha256_new": "e12ea4f9bc60582207a645628b9fd3132828f0da0a5234288573393bd956949f"
+   "sha256_old": "823c53338ac5a3f1fad0cfc222aeda38a495106e9f859f10e1fe0f7d1333ba6e",
+   "sha256_new": "3ead903b563b36e9b2867e4b1dcb910ae735c613f9ba07802f8793f0a19a96d6"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "9070d93e6412eeac869f5e919eae5398676c319849bf00165d9fe2f9fb880341",
-   "sha256_new": "221afe93445df6bd4f4a749c26f66e56de2b7f3c5ebba24d3a34d2a2f6841d4a"
+   "sha256_old": "aebc3ec734419b0795b416b1a03fa2e41182f5c7aa8a966cb5fc99546c53f7bd",
+   "sha256_new": "f7659c0cd1eef23cc075de4fd9b05a51b8a880c2c50412e2c667caa9bf77bc18"
   },
   "stocks.html": {
    "edits": [
@@ -137,13 +137,13 @@
     ],
     [
      14513,
-     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-21 · 미국 종가 12-22 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
+     "<p class='meta' data-asof='1'>자료 기준일: QQQ 공시 12-22 · 미국 종가 12-23 · KRX 금·K-Top5TR = 카드 머리 날짜 · 수집 매일 08:30 KST · 쪽 날짜 = 생성일</p>",
      ""
     ],
     [
      15173,
      "12월 판정 입력 σ(Tech10 10종목) <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일은 12-08 비중으로 역산 · 같은 식의 QQQM 실제 종가 σ20 40.6% · σ60 31.9%(12-16, 01-04 판정부터 이 값)",
-     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 49일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-21 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
+     "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 49일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-22 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
     ],
     [
      16115,
@@ -151,30 +151,30 @@
      "<p class='jl' data-jl='1'><span class='jt'>판정값</span>카드의 <b>모델 비중</b> 하나뿐입니다. 총자산 대비 비율이고, QQQ 종목은 <span class='rl' data-t='QQQ 실제 보유 비중(회사 단위, 2027-01-04 판정부터 · 현재 목표는 12-08 판정(QTOP 기준))'><span class='ko'>QTOP 시가총액 비중</span></span>으로 정한 몫(N3, 월 1회 판정)에 QQQ 전체 몫을 곱한 값입니다. <span class='rt'>참고</span> 표시 값(수익률·RSI·변동성·복합 모멘텀·지지·저항)은 비중 계산에 쓰지 않습니다.</p>"
     ],
     [
-     37272,
+     37278,
      "매도 시 보유기간 과세분 = 배당소득으로 봄 · 세후 50% 할인 = <b>모델 가정(Commander 가정)</b>, 세법 확정 아님",
      "매도 시 보유기간 과세분 = 배당소득(50% 할인 가정)"
     ],
     [
-     41121,
-     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>45.84%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
+     41123,
+     "<p class='meta' data-q10sum='1'>상위 10 합계 <b>45.81%</b>(QQQ 전체 대비 · 공시 비중 단순 합)</p>",
      ""
     ],
     [
-     91427,
+     76859,
      "<div class='s' data-proxy='GOOGL' style='font-size:.72em;color:#8b949e;margin:2px 0'>가격·지표 = GOOGL 가격으로 대리 · QQQ 비중 = GOOGL+GOOG 회사 합산</div>",
      ""
     ],
     [
-     163978,
-     "<details class='mf' data-unv='1'><summary>미확인 소식 1건(날짜 미상·교차 확인 안 됨 · 비중에 안 씀)</summary><ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul></details>",
-     "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
+     185931,
+     "단기 강세 · QQQ 순위 상승 · <b>상장 후 관측 부족 · 장기 모멘텀 비교 제외</b> · 12-15 QQQ 공시 보유 확인(3.17%)",
+     "단기 강세 · QQQ 순위 상승"
     ]
    ],
-   "sha256_old": "a6de85ccc520dad1f3738c71cdcff65d388aaee9e4a0c670cecc4380023174ae",
-   "sha256_new": "344f5d1ed69dd6fe572382cd15b44132147e0499cfd5e56e18f08bc11091b8fe"
+   "sha256_old": "f63a68920c575b870113a93b5f488f5a437ba4bba57e14358bc8ceaba2e3d2a4",
+   "sha256_new": "ef64d9310e6c854ae6de58f885d73255141a6745693d15b4239371059cdd536d"
   },
-  "b/2026-12-23.html": {
+  "b/2026-12-24.html": {
    "edits": [
     [
      11095,
@@ -182,8 +182,8 @@
      ""
     ]
    ],
-   "sha256_old": "12ca5090a093a67f88ad389c3cec744e127ae6d3c14062f49158dff3b16ac215",
-   "sha256_new": "3e20bc206efe96860afd2d6c9562e4d6fc7000d739685de918ff53d916380f85"
+   "sha256_old": "b03d03fdf58680e791ae65183c763c0aedf7eb3b54ec94301a2c526219b04b4f",
+   "sha256_new": "f5e69bd3fb90348595bf1cc7674b66c1e6993ea9b5b1ac73d79bf52a966122ca"
   }
  },
  "sigma": {

@@ -1,21 +1,21 @@
 {
  "version": "ycline_v0.1",
  "generator": "0.9.7.48",
- "yc_json": "yc_2026-12-23_v0.1.json",
- "yc_sha256": "84b33076c732e27c22ec677cef028bbe1e75cf278ddc655c1fde5b168e5a98bb",
+ "yc_json": "yc_2026-12-24_v0.1.json",
+ "yc_sha256": "2e0e72e4a786adfb783ec1677c243cbe1368a3cd8f25d7e8c38f667613e2ae46",
  "state": "normal",
  "shape": "flat",
  "pages": {
   "index.html": {
    "edits": [
     [
-     97200,
-     "<p class='meta' data-ycline='1' style='margin:0 0 3px;font-size:12px;color:#e6edf3'>📐 장단기 금리차(10년−3개월, 21거래일 평균) +0.61%p · 63거래일 전보다 -0.30%p → <b>플래트닝</b> · 역전 아님(마지막 재정상화 경고 2026-02-03 끝) · 12-21 자료 · 정보용 · 판정·비중에 안 씀</p>",
+     96920,
+     "<p class='meta' data-ycline='1' style='margin:0 0 3px;font-size:12px;color:#e6edf3'>📐 장단기 금리차(10년−3개월, 21거래일 평균) +0.61%p · 63거래일 전보다 -0.30%p → <b>플래트닝</b> · 역전 아님(마지막 재정상화 경고 2026-02-03 끝) · 12-22 자료 · 정보용 · 판정·비중에 안 씀</p>",
      ""
     ]
    ],
-   "sha256_old": "ab64fba129ec4c8c8a06368a987b12a30ec4ead7b8226fefc7e5fbc0420c4d63",
-   "sha256_new": "7b7672e5c30c1e66072bc822dbc6c078d3cfc840c3e69a464d7b3a70082f3b3a"
+   "sha256_old": "2da4f61c62863d520e939fd8856accead75dbab04d4214037609fac24fc77216",
+   "sha256_new": "ef46c31d4027f64ff7bbf8104da294c5ab5a2e63b03e7619bc0c2e85741f9463"
   }
  }
 }
