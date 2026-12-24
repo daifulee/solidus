@@ -5,36 +5,36 @@
   "index.html": {
    "edits": [
     [
-     90304,
+     90321,
      "12-08 리밸런싱 비중",
      "12-08 판정 목표"
     ],
     [
-     92255,
+     92278,
      "12-08 리밸런싱 비중 + 다음 리밸런싱 예상",
      "12-08 판정 목표 + 지난 배분 후 변화"
     ],
     [
-     93723,
+     93746,
      "12-08 리밸런싱 비중",
      "12-08 판정 목표"
     ]
    ],
-   "sha256_old": "ec4560dda5eefb886a5c69c527fad6741fb0b2dd7091544d57b4095e41d50732",
-   "sha256_new": "b8437966eaeb50fb5add3a2bc462b8af746b30973c8a84481ace8b36c483e0bc"
+   "sha256_old": "5cb0c319bb43212601966cc1492fbff6ac1aa01cb1f85ff151a71296d46bfc6f",
+   "sha256_new": "5eff3adec7e93c4a44b3beae71136a51a9923166d56aeec746218dd7ee4ecd81"
   },
   "market.html": {
    "edits": [
     [
-     20687,
+     20711,
      "12-08 리밸런싱 비중",
      "12-08 판정 목표"
     ]
    ],
-   "sha256_old": "6c13fee3d33153142a9c127be6f773b7002985eb5fc62b79fbbb65d5edeacd4d",
-   "sha256_new": "7a63d12ec659e5da250a0db2d74b37a12c57fce7dd7c19fa2bf69435a591821c"
+   "sha256_old": "1304fc32472aae04601fecc602b9c71a9fa52656d1613c73bc68b8f8ac41a179",
+   "sha256_new": "8316aeb03eda81ebd0d9e774ec38bc51ec98a810c98fba53488c920ad26730da"
   },
-  "b/2026-12-24.html": {
+  "b/2026-12-25.html": {
    "edits": [
     [
      13006,
@@ -52,8 +52,8 @@
      "모델 현재 = 12-08 판정 목표에 그 뒤 시세 변동을 반영한 모델 보유"
     ]
    ],
-   "sha256_old": "0cc20f53b77097a52c7a28e1e61a3e24e95012798192810923b195dc539dabb4",
-   "sha256_new": "b03d03fdf58680e791ae65183c763c0aedf7eb3b54ec94301a2c526219b04b4f"
+   "sha256_old": "df46ebb7b4bca89b3d3f86869f6f40a3bd6468bee27fdd3ce55e6794306b6feb",
+   "sha256_new": "2c5deecba9e9c0c06221832345b837a2838676d785c6b1e61a278df513adfeae"
   }
  }
 }

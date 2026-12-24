@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "window": [
-  "2026-12-24",
-  "2026-12-31"
+  "2026-12-25",
+  "2027-01-01"
  ],
- "total": 1,
- "kept": 1,
+ "total": 2,
+ "kept": 2,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
   {
@@ -34,6 +34,15 @@
    "kind": "solidus",
    "score": null,
    "why": null
+  },
+  {
+   "date": "2027-01-01",
+   "conf": "추정",
+   "who": "Tech10",
+   "text": "다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상)",
+   "kind": "other",
+   "score": 0.8,
+   "why": "그 밖의 일정 · other 2 × Tech10 0.50 × 추정 0.8"
   }
  ],
  "dropped": []
