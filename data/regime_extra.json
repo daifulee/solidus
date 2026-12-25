@@ -1,7 +1,7 @@
 {
  "version": "regime_extra_v0.2",
  "fallback": [],
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "info_only": true,
  "note": "SOL-REGIME01 v0.9 산출물 그대로 · 정보용 · 비중에 안 씀 · 중요도는 결과를 본 뒤 등록(오염)",
  "importance": [
@@ -86,7 +86,7 @@
  "rs": {
   "provisional": {
    "month": "2026-12",
-   "RS": 0.19953,
+   "RS": 0.19686,
    "real_rate": 2.86,
    "d6_real_rate": 0.66
   },
@@ -119,7 +119,7 @@
   },
   "rs": {
    "path": "/mnt/project-files/solidus/runner/regime/v09_out/rs_monthly_v0.9.3.csv",
-   "sha256": "6a5e9abe73f3317cf7c1934455639949ccb4975e500d9306e36fc00f7886810b"
+   "sha256": "8041bf8ebab3e548fbdf7f119d4f171d099f17ffbf1106536e6e82a637ad09d8"
   },
   "current": {
    "path": "/mnt/project-files/solidus/runner/regime/v09_out/cycle_current_v0.9.7.csv",
@@ -127,7 +127,7 @@
   },
   "site": {
    "path": "/mnt/project-files/solidus/runner/regime/v09_out/regime_v09_site_v0.1.json",
-   "sha256": "72711d975a03f1abacdaa30ad24452221dc28f0fb70ab1a917ccd0bded092354"
+   "sha256": "14c55d5705635ad1da8e87ab989c8821998d159ad74e6c861516c1f0e682ec65"
   }
  }
 }

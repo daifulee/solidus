@@ -1,8 +1,8 @@
 {
  "version": "qqqmcard_v0.1",
  "generator": "0.9.7.27",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-25_v0.1.csv",
- "xsource": "data_ext/xsource/xsource_2026-12-25_v0.2.json",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-26_v0.1.csv",
+ "xsource": "data_ext/xsource/xsource_2026-12-26_v0.2.json",
  "pages": {
   "stocks.html": {
    "edits": [
@@ -17,8 +17,8 @@
      ""
     ]
    ],
-   "sha256_old": "e5ceec5a711ea0def17ad32bfdaa1b245074c8e6661bc96623e239a5b154282c",
-   "sha256_new": "568879f4e73df8dd4b1d2d3d8dd9f38514c118f5857ffca3ea6df2798475766e"
+   "sha256_old": "31d7dbff1847006f94050094ada5713913c631fef39bb5bbaf08c817d6a7a02e",
+   "sha256_new": "7f543cb7530a769b3c03472be4fba2cfa0775cc0545fa3f5a12ec6b16a6a011d"
   }
  },
  "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",

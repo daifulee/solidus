@@ -23,8 +23,8 @@
   "MF": false,
   "HY": false
  },
- "rs": 0.19953,
- "mf": -0.80326,
+ "rs": 0.19686,
+ "mf": -0.76263,
  "drivers": [
   "비트코인 약세",
   "달러 강세"
@@ -33,18 +33,18 @@
   "index.html": {
    "edits": [
     [
-     96556,
+     96538,
      "<p class='meta' data-rgfwd3='1' style='margin:0 0 3px;font-size:12px;color:#c9d1d9'>📈 향후 3개월 S&P500 · 지표별 상승확률 61~83%(전체 평균 72.5~72.8%) · 평균과 뚜렷이 다른 지표 0/7 → 쏠림 없음 · 모형 밖 금리 +0.20(연구에서 뒤 3개월 약세가 관찰된 +1 문턱 아래) · 예측 아님(국면 검정 채택 0)</p>",
      ""
     ],
     [
-     99006,
-     "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p><table data-rgaux='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>보조 지표</th><th style='text-align:right;padding:2px 6px;font-weight:400'>지금</th><th style='text-align:left;padding:2px 6px;font-weight:400'>경제 용어</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>모형 밖 금리</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.20</td><td style='padding:2px 6px;vertical-align:top'><b>금리 충격 작음</b> · 금리 움직임이 대부분 성장·물가로 설명됨</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>금융 여건</td><td style='padding:2px 6px;vertical-align:top' align='right'>-0.80</td><td style='padding:2px 6px;vertical-align:top'><b>금융 여건 조임 쪽</b> · 원인 비트코인 약세·달러 강세 <br><span style='color:#8b949e'>4군 신용 +0.01 · 달러 -1.07 · 기간 프리미엄 +0.10 · 비트코인 -1.36</span></td></tr><tr><td style='padding:2px 6px;vertical-align:top'>하이일드 스프레드</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.75%p (3.55% · 12-23)</td><td style='padding:2px 6px;vertical-align:top'><b>하이일드 넓어짐</b> · 투기등급 채권 웃돈이 늘어 신용 경계·위험 회피 쪽</td></tr></table>",
+     98988,
+     "<p class='meta' data-rgauxsum='1' style='margin:4px 0 0;font-size:12px;color:#e6edf3'>🔎 보조 · 금리 충격 작음, 금융 여건 조임 쪽(비트코인 약세·달러 강세), 하이일드 넓어짐(신용 경계)</p><table data-rgaux='1' style='width:100%;border-collapse:collapse;font-size:12px;color:#c9d1d9;margin:3px 0'><tr style='color:#8b949e'><th style='text-align:left;padding:2px 6px;font-weight:400'>보조 지표</th><th style='text-align:right;padding:2px 6px;font-weight:400'>지금</th><th style='text-align:left;padding:2px 6px;font-weight:400'>경제 용어</th></tr><tr><td style='padding:2px 6px;vertical-align:top'>모형 밖 금리</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.20</td><td style='padding:2px 6px;vertical-align:top'><b>금리 충격 작음</b> · 금리 움직임이 대부분 성장·물가로 설명됨</td></tr><tr><td style='padding:2px 6px;vertical-align:top'>금융 여건</td><td style='padding:2px 6px;vertical-align:top' align='right'>-0.76</td><td style='padding:2px 6px;vertical-align:top'><b>금융 여건 조임 쪽</b> · 원인 비트코인 약세·달러 강세 <br><span style='color:#8b949e'>4군 신용 +0.01 · 달러 -1.07 · 기간 프리미엄 +0.10 · 비트코인 -1.24</span></td></tr><tr><td style='padding:2px 6px;vertical-align:top'>하이일드 스프레드</td><td style='padding:2px 6px;vertical-align:top' align='right'>+0.75%p (3.55% · 12-23)</td><td style='padding:2px 6px;vertical-align:top'><b>하이일드 넓어짐</b> · 투기등급 채권 웃돈이 늘어 신용 경계·위험 회피 쪽</td></tr></table>",
      ""
     ]
    ],
-   "sha256_old": "fe011f0c82ea5261c08235dbd0888dbd3beaaaef0767eb4608c8d65f362dfaa0",
-   "sha256_new": "6d18c7cbd2a72e845d2d9f93f942ce985e295e3dba3ed5fc89f94f79edea69a4"
+   "sha256_old": "877fb9219428c2f4cd0c6a7e1fb3b7c7efd7fa9a4eb812334ed295e7d3223674",
+   "sha256_new": "63c30b819dc859b11be741da6607fc23d6fbe5cf2cf25decfbd947694d7dd184"
   }
  }
 }

@@ -5,23 +5,23 @@
   "index.html": {
    "edits": [
     [
-     29372,
+     29371,
      " ",
      " 45.9% → "
     ],
     [
-     29477,
+     29476,
      " ",
      " 22.0% → "
     ],
     [
-     29582,
+     29581,
      " ",
      " 22.0% → "
     ]
    ],
-   "sha256_old": "5eff3adec7e93c4a44b3beae71136a51a9923166d56aeec746218dd7ee4ecd81",
-   "sha256_new": "964be4130ecfc343518941f614fbbf8b93975f1d8ce02022abc8074012d13891"
+   "sha256_old": "6b0d7e67796f0fa659825a9246f8765b4ef9122dd107e5fdc694f7b4b2add91f",
+   "sha256_new": "e65bc6923edc4adb0b52e94721f37e793fb95b83fcd4cef13b555dafc84a99f2"
   }
  }
 }

@@ -5,13 +5,13 @@
   "index.html": {
    "edits": [
     [
-     88746,
+     88745,
      "<p class='meta' data-fxavg='1' style='margin:6px 0 2px;font-size:12.5px'>💵 원달러 <b>1,338.2</b>(12-24) · 1년 평균 1,433.6(<b style='color:#58a6ff'>−6.7%</b>) · 3년 평균 1,402.2(<b style='color:#58a6ff'>−4.6%</b>) <span class='tg' style='background:#2b2440;color:#c5b8ff'>참고용</span> <small style='color:#8b949e'>한국은행·FRED 교차 확인</small><br><small style='color:#8b949e'>목돈 환전 참고(박종훈 기준: 3년 평균 아래면 6~12개월 분할) · Solidus 환전 시점 연구 SOL-07·SOL-17은 기각, 리밸런싱 환전은 1회 전액 · 비중 계산에 안 씀</small></p>",
      ""
     ]
    ],
-   "sha256_old": "fabfd907f102cb846833d736c11f0fdedaf775fd372b8a23b2e80f4744cbe65f",
-   "sha256_new": "93d1e0095e65971dc01ea2474486bab8b4fa55ca651725216006f50dd62d1784"
+   "sha256_old": "1ccf84169c5997110c79c370fdc179ac766a6109f4aa020bf431f5d2f63a66c5",
+   "sha256_new": "67f86848aa247d8480d8e58c40dbd2edcd203cb3ee23096bfb4114dbcca0ab9b"
   },
   "schedule.html": {
    "edits": [
@@ -21,8 +21,8 @@
      ""
     ]
    ],
-   "sha256_old": "b997aead44e7456591172bc5a150430d93a4b484fc675e647fc70eb54b4635b8",
-   "sha256_new": "ade1e16d70874319daa13efc286b9b76daf4ecfe1078fe70fad1c132038639b1"
+   "sha256_old": "231a16a57bd8413b6e231773d65bd0dca2ce2e8829c3bf571d88931bdb07833e",
+   "sha256_new": "0333155d068791850d372057a9b60f191c594e5a84399520f3d543b483b46ff4"
   }
  }
 }

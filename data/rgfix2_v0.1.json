@@ -8,11 +8,11 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 7.4983,
+   "weight_pct": 7.5318,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 06:37 · 12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승 언론보도: Motley Fool",
+   "text": "2026-12-25 06:37 · 12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -22,11 +22,11 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 7.4983,
+   "weight_pct": 7.5318,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 06:59 · 12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승 언론보도: Motley Fool",
+   "text": "2026-12-24 06:59 · 12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -36,11 +36,11 @@
    ],
    "kind": "other",
    "ticker": "AAPL",
-   "weight_pct": 7.4983,
+   "weight_pct": 7.5318,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -50,11 +50,11 @@
    ],
    "kind": "other",
    "ticker": "MSFT",
-   "weight_pct": 5.1497,
+   "weight_pct": 5.1957,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 06:37 · 12-24 MSFT +1.4%(466.63달러) · 메가캡 강세 언론보도: Motley Fool",
+   "text": "2026-12-25 06:37 · 12-24 MSFT +1.4%(466.63달러) · 메가캡 강세 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -64,11 +64,11 @@
    ],
    "kind": "other",
    "ticker": "MSFT",
-   "weight_pct": 5.1497,
+   "weight_pct": 5.1957,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 06:59 · 12-23 MSFT +0.3%(460.21달러) 언론보도: Motley Fool",
+   "text": "2026-12-24 06:59 · 12-23 MSFT +0.3%(460.21달러) 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -78,11 +78,11 @@
    ],
    "kind": "other",
    "ticker": "MSFT",
-   "weight_pct": 5.1497,
+   "weight_pct": 5.1957,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 MSFT +0.03%(458.91달러) · 장중 −0.5%(456.53달러)에서 회복 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 MSFT +0.03%(458.91달러) · 장중 −0.5%(456.53달러)에서 회복 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -92,11 +92,11 @@
    ],
    "kind": "other",
    "ticker": "NVDA",
-   "weight_pct": 5.1134,
+   "weight_pct": 5.125,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 07:04 · 12-24 엔비디아 +0.72%(141.83달러) · NYT \"스페이스X 2027년 엔비디아 칩 약 2,500억 달러 구매\" 보도 · 트럼프 칩 수출통제 법안 서명 예정 · 거래량 3개월 평균보다 약 48% 적음 언론보도: Motley Fool",
+   "text": "2026-12-25 07:04 · 12-24 엔비디아 +0.72%(141.83달러) · NYT \"스페이스X 2027년 엔비디아 칩 약 2,500억 달러 구매\" 보도 · 트럼프 칩 수출통제 법안 서명 예정 · 거래량 3개월 평균보다 약 48% 적음 언론보도: Motley Fool · 확인",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -106,11 +106,11 @@
    ],
    "kind": "other",
    "ticker": "NVDA",
-   "weight_pct": 5.1134,
+   "weight_pct": 5.125,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 06:59 · 12-23 엔비디아 +4.4%(140.81달러) · 전날 수출통제법 급락 뒤 반등, 스페이스X 약 2,500억 달러 칩 계약 협의 보도 언론보도: Motley Fool",
+   "text": "2026-12-24 06:59 · 12-23 엔비디아 +4.4%(140.81달러) · 전날 수출통제법 급락 뒤 반등, 스페이스X 약 2,500억 달러 칩 계약 협의 보도 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -120,11 +120,11 @@
    ],
    "kind": "earnings",
    "ticker": "NVDA",
-   "weight_pct": 5.1134,
+   "weight_pct": 5.125,
    "in_top10": true,
-   "effect_pctp": 0.3068,
+   "effect_pctp": 0.3075,
    "keep": true,
-   "text": "2026-12-23 07:20 · 12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -134,11 +134,11 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 4.9678,
+   "weight_pct": 5.005,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 06:37 · 12-24 알파벳 C주(GOOG) +1.3%(289.20달러) · 커뮤니케이션 업종 +1.2%로 1위 언론보도: Motley Fool",
+   "text": "2026-12-25 06:37 · 12-24 알파벳 C주(GOOG) +1.3%(289.20달러) · 커뮤니케이션 업종 +1.2%로 1위 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -148,7 +148,7 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 4.9678,
+   "weight_pct": 5.005,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -162,7 +162,7 @@
    ],
    "kind": "other",
    "ticker": "GOOGL",
-   "weight_pct": 4.9678,
+   "weight_pct": 5.005,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
@@ -176,11 +176,11 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.452,
+   "weight_pct": 4.4457,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 06:37 · 12-24 AMZN +0.4%(274.21달러) 언론보도: Motley Fool",
+   "text": "2026-12-25 06:37 · 12-24 AMZN +0.4%(274.21달러) 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -190,11 +190,11 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.452,
+   "weight_pct": 4.4457,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 06:59 · 12-23 AMZN +0.1%(273.24달러) 언론보도: Motley Fool",
+   "text": "2026-12-24 06:59 · 12-23 AMZN +0.1%(273.24달러) 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -204,11 +204,11 @@
    ],
    "kind": "other",
    "ticker": "AMZN",
-   "weight_pct": 4.452,
+   "weight_pct": 4.4457,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 AMZN +1.2%(272.83달러) · 기술주 약세 속 상승 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 AMZN +1.2%(272.83달러) · 기술주 약세 속 상승 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -218,11 +218,11 @@
    ],
    "kind": "other",
    "ticker": "AVGO",
-   "weight_pct": 4.3035,
+   "weight_pct": 4.2687,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 07:04 · 12-24 브로드컴 −0.32%(398.38달러) · 지수 상승 속 약보합 언론보도: Motley Fool",
+   "text": "2026-12-25 07:04 · 12-24 브로드컴 −0.32%(398.38달러) · 지수 상승 속 약보합 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -232,11 +232,11 @@
    ],
    "kind": "other",
    "ticker": "AVGO",
-   "weight_pct": 4.3035,
+   "weight_pct": 4.2687,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 브로드컴 −2.71%(388.94달러) · 칩 수출통제법 통과로 반도체 약세 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 브로드컴 −2.71%(388.94달러) · 칩 수출통제법 통과로 반도체 약세 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -246,11 +246,11 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.6412,
+   "weight_pct": 3.6563,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 06:37 · 12-24 META +0.9%(736.89달러) · 커뮤니케이션 업종 +1.2%로 1위 언론보도: Motley Fool",
+   "text": "2026-12-25 06:37 · 12-24 META +0.9%(736.89달러) · 커뮤니케이션 업종 +1.2%로 1위 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -260,11 +260,11 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.6412,
+   "weight_pct": 3.6563,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 06:59 · 12-23 META −0.2%(730.22달러) · 지수 상승 속 약보합 언론보도: Motley Fool",
+   "text": "2026-12-24 06:59 · 12-23 META −0.2%(730.22달러) · 지수 상승 속 약보합 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -274,11 +274,11 @@
    ],
    "kind": "other",
    "ticker": "META",
-   "weight_pct": 3.6412,
+   "weight_pct": 3.6563,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 META +1.3%(732.04달러) · 기술주 약세 속 상승 언론보도: Motley Fool",
+   "text": "2026-12-23 07:20 · 12-22 META +1.3%(732.04달러) · 기술주 약세 속 상승 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -288,11 +288,11 @@
    ],
    "kind": "other",
    "ticker": "SPCX",
-   "weight_pct": 3.5479,
+   "weight_pct": 3.5358,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-25 07:04 · 12-24 스페이스X(SPCX) +0.15%(155.15달러) · NYT \"2027년 엔비디아 칩 약 2,500억 달러 구매 계획\" 보도 언론보도: Motley Fool",
+   "text": "2026-12-25 07:04 · 12-24 스페이스X(SPCX) +0.15%(155.15달러) · NYT \"2027년 엔비디아 칩 약 2,500억 달러 구매 계획\" 보도 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -302,11 +302,53 @@
    ],
    "kind": "other",
    "ticker": "SPCX",
-   "weight_pct": 3.5479,
+   "weight_pct": 3.5358,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-24 07:09 · 12-23 스페이스X(SPCX) +3.03%(154.91달러) · 엔비디아와 약 2,500억 달러 칩 계약 접근 보도 · 스타십 시험서 부스터·상단 모두 회수 · 에르스테 매수 상향 언론보도: Motley Fool",
+   "text": "2026-12-24 07:09 · 12-23 스페이스X(SPCX) +3.03%(154.91달러) · 엔비디아와 약 2,500억 달러 칩 계약 접근 보도 · 스타십 시험서 부스터·상단 모두 회수 · 에르스테 매수 상향 언론보도: Motley Fool · 확인 안 됨",
+   "page": "stocks.html",
+   "list": "q10n"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4852,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "2026-12-23 01:04 · 테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상 언론보도: Tesla Newswire",
+   "page": "stocks.html",
+   "list": "q10n"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4852,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "2026-12-25 06:37 · 12-24 TSLA −0.1%(393.52달러) · 지수 상승 속 보합 언론보도: Motley Fool · 확인 안 됨",
+   "page": "stocks.html",
+   "list": "q10n"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4852,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "2026-12-24 06:59 · 12-23 TSLA +0.5%(394.02달러) 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -316,81 +358,11 @@
    ],
    "kind": "other",
    "ticker": "MU",
-   "weight_pct": 3.5273,
+   "weight_pct": 3.4606,
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 00:42 · 12-22 마이크론 장중 −3.74%(770.08달러) · 칩 수출통제법 통과로 AI 칩과 짝을 이루는 메모리 중국 수요 간접 타격 우려 언론보도: Motley Fool",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "MU"
-   ],
-   "kind": "earnings",
-   "ticker": "MU",
-   "weight_pct": 3.5273,
-   "in_top10": true,
-   "effect_pctp": 0.2116,
-   "keep": true,
-   "text": "2026-12-19 06:46 · 12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복 언론보도: Motley Fool",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "MU"
-   ],
-   "kind": "earnings",
-   "ticker": "MU",
-   "weight_pct": 3.5273,
-   "in_top10": true,
-   "effect_pctp": 0.2116,
-   "keep": true,
-   "text": "2026-12-18 16:00 · 12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11% 언론보도: Gotrade",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "AMD"
-   ],
-   "kind": "other",
-   "ticker": "AMD",
-   "weight_pct": 3.5149,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
-   "text": "2026-12-25 07:04 · 12-24 AMD −1.34%(481.10달러) · 반도체 약세(필라델피아 반도체지수 −0.90%) 언론보도: Motley Fool",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "AMD"
-   ],
-   "kind": "other",
-   "ticker": "AMD",
-   "weight_pct": 3.5149,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 AMD −5.8%(475.64달러) · 칩 수출통제법 통과로 반도체 약세 언론보도: Motley Fool",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "AMD"
-   ],
-   "kind": "earnings",
-   "ticker": "AMD",
-   "weight_pct": 3.5149,
-   "in_top10": true,
-   "effect_pctp": 0.2109,
-   "keep": true,
-   "text": "2026-12-18 16:00 · AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세 언론보도: Gotrade · 확인 안 됨",
+   "text": "2026-12-23 00:42 · 12-22 마이크론 장중 −3.74%(770.08달러) · 칩 수출통제법 통과로 AI 칩과 짝을 이루는 메모리 중국 수요 간접 타격 우려 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   }
@@ -400,62 +372,62 @@
    "edits": [
     [
      37430,
-     "<p class='meta' data-qf='q10n'>카드 안 소식은 QQQ 영향 0.20%p 이상 소식만 · 규칙 qqq_impact_rules_v0.2 · 생략 24건(AAPL 3 · MSFT 3 · NVDA 2 · GOOGL 3 · AMZN 3 · AVGO 2 · META 3 · SPCX 2 · MU 1 · AMD 2)</p>",
+     "<p class='meta' data-qf='q10n'>카드 안 소식은 QQQ 영향 0.20%p 이상 소식만 · 규칙 qqq_impact_rules_v0.2 · 생략 25건(AAPL 3 · MSFT 3 · NVDA 2 · GOOGL 3 · AMZN 3 · AVGO 2 · META 3 · SPCX 2 · TSLA 3 · MU 1)</p>",
      ""
     ],
     [
-     61273,
+     61458,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     76144,
+     76340,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 MSFT +1.4%(466.63달러) · 메가캡 강세</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 MSFT +0.3%(460.21달러)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 MSFT +0.03%(458.91달러) · 장중 −0.5%(456.53달러)에서 회복</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 MSFT +1.4%(466.63달러) · 메가캡 강세</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 MSFT +0.3%(460.21달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 MSFT +0.03%(458.91달러) · 장중 −0.5%(456.53달러)에서 회복</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     90176,
-     "<ul class='q10n'><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험</a> <small>언론보도: Motley Fool</small></li></ul>",
-     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 엔비디아 +0.72%(141.83달러) · NYT &quot;스페이스X 2027년 엔비디아 칩 약 2,500억 달러 구매&quot; 보도 · 트럼프 칩 수출통제 법안 서명 예정 · 거래량 3개월 평균보다 약 48% 적음</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 엔비디아 +4.4%(140.81달러) · 전날 수출통제법 급락 뒤 반등, 스페이스X 약 2,500억 달러 칩 계약 협의 보도</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험</a> <small>언론보도: Motley Fool</small></li></ul>"
+     90371,
+     "<ul class='q10n'><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>",
+     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 엔비디아 +0.72%(141.83달러) · NYT &quot;스페이스X 2027년 엔비디아 칩 약 2,500억 달러 구매&quot; 보도 · 트럼프 칩 수출통제 법안 서명 예정 · 거래량 3개월 평균보다 약 48% 적음</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 엔비디아 +4.4%(140.81달러) · 전날 수출통제법 급락 뒤 반등, 스페이스X 약 2,500억 달러 칩 계약 협의 보도</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 엔비디아 −4.6%(134.93달러) · 칩 수출통제현대화법 하원 331:0 통과(상원 통과 뒤), 중국 매출·이익 위험</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     105056,
+     105248,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 알파벳 C주(GOOG) +1.3%(289.20달러) · 커뮤니케이션 업종 +1.2%로 1위</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 07:06 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/' rel='noopener'>12-23 알파벳 본문 289.42달러(−0.17%) · 시세표 C주(GOOG) 285.50달러(−0.2%)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/' rel='noopener'>12-22 알파벳 C주(GOOG) +0.1%(286.02달러) · 본문은 289.92달러 −0.08%로 시세표와 다름</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 알파벳 C주(GOOG) +1.3%(289.20달러) · 커뮤니케이션 업종 +1.2%로 1위</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 07:06 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/' rel='noopener'>12-23 알파벳 본문 289.42달러(−0.17%) · 시세표 C주(GOOG) 285.50달러(−0.2%)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/' rel='noopener'>12-22 알파벳 C주(GOOG) +0.1%(286.02달러) · 본문은 289.92달러 −0.08%로 시세표와 다름</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     119139,
+     119340,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AMZN +0.4%(274.21달러)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AMZN +0.1%(273.24달러)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AMZN +1.2%(272.83달러) · 기술주 약세 속 상승</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AMZN +0.4%(274.21달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AMZN +0.1%(273.24달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AMZN +1.2%(272.83달러) · 기술주 약세 속 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     134274,
+     134466,
      "",
-     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 브로드컴 −0.32%(398.38달러) · 지수 상승 속 약보합</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 브로드컴 −2.71%(388.94달러) · 칩 수출통제법 통과로 반도체 약세</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 브로드컴 −0.32%(398.38달러) · 지수 상승 속 약보합</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 브로드컴 −2.71%(388.94달러) · 칩 수출통제법 통과로 반도체 약세</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     149673,
+     149865,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 META +0.9%(736.89달러) · 커뮤니케이션 업종 +1.2%로 1위</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 META −0.2%(730.22달러) · 지수 상승 속 약보합</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 META +1.3%(732.04달러) · 기술주 약세 속 상승</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 META +0.9%(736.89달러) · 커뮤니케이션 업종 +1.2%로 1위</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 META −0.2%(730.22달러) · 지수 상승 속 약보합</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 META +1.3%(732.04달러) · 기술주 약세 속 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     155741,
+     155932,
      "",
-     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 스페이스X(SPCX) +0.15%(155.15달러) · NYT &quot;2027년 엔비디아 칩 약 2,500억 달러 구매 계획&quot; 보도</a> <small>언론보도: Motley Fool</small></li><li>2026-12-24 07:09 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/' rel='noopener'>12-23 스페이스X(SPCX) +3.03%(154.91달러) · 엔비디아와 약 2,500억 달러 칩 계약 접근 보도 · 스타십 시험서 부스터·상단 모두 회수 · 에르스테 매수 상향</a> <small>언론보도: Motley Fool</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 스페이스X(SPCX) +0.15%(155.15달러) · NYT &quot;2027년 엔비디아 칩 약 2,500억 달러 구매 계획&quot; 보도</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 07:09 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/' rel='noopener'>12-23 스페이스X(SPCX) +3.03%(154.91달러) · 엔비디아와 약 2,500억 달러 칩 계약 접근 보도 · 스타십 시험서 부스터·상단 모두 회수 · 에르스테 매수 상향</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     169988,
-     "<ul class='q10n'><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li></ul>",
-     "<ul class='q10n'><li>2026-12-23 00:42 · <a href='https://www.fool.com/investing/2026/12/22/why-micron-stock-dropped-on-tuesday/' rel='noopener'>12-22 마이크론 장중 −3.74%(770.08달러) · 칩 수출통제법 통과로 AI 칩과 짝을 이루는 메모리 중국 수요 간접 타격 우려</a> <small>언론보도: Motley Fool</small></li><li>2026-12-19 06:46 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/' rel='noopener'>12-18 마이크론 −6.22%(806.37달러) · 사상 최대 FQ1 매출 636억 달러에도 FQ2 가이던스(약 680억, 전기 대비 +7%) 둔화 우려 · 장중 −11%에서 회복</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>12-17 마이크론 +7.24%(859.81달러) 마감 뒤 실적 발표, 12-18 프리마켓 −7.11%</a> <small>언론보도: Gotrade</small></li></ul>"
+     170712,
+     "",
+     "<ul class='q10n'><li>2026-12-23 01:04 · <a href='https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026' rel='noopener'>테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상</a> <small>언론보도: Tesla Newswire</small></li><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 TSLA −0.1%(393.52달러) · 지수 상승 속 보합</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 TSLA +0.5%(394.02달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
-     184743,
-     "<ul class='q10n'><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>",
-     "<ul class='q10n'><li>2026-12-25 07:04 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/' rel='noopener'>12-24 AMD −1.34%(481.10달러) · 반도체 약세(필라델피아 반도체지수 −0.90%)</a> <small>언론보도: Motley Fool</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AMD −5.8%(475.64달러) · 칩 수출통제법 통과로 반도체 약세</a> <small>언론보도: Motley Fool</small></li><li>2026-12-18 16:00 · <a href='https://www.heygotrade.com/en/news/triple-witching-tonight-after-the-dows-1057-point-jump/' rel='noopener'>AMD 12-18 프리마켓 −3.84%(487.68달러) · 마이크론 실적 뒤 반도체 약세</a> <small>언론보도: Gotrade · 확인 안 됨</small></li></ul>"
+     184971,
+     "",
+     "<ul class='q10n'><li>2026-12-23 00:42 · <a href='https://www.fool.com/investing/2026/12/22/why-micron-stock-dropped-on-tuesday/' rel='noopener'>12-22 마이크론 장중 −3.74%(770.08달러) · 칩 수출통제법 통과로 AI 칩과 짝을 이루는 메모리 중국 수요 간접 타격 우려</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "ea9f582bad970c546aee6ffcb1113cf8c6d6d5b67f2de5accfa510c4f1b3afc1",
-   "sha256_new": "be27bf506d91093ca021d15448491b297165a56024ddd2b960de5be44a76a658"
+   "sha256_old": "2251215824bad44ce925d657ede39d690ab022276fcb52c3f03eebd115ecf6cf",
+   "sha256_new": "362f90fae5fd572cbfc9a3f9c2d6365da40587ec026d850454e1ed04643d2b2c"
   },
   "perf.html": {
    "edits": [
@@ -470,34 +442,29 @@
      "<p>※ 잠정 기준선 v0.5.3 · 원화 세후 · 청산 기준 · 이자·배당 50% 할인 · 해외주식 공제 0원(백테스트 가정) · 시작 1억원 · 승인 비용 · 선입선출 · "
     ]
    ],
-   "sha256_old": "80827e48fc7e898f5f088c8443370895af034c03606608bab49ef846569e8580",
-   "sha256_new": "31674eb3c5fe28257f431a2a984ffeef530cd1b495a27d4d04cd67bf24b7fd26"
+   "sha256_old": "59a5a04fd843f62029f0c2b1997b2ab02bbc15d714d33e770acbad53dad34890",
+   "sha256_new": "d4da08b06adc2e5ed3bbfc37807367a0d966dc40d3436dbda2c0ee7629c02ce1"
   },
   "schedule.html": {
    "edits": [
     [
      34004,
      "",
-     "<h2>🗓️ 7일 핵심 일정 <small style='font-size:.6em;font-weight:400'>12-25~01-01</small></h2><p class='meta' data-sel='2/2'>자산 변동 영향 점수 상위 2건 / 7일 안 2건(약 1/3) · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 항상 유지</p><ul class='wk'><li data-score='1.0' data-kind='other'><span class='tg' style='background:#3a1f1f;color:#ffb3b3'>미확인</span> <b>12-25</b> 공통 미국 휴장 · NYSE <span class='mlab' title='그 밖의 일정 · other 2 × 공통 1.00 × 미확인 0.5'>영향 1.0</span></li><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-29</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus 2026년 귀속 미국 주식 마지막 매도일 현지 결제 12-30 → 국내 12-31 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-31</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus K-GATE 12월 말 판정 OECD 한국 CLI 12월 판(수정이력) 3개월 변화 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='0.8' data-kind='other'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <b>01-01</b> QQQ 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상) 외부 원문 작성 당시 예상 · SOLIDUS 적용 예정 01-04 · 명세서 v <span class='mlab' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8'>영향 0.8</span></li></ul><p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 0건</p><p class='meta'>빠진 0건과 분류 근거·전체 목록은 아래 🗓️ 통합 일정에 그대로 있다 · 점수 규칙 schedule_impact_rules_v0.1.json</p>"
+     "<h2>🗓️ 7일 핵심 일정 <small style='font-size:.6em;font-weight:400'>12-26~01-02</small></h2><p class='meta' data-sel='1/1'>자산 변동 영향 점수 상위 1건 / 7일 안 1건(약 1/3) · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 항상 유지</p><ul class='wk'><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-29</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus 2026년 귀속 미국 주식 마지막 매도일 현지 결제 12-30 → 국내 12-31 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-31</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus K-GATE 12월 말 판정 OECD 한국 CLI 12월 판(수정이력) 3개월 변화 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='0.8' data-kind='other'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <b>01-01</b> QQQ 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상) 외부 원문 작성 당시 예상 · SOLIDUS 적용 예정 01-04 · 명세서 v <span class='mlab' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8'>영향 0.8</span></li></ul><p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 0건</p><p class='meta'>빠진 0건과 분류 근거·전체 목록은 아래 🗓️ 통합 일정에 그대로 있다 · 점수 규칙 schedule_impact_rules_v0.1.json</p>"
     ],
     [
-     40524,
-     "\n<p class='meta' data-core-rule='1'>★ 핵심 = 12-25~01-01 7일 안 일정 중 자산 변동 영향 점수 상위 약 1/3 · 종목 일정은 QQQ 영향 0.20%p 이상만 · ★ 2건 · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 늘 표시 · 규칙 schedule_impact_rules_v0.1.json</p>",
+     41826,
+     "\n<p class='meta' data-core-rule='1'>★ 핵심 = 12-26~01-02 7일 안 일정 중 자산 변동 영향 점수 상위 약 1/3 · 종목 일정은 QQQ 영향 0.20%p 이상만 · ★ 1건 · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 늘 표시 · 규칙 schedule_impact_rules_v0.1.json</p>",
      ""
     ],
     [
-     41989,
-     " <span class='mlab' data-core='1.0' title='그 밖의 일정 · other 2 × 공통 1.00 × 미확인 0.5' style='color:#f2cc60'>★ 핵심 · 영향 1.0</span>",
-     ""
-    ],
-    [
-     44130,
+     45308,
      " <span class='mlab' data-core='0.8' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8' style='color:#f2cc60'>★ 핵심 · 영향 0.8</span>",
      ""
     ]
    ],
-   "sha256_old": "603935d33f2d1bade286d77cbf3d185db16f9fa094a5c15f268137e50445ae42",
-   "sha256_new": "52e7468aea8fceefa1f4299e6ecba9ae9401078c12356a2b513e0675836bbe94"
+   "sha256_old": "747883ee4f44dcbfaf7a674140b9938b65061c6cea40c7b9aac287bd73ae123b",
+   "sha256_new": "96b0a0ed3de7863a5f6a5355666d412b313042a51d1b0fd05eebf6190a7cf53e"
   }
  }
 }

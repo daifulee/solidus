@@ -5,48 +5,48 @@
   "index.html": {
    "edits": [
     [
-     29455,
+     29454,
      "",
      "<div class='tgc'><span class='sg'>판정 비중 변경: <b style='color:#8b949e'>없음</b><span class=sp> ·</span></span> <span class='sg'>판정일 아님</span></div>"
     ],
     [
-     29531,
+     29530,
      "",
      "<div class='s' data-rbnote='1' style='font-size:.7em;color:#8b949e;margin:0 0 3px'>01-04 판정 규칙으로 돌린 추정: σ = 🇺🇸 QQQM 종가(12-16) σ20 40.6% · σ60 31.9% → QQQ 몫 39.4% · 매일 바뀜 · 매매 아님</div>"
     ],
     [
-     29970,
+     29969,
      "",
      "<p class='meta' data-usline='1' style='margin:4px 0 0;font-size:.72em'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 🇺🇸 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>"
     ],
     [
-     113988,
+     113970,
      "<details class='mf' data-rufold='1'><summary>읽는 법 · 숫자 단위</summary>",
      ""
     ],
     [
-     114445,
+     114427,
      "<p class='meta' data-rulegend='1' style='margin:3px 0 0;font-size:.72em;color:#8b949e;white-space:normal'>맨 위 = 최신 달 · 주황 = +(오름·금융 여건 좋음) · 파랑 = − · 진할수록 강함 · 노란 테두리 = 이번 달(잠정) · 정보용 · 비중에 안 씀 · 자세히 = <a href='regime.html'>🌐 시장 국면</a> 탭</p></details>",
      ""
     ],
     [
-     114702,
+     114684,
      "",
      "<div class='s'>맨 위 = 최신 달 · 주황 = +(오름·금융 여건 좋음) · 파랑 = − · 진할수록 강함 · 노란 테두리 = 이번 달(잠정) · 정보용 · 비중에 안 씀 · 자세히 = <a href='regime.html'>🌐 시장 국면</a> 탭</div>"
     ],
     [
-     126215,
+     126126,
      "매일 07:30 KST 예약(12-19부터, 12-11~12-18 08:30, 이전 평일 16:40)",
      "매일 08:30 KST 예약(12-11부터, 이전 평일 16:40)"
     ],
     [
-     128154,
+     128065,
      "(KST 기준 매일 07:30 갱신)",
      "(KST 기준 매일 08:30 갱신)"
     ]
    ],
-   "sha256_old": "553305f6bf7655bd1bc23293449dfa10b1ef66908ce5f9232acfde2dcf046108",
-   "sha256_new": "58b81665dbfd2f09f779ff8e5cc6bc45cea7b285af19265a12a5198099a09941"
+   "sha256_old": "f5f84d3849d52385937f64fc894d14dbd5e7f44de768e6f45a4fffa9e65b33b8",
+   "sha256_new": "3588b82c21d338c8f21fba339238c79a70dc7f399b416cd9a7c69e043d59f399"
   },
   "stocks.html": {
    "edits": [
@@ -61,19 +61,19 @@
      "→ QQQ 몫 = min(80%, 16% ÷ 40.6%) = <b>39.4%</b>(안 A 몫 안에서의 비율) × 안 A 몫 90%(K-GATE OFF면 90%) = 총자산 기준 <b>35.5%</b>(= 위 01-04 예상 · 대시보드 알약)"
     ]
    ],
-   "sha256_old": "568879f4e73df8dd4b1d2d3d8dd9f38514c118f5857ffca3ea6df2798475766e",
-   "sha256_new": "a9be695ce4499cf366c6d237506289bfb30499453d29437b47090c0b674b64d4"
+   "sha256_old": "7f543cb7530a769b3c03472be4fba2cfa0775cc0545fa3f5a12ec6b16a6a011d",
+   "sha256_new": "403c1c1de07e10840869f708c429ad525782b07b6d5fd22c69db9b1f75857cf1"
   },
-  "b/2026-12-25.html": {
+  "b/2026-12-26.html": {
    "edits": [
     [
-     13084,
+     13079,
      "",
      "<p class='meta' data-usline='1'>🇺🇸 QQQ: 모델은 2027-01-04 정기 판정 전까지 Tech10 10종목(12-08 리밸런싱 비중)을 보유 · 그 판정에서 🇺🇸 QQQM 한 종목으로 전환 예정(Commander 12-17 결정)</p>"
     ]
    ],
-   "sha256_old": "341f534a23afe34d68b5086c823b904ae51122f0da5f5b15456929b090afffcb",
-   "sha256_new": "cc1402d125f0513cc96654361d4045ff392395846208f8f5a8feb52552a068c3"
+   "sha256_old": "2d70772ffa4fa13897124c48ea83d392ac3550dd789552bcdf042234908a2381",
+   "sha256_new": "1100a25d68eb604ec5b789f1a514a120601e92d6e47bb042b6fb8f9df165f8e2"
   }
  }
 }

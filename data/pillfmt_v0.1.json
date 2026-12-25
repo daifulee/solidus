@@ -5,23 +5,23 @@
   "index.html": {
    "edits": [
     [
-     29069,
+     29068,
      "<span class='cp dn' data-cur='49.3' data-tgt='45.9'>QQQ 비중 49.3% <small>목표 45.9% (+3.4%p)</small></span>",
      "<span class='cp on'>QQQ ▲ +3.4%p <small>(목표 45.9%)</small></span>"
     ],
     [
-     29173,
+     29172,
      "<span class='cp on' data-cur='20.3' data-tgt='22.0'>달러 RP 비중 20.3% <small>목표 22.0% (−1.7%p)</small></span>",
      "<span class='cp dn'>달러 RP ▼ −1.7%p <small>(목표 22.0%)</small></span>"
     ],
     [
-     29279,
+     29278,
      "<span class='cp on' data-cur='20.3' data-tgt='22.0'>KRX 금 비중 20.3% <small>목표 22.0% (−1.7%p)</small></span>",
      "<span class='cp dn'>KRX 금 ▼ −1.7%p <small>(목표 22.0%)</small></span>"
     ]
    ],
-   "sha256_old": "102154395b8925cfc8f793705d206cd6dae64f35f8f225cf2caafe2ac78f09f1",
-   "sha256_new": "2f5bad759d9c37924212df46b52d1b3966cad7d3a28b2a58713ac150237d999c"
+   "sha256_old": "a76387e5306617ea3cef5e56bbe3980170b7362593b33719b41db594e3d7fb97",
+   "sha256_new": "c9484867c04243e759156da33a55760792b0eb7cf56eab9a41f53206341def07"
   }
  }
 }
