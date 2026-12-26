@@ -2,7 +2,7 @@
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
  "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-26_v0.1.csv",
- "qqqm_sha256": "755fd835d04006700e1e7a5920a276b9e8693caf11c8bc2e22d1d8edc17599e3",
+ "qqqm_sha256": "1492115d222c4b8cea124a24a98b94b8477f6a8d5726ae895c4fe19ea267a97a",
  "asof": "2026-12-24",
  "pages": {
   "archive.html": {
@@ -25,42 +25,42 @@
     ],
     [
      29452,
-     "01-04 판정 규칙으로 돌린 추정: σ = QQQM 종가(12-16) σ20 40.6% · σ60 31.9% → QQQ 몫 39.4% · 매일 바뀜 · 매매 아님",
+     "01-04 판정 규칙으로 돌린 추정: σ = QQQM 종가(12-24) σ20 29.3% · σ60 33.6% → QQQ 몫 47.6% · 매일 바뀜 · 매매 아님",
      "오늘 자료로 규칙을 돌린 추정 · 매일 바뀜 · 매매 아님"
     ],
     [
      29566,
-     "<span class='cp dn' data-last='45.9' data-exp='35.5'>QQQM 예상 <b>35.5%</b> <small>(−10.4%p)</small></span>",
+     "<span class='cp dn' data-last='45.9' data-exp='42.9'>QQQM 예상 <b>42.9%</b> <small>(−3.0%p)</small></span>",
      "<span class='cp on' data-last='45.9' data-exp='49.3'>QQQM 예상 <b>49.3%</b> <small>(+3.4%p)</small></span>"
     ],
     [
-     29671,
-     "<span class='cp on' data-last='22.0' data-exp='27.3'>달러 RP 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
+     29670,
+     "<span class='cp on' data-last='22.0' data-exp='23.6'>달러 RP 예상 <b>23.6%</b> <small>(+1.6%p)</small></span>",
      "<span class='cp dn' data-last='22.0' data-exp='20.3'>달러 RP 예상 <b>20.3%</b> <small>(−1.7%p)</small></span>"
     ],
     [
-     29776,
-     "<span class='cp on' data-last='22.0' data-exp='27.3'>KRX 금 예상 <b>27.3%</b> <small>(+5.3%p)</small></span>",
+     29775,
+     "<span class='cp on' data-last='22.0' data-exp='23.6'>KRX 금 예상 <b>23.6%</b> <small>(+1.6%p)</small></span>",
      "<span class='cp dn' data-last='22.0' data-exp='20.3'>KRX 금 예상 <b>20.3%</b> <small>(−1.7%p)</small></span>"
     ],
     [
-     30616,
-     "10.4",
+     30615,
+     "3.0",
      "0.0"
     ],
     [
-     31036,
-     "🇺🇸 QQQ 45.9% → <b>35.5%</b> (-10.4%p) · 🇺🇸 달러 RP 22.0% → <b>27.3%</b> (+5.3%p) · 🇰🇷 KRX 금 22.0% → <b>27.3%</b> (+5.3%p)",
+     31034,
+     "🇺🇸 QQQ 45.9% → <b>42.9%</b> (-3.0%p) · 🇺🇸 달러 RP 22.0% → <b>23.6%</b> (+1.6%p) · 🇰🇷 KRX 금 22.0% → <b>23.6%</b> (+1.6%p)",
      "🇺🇸 QQQ 45.9% → <b>49.3%</b> (+3.4%p) · 🇺🇸 달러 RP 22.0% → <b>20.3%</b> (-1.7%p) · 🇰🇷 KRX 금 22.0% → <b>20.3%</b> (-1.7%p)"
     ],
     [
-     34561,
-     " · 01-04부터 QQQM σ 40.6%",
+     34558,
+     " · 01-04부터 QQQM σ 33.6%",
      ""
     ]
    ],
-   "sha256_old": "5f18fa23a4e6e1e6e50d05bc0d97d728d8be62f47dcbaabe2ed54424d86c0670",
-   "sha256_new": "808ce940a5829d0c78f3ef7e76d5ba584f61062df54319b58865b92ad13a17cb"
+   "sha256_old": "b03f88e4196eedc5182ed71358a92a0e699aa39c3a26689e07f9b7231f4c6b25",
+   "sha256_new": "9e7b9d9ec65ed1cb3427e6966564594b82b33417545c22ae5f3d099fb82ad37f"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "83004430eb8256fbf7658b4e4c61f155d02ca8bfe1fff174d7924282e53ea1b7",
-   "sha256_new": "739e4a4590b5e5e36534e922c3de57e526f6116de29f4ab655eff04dbe502662"
+   "sha256_old": "4f5f0e0249618b9a01303a6cb24f4b0c965058712638cafd5d61993816eb9bcf",
+   "sha256_new": "4ea28cf34bdc0fe5a9aa15d07898eb63dccf959893ef2f2e2dd6b67542a220c9"
   },
   "method.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "ea66086924c05d21e957b8749e3f35a25db75b38e35a96b13d2d2e73d9fbf77c",
-   "sha256_new": "fbe9f0b8c47a23b2853e6f84e3e27d0f15876fd5dcae3070656c4daa9eb7bcf1"
+   "sha256_old": "6e50a595e21d2cf048bbdd6a278dd4584f99cc5ede52683354326b3d42abc202",
+   "sha256_new": "59a25f713f635c7bb94b984642dc8575e885718a35a35f5ba41ec8ef19b9bf47"
   },
   "stocks.html": {
    "edits": [
@@ -142,7 +142,7 @@
     ],
     [
      15173,
-     "12월 판정 입력 σ(Tech10 10종목) <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일은 12-08 비중으로 역산 · 같은 식의 QQQM 실제 종가 σ20 40.6% · σ60 31.9%(12-16, 01-04 판정부터 이 값)",
+     "12월 판정 입력 σ(Tech10 10종목) <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 53일은 12-08 비중으로 역산 · 같은 식의 QQQM 실제 종가 σ20 29.3% · σ60 33.6%(12-24, 01-04 판정부터 이 값)",
      "QQQ 포트폴리오 σ <span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span><span class='tg' style='background:#3a3112;color:#f2cc60'>명세상 역산</span> 60일 중 47일 역산 · 종목 안 비중 <span class='tg' style='background:#3a3112;color:#f2cc60'>대체</span>(<span class='rl' data-t='QQQ 구성 비중: 판정 사이 미사용(공시 12-24 확보 · 2027-01-04 판정부터)'><span class='ko'>QTOP 보유액 없음</span></span>)"
     ],
     [
@@ -177,7 +177,7 @@
     ]
    ],
    "sha256_old": "362f90fae5fd572cbfc9a3f9c2d6365da40587ec026d850454e1ed04643d2b2c",
-   "sha256_new": "811f4258666c20b31d7c13b268d8215a070ec1d988658656d9b600cfccde54a4"
+   "sha256_new": "11f4b9d70a723037eb718224ab88c4485c30925c0864d5caedd5a7c6520bee6b"
   },
   "b/2026-12-26.html": {
    "edits": [
@@ -187,14 +187,14 @@
      ""
     ]
    ],
-   "sha256_old": "1087ce54c968b1c731b1c7bd4a74ca87e09bf3ef81d1a1243e6369a86fddc15a",
-   "sha256_new": "1236a9bf9896e861e35570bb7ac3cc5dfa389e54887845fa7db18f0b086b89f4"
+   "sha256_old": "d31c7ca206eab5ae93da744dddab19b0be48965b971775d69de4b06267b29f49",
+   "sha256_new": "c6191662b7a310d42aa20062931deab19292ee7e11a1e1db60ff684bcaccb3cf"
   }
  },
  "sigma": {
-  "s20": 40.6108,
-  "s60": 31.8538,
-  "last": "2026-12-16",
-  "qqq_share": 39.3983
+  "s20": 29.3054,
+  "s60": 33.5816,
+  "last": "2026-12-24",
+  "qqq_share": 47.6452
  }
 }

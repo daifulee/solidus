@@ -10,33 +10,33 @@
      ""
     ],
     [
-     65205,
+     65202,
      "현재 비중 가상 낙폭",
      "모델 낙폭"
     ],
     [
-     66870,
+     66867,
      "Tech10 ",
      ""
     ],
     [
-     67329,
+     67326,
      "Tech10 ",
      ""
     ],
     [
-     124379,
+     124376,
      "Tech10",
      "QQQ"
     ],
     [
-     125380,
+     125377,
      "Tech10",
      "QQQ"
     ]
    ],
-   "sha256_old": "3588b82c21d338c8f21fba339238c79a70dc7f399b416cd9a7c69e043d59f399",
-   "sha256_new": "1ccf84169c5997110c79c370fdc179ac766a6109f4aa020bf431f5d2f63a66c5"
+   "sha256_old": "79ec70d1dc25b3dd3600be456cf6ffed534d12c02ba8806ed58491bcf5bcb338",
+   "sha256_new": "4f8ab78000159d0da7ce93412de3e919f7fbaa15d859c059bf9bb27b7cd9d982"
   },
   "schedule.html": {
    "edits": [
@@ -51,8 +51,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "e8b0e485855b65b0841fabf52e3800b505a359098b77b342bd0198874ab830ff",
-   "sha256_new": "231a16a57bd8413b6e231773d65bd0dca2ce2e8829c3bf571d88931bdb07833e"
+   "sha256_old": "ab221f1b984bc283ae1f06ce7e5973152aa3d2dd8de35b61e6c3df7060da823d",
+   "sha256_new": "59e2e31d480f05b2c59d738fce28494f3ec1a81918a91d10ee2a8cf86b738fbd"
   },
   "method.html": {
    "edits": [
@@ -120,8 +120,8 @@
      ""
     ]
    ],
-   "sha256_old": "151c1e939813675d0b6c8eb1f12f961ff5d0e43ba4fae44e93bf2102402215e5",
-   "sha256_new": "94aed3699f8dedce2ab391303bf4579af17d65cb7cc6ee2bdc7fb580e53657ef"
+   "sha256_old": "96f54f40e3455c84bcd9aa1536d2ecb819843b7d745359d7fbd87c46dcfc78e8",
+   "sha256_new": "7000a73c2680b9c58f5a1e7a4215dd31443419c03411148401580b6fa9de09c2"
   }
  },
  "hold": []
