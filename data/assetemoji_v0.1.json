@@ -170,33 +170,33 @@
      "KRX 금 웃돈 "
     ],
     [
-     123200,
+     123132,
      "🇺🇸 QQQ · 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상)",
      "QQQ · 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상)"
     ],
     [
-     123984,
+     123916,
      "🇰🇷 KTop5",
      "315930"
     ],
     [
-     124083,
+     124015,
      "🥇 KRX 금 1kg 종가 · 확정",
      "KRX 금 1kg 종가 · 확정"
     ],
     [
-     124379,
+     124311,
      "💵 달러 RP 대리 금리(SOFR) · 확정/참고용",
      "달러 RP 대리 금리(SOFR) · 확정/참고용"
     ],
     [
-     125157,
+     125089,
      "₩ 원화 현금 · 중단선(−45%)까지 45.0%p",
      "원화 현금 · 중단선(−45%)까지 45.0%p"
     ]
    ],
-   "sha256_old": "1e75a38dd8daf0fcd19609cb72e81c5e0905bbdbc53ca9d30111947d3f784c68",
-   "sha256_new": "778e76f4e6101d9aa7c898c79784ec3b2cd046abd57f8f7741eb68c64be8e034"
+   "sha256_old": "d04dcf0caa57e9ea80590cd1ff6f3fa742614c80c61f8a11e5c9f808e88d984f",
+   "sha256_new": "a431736077c75018dacbef760ed26f4e270b10f5ef3bced5104588bc2e60e82e"
   },
   "market.html": {
    "edits": [
@@ -356,8 +356,8 @@
      "315930"
     ]
    ],
-   "sha256_old": "4ea28cf34bdc0fe5a9aa15d07898eb63dccf959893ef2f2e2dd6b67542a220c9",
-   "sha256_new": "20fd2331987741f65af56018411ff967c3579f9847f7cf03ffbba29a4d7ca92d"
+   "sha256_old": "33c46d3ac18ece188457de6744d7799841f07c31902eb68ec1a522d3641dda2b",
+   "sha256_new": "a68c2c642814796ed272b1e01bd3d0bbb78de4dd7c6bba5061887cd4b95a2025"
   },
   "method.html": {
    "edits": [
@@ -761,8 +761,8 @@
      "QQQ"
     ]
    ],
-   "sha256_old": "59a25f713f635c7bb94b984642dc8575e885718a35a35f5ba41ec8ef19b9bf47",
-   "sha256_new": "ab221f1b984bc283ae1f06ce7e5973152aa3d2dd8de35b61e6c3df7060da823d"
+   "sha256_old": "d6b95b1e2ecdf5aa0465ab74dfefe7babdee436b8a2941f59aa16dff4d05d161",
+   "sha256_new": "7ff55fb01c8dc0c35e70ddfe87045a2339f23c88444f01c6e78a1cce76e88a63"
   },
   "stocks.html": {
    "edits": [
@@ -978,8 +978,8 @@
      "I1 RP T+1 민감도 · 달러 RP 약관"
     ]
    ],
-   "sha256_old": "c6191662b7a310d42aa20062931deab19292ee7e11a1e1db60ff684bcaccb3cf",
-   "sha256_new": "dc61ca228585feb08a6c22c24d606142dcaf518c8673b64dd633359c823832bf"
+   "sha256_old": "8e318c8d12001ad7d25d3feac00c3693eea699b99d9f4e093c59960095f293a5",
+   "sha256_new": "b5c9b94652839c079b27fcee4c476dd3af6698910cbea076550da74f3f93817f"
   }
  }
 }

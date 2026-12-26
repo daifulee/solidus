@@ -11,8 +11,8 @@
   {
    "date": "2026-12-29",
    "conf": "예정",
-   "who": null,
-   "text": null,
+   "who": "Solidus",
+   "text": "2026년 귀속 미국 주식 마지막 매도일",
    "kind": "solidus",
    "score": null,
    "why": null
@@ -20,8 +20,8 @@
   {
    "date": "2026-12-31",
    "conf": "예정",
-   "who": null,
-   "text": null,
+   "who": "Solidus",
+   "text": "K-GATE 12월 말 판정",
    "kind": "solidus",
    "score": null,
    "why": null

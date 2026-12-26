@@ -10,13 +10,13 @@
      "<ul class='cl2 bnw'><li data-bn='9.00'><span class='dd'>D+1<small>12-25</small></span><span><b>경제</b> · <a href='https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/' rel='noopener'>성탄절 미·런던 휴장 · 근원 PCE 3.4%·1월 추가 인상 확률 우세·미 10년물 약 5% · 12-28(월) 정상 거래 재개</a></span></li><li data-bn='2.50'><span class='dd'>D+2<small>12-24</small></span><span><b>경제</b> · <a href='https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026' rel='noopener'>미중 무역휴전 2027-07-10까지 연장(중국 상무부 확인) · 트럼프 &quot;AI 칩 대중 수출통제 법안 서명&quot; · 중국 희토류 등 대응 가능성</a></span></li></ul>"
     ],
     [
-     95739,
+     95671,
      "<h2 id='complete'>🧾 데이터 완결도",
      "<h2>🧾 데이터 완결도"
     ]
    ],
-   "sha256_old": "e3ad1a1741a7c30a7436a77e34b4c4fb77b4cda8346d11863637a5cde58243d9",
-   "sha256_new": "854bf25f6244dd304f04ede477c33243a090b1467339a6f3d62847cf8fd77ce6"
+   "sha256_old": "834dcb1e9c74fd66747f433dca931fa8021378d335c34c788d846ce5f8e2af41",
+   "sha256_new": "e2fe42584dd9dca52713582017e1a7d6949074dec3325abcfec1bcce29bb2394"
   },
   "schedule.html": {
    "edits": [
@@ -36,8 +36,8 @@
      "자료별 상태는 🧾 완결도 표"
     ]
    ],
-   "sha256_old": "917c0777559a58bf905ee79a4d83fc16bf8bb7c98b5fd8e2401b08c5d2028828",
-   "sha256_new": "90572ac021294b5cae10564d8deae6304484e6a8d5c9ec0e005e950e09cad4de"
+   "sha256_old": "e9bae8505f4da74967b6e2db5ae67de69ea942e9d0fc2e95b3fd2d5e9970bec6",
+   "sha256_new": "4a3ea370160f5b606b669cbe2dc3b2eea92dad95e9e50c4f39cd55bb71a80b63"
   },
   "regime.html": {
    "edits": [
