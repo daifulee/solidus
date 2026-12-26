@@ -1,8 +1,8 @@
 {
  "version": "ycline_v0.1",
  "generator": "0.9.7.48",
- "yc_json": "yc_2026-12-26_v0.1.json",
- "yc_sha256": "5eb34f52b85f118fd9dee6392948277b6f6a5745a16ec08ae67c654f0377834e",
+ "yc_json": "yc_2026-12-27_v0.1.json",
+ "yc_sha256": "2a484e0cd67e1837ba541213efc90bda4d5af720e4956d9c8108e9c8b76e3b23",
  "state": "normal",
  "shape": "flat",
  "pages": {
@@ -14,8 +14,8 @@
      ""
     ]
    ],
-   "sha256_old": "1a03a1a9c7c1eb46d6e2898e490a692bc20c90e5c4231b389195e57ad4a5f7d1",
-   "sha256_new": "c35e938ba63e5c07c985a5ece5f20bd78d0203031ec4f463f15e14b675868d15"
+   "sha256_old": "8ed8acc2447a794efded63be4a77572f72d3849fdbed7f57bab46444d6be25f3",
+   "sha256_new": "d348b6edb8ff50cf38671ada3c19da1ade2e97642c84681b25f579f0d29ae8c3"
   }
  }
 }

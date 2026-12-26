@@ -12,6 +12,20 @@
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
+   "text": "2026-12-27 00:38 · 애플 지난 회계연도 FCF 1,361억 달러, MSFT·META·알파벳·아마존 합계(약 615억 달러)의 약 2.2배 · 12-24 종가 345.67달러, 올해 +27.6% 언론보도: 24/7 Wall St. · 확인 안 됨",
+   "page": "stocks.html",
+   "list": "q10n"
+  },
+  {
+   "tickers": [
+    "AAPL"
+   ],
+   "kind": "other",
+   "ticker": "AAPL",
+   "weight_pct": 7.5318,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
    "text": "2026-12-25 06:37 · 12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
@@ -27,20 +41,6 @@
    "effect_pctp": 0.0,
    "keep": false,
    "text": "2026-12-24 06:59 · 12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승 언론보도: Motley Fool · 확인 안 됨",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "AAPL"
-   ],
-   "kind": "other",
-   "ticker": "AAPL",
-   "weight_pct": 7.5318,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
-   "text": "2026-12-23 07:20 · 12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -320,20 +320,6 @@
    "in_top10": true,
    "effect_pctp": 0.0,
    "keep": false,
-   "text": "2026-12-23 01:04 · 테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상 언론보도: Tesla Newswire",
-   "page": "stocks.html",
-   "list": "q10n"
-  },
-  {
-   "tickers": [
-    "TSLA"
-   ],
-   "kind": "other",
-   "ticker": "TSLA",
-   "weight_pct": 3.4852,
-   "in_top10": true,
-   "effect_pctp": 0.0,
-   "keep": false,
    "text": "2026-12-25 06:37 · 12-24 TSLA −0.1%(393.52달러) · 지수 상승 속 보합 언론보도: Motley Fool · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
@@ -349,6 +335,20 @@
    "effect_pctp": 0.0,
    "keep": false,
    "text": "2026-12-24 06:59 · 12-23 TSLA +0.5%(394.02달러) 언론보도: Motley Fool · 확인 안 됨",
+   "page": "stocks.html",
+   "list": "q10n"
+  },
+  {
+   "tickers": [
+    "TSLA"
+   ],
+   "kind": "other",
+   "ticker": "TSLA",
+   "weight_pct": 3.4852,
+   "in_top10": true,
+   "effect_pctp": 0.0,
+   "keep": false,
+   "text": "2026-12-23 01:04 · 테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상 언론보도: Tesla Newswire · 확인 안 됨",
    "page": "stocks.html",
    "list": "q10n"
   },
@@ -378,7 +378,7 @@
     [
      61458,
      "",
-     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 07:20 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/' rel='noopener'>12-22 AAPL −0.1%(341.54달러) · 반도체 수출통제 법안 매도세 속 보합권</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-27 00:38 · <a href='https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/' rel='noopener'>애플 지난 회계연도 FCF 1,361억 달러, MSFT·META·알파벳·아마존 합계(약 615억 달러)의 약 2.2배 · 12-24 종가 345.67달러, 올해 +27.6%</a> <small>언론보도: 24/7 Wall St. · 확인 안 됨</small></li><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 AAPL +0.9%(345.67달러) · 미중 휴전 연장 반일장 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 AAPL +0.3%(342.43달러) · 다우 5만 돌파 반등장 속 소폭 상승</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ],
     [
      76340,
@@ -418,7 +418,7 @@
     [
      170712,
      "",
-     "<ul class='q10n'><li>2026-12-23 01:04 · <a href='https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026' rel='noopener'>테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상</a> <small>언론보도: Tesla Newswire</small></li><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 TSLA −0.1%(393.52달러) · 지수 상승 속 보합</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 TSLA +0.5%(394.02달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
+     "<ul class='q10n'><li>2026-12-25 06:37 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/' rel='noopener'>12-24 TSLA −0.1%(393.52달러) · 지수 상승 속 보합</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-24 06:59 · <a href='https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/' rel='noopener'>12-23 TSLA +0.5%(394.02달러)</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li><li>2026-12-23 01:04 · <a href='https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026' rel='noopener'>테슬라 4분기 인도 추정 도이체 49.5만·UBS 48.5만·모건스탠리 48.5만·골드만 51만 vs 컨센서스 약 47.7만 · 1-2 발표 예상</a> <small>언론보도: Tesla Newswire · 확인 안 됨</small></li></ul>"
     ],
     [
      184971,
@@ -426,8 +426,8 @@
      "<ul class='q10n'><li>2026-12-23 00:42 · <a href='https://www.fool.com/investing/2026/12/22/why-micron-stock-dropped-on-tuesday/' rel='noopener'>12-22 마이크론 장중 −3.74%(770.08달러) · 칩 수출통제법 통과로 AI 칩과 짝을 이루는 메모리 중국 수요 간접 타격 우려</a> <small>언론보도: Motley Fool · 확인 안 됨</small></li></ul>"
     ]
    ],
-   "sha256_old": "2251215824bad44ce925d657ede39d690ab022276fcb52c3f03eebd115ecf6cf",
-   "sha256_new": "362f90fae5fd572cbfc9a3f9c2d6365da40587ec026d850454e1ed04643d2b2c"
+   "sha256_old": "104e4db46ce720995e5c90be128ac5bcd8f31df13ade3b3d9ed29760587098e3",
+   "sha256_new": "2c4c3d3d346e4a6a33693542eb15f8ae4a87c464b2503ec6b2d54844cc1e274c"
   },
   "perf.html": {
    "edits": [
@@ -442,29 +442,29 @@
      "<p>※ 잠정 기준선 v0.5.3 · 원화 세후 · 청산 기준 · 이자·배당 50% 할인 · 해외주식 공제 0원(백테스트 가정) · 시작 1억원 · 승인 비용 · 선입선출 · "
     ]
    ],
-   "sha256_old": "59a5a04fd843f62029f0c2b1997b2ab02bbc15d714d33e770acbad53dad34890",
-   "sha256_new": "d4da08b06adc2e5ed3bbfc37807367a0d966dc40d3436dbda2c0ee7629c02ce1"
+   "sha256_old": "120a8021167a56c2c19a0940f1931b11b46d62ceda2ed2a07e05c8ff858d0e2b",
+   "sha256_new": "2bf1ecccd42135e340efd22762f836deaa81796925bba7fdf4100411619487a1"
   },
   "schedule.html": {
    "edits": [
     [
      34004,
      "",
-     "<h2>🗓️ 7일 핵심 일정 <small style='font-size:.6em;font-weight:400'>12-26~01-02</small></h2><p class='meta' data-sel='1/1'>자산 변동 영향 점수 상위 1건 / 7일 안 1건(약 1/3) · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 항상 유지</p><ul class='wk'><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-29</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus 2026년 귀속 미국 주식 마지막 매도일 현지 결제 12-30 → 국내 12-31 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-31</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus K-GATE 12월 말 판정 OECD 한국 CLI 12월 판(수정이력) 3개월 변화 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='0.8' data-kind='other'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <b>01-01</b> QQQ 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상) 외부 원문 작성 당시 예상 · SOLIDUS 적용 예정 01-04 · 명세서 v <span class='mlab' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8'>영향 0.8</span></li></ul><p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 0건</p><p class='meta'>빠진 0건과 분류 근거·전체 목록은 아래 🗓️ 통합 일정에 그대로 있다 · 점수 규칙 schedule_impact_rules_v0.1.json</p>"
+     "<h2>🗓️ 7일 핵심 일정 <small style='font-size:.6em;font-weight:400'>12-27~01-03</small></h2><p class='meta' data-sel='1/1'>자산 변동 영향 점수 상위 1건 / 7일 안 1건(약 1/3) · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 항상 유지</p><ul class='wk'><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-29</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus 2026년 귀속 미국 주식 마지막 매도일 현지 결제 12-30 → 국내 12-31 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='' data-kind='solidus'><span class='tg' style='background:#132c4a;color:#8cc4ff'>예정</span> <b>12-31</b> <svg class='ico' viewBox='0 0 64 64' role='img' aria-label='Solidus 금화' style='width:1.05em;height:1.05em;vertical-align:-0.16em;display:inline-block'><circle cx='32' cy='32' r='29' fill='#8a4f0b'/><circle cx='32' cy='30' r='27' fill='#f3bd40' stroke='#ffdf83' stroke-width='2'/><circle cx='32' cy='30' r='21' fill='#d89422' stroke='#a66014' stroke-width='2'/><path d='M40 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 16 3 16 12 0 4-4 7-8 7-4 0-7-2-9-5' fill='none' stroke='#fff0b0' stroke-width='5' stroke-linecap='round'/></svg> Solidus K-GATE 12월 말 판정 OECD 한국 CLI 12월 판(수정이력) 3개월 변화 · Solidus 규칙 <span class='mlab'>운용 필수</span></li><li data-score='0.8' data-kind='other'><span class='tg' style='background:#3a3112;color:#f2cc60'>추정</span> <b>01-01</b> QQQ 다음 N3 판정 · 3자산 모델 시작 (1월 첫 보고일 예상) 외부 원문 작성 당시 예상 · SOLIDUS 적용 예정 01-04 · 명세서 v <span class='mlab' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8'>영향 0.8</span></li></ul><p class='meta' data-qf='wk'>종목 일정은 QQQ 영향 0.20%p 이상만 · QQQ 비중 × 사건별 통상 변동(실적 6%·인수합병 6%·규제 4%·지수 재구성 3%, 가격 요약·의견·제품·배당 0, 통상 변동은 가정) · 규칙 qqq_impact_rules_v0.2 · 생략 0건</p><p class='meta'>빠진 0건과 분류 근거·전체 목록은 아래 🗓️ 통합 일정에 그대로 있다 · 점수 규칙 schedule_impact_rules_v0.1.json</p>"
     ],
     [
-     41826,
-     "\n<p class='meta' data-core-rule='1'>★ 핵심 = 12-26~01-02 7일 안 일정 중 자산 변동 영향 점수 상위 약 1/3 · 종목 일정은 QQQ 영향 0.20%p 이상만 · ★ 1건 · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 늘 표시 · 규칙 schedule_impact_rules_v0.1.json</p>",
+     41689,
+     "\n<p class='meta' data-core-rule='1'>★ 핵심 = 12-27~01-03 7일 안 일정 중 자산 변동 영향 점수 상위 약 1/3 · 종목 일정은 QQQ 영향 0.20%p 이상만 · ★ 1건 · 점수 = 사건 종류 기본점 × 범위(공통 1 · 참고 0.5 · 종목 = 모델 비중 ÷ 최대 종목 비중) × 확실성(확정 1 · 추정 0.8 · 미확인 0.5) · Solidus 운용 일정은 늘 표시 · 규칙 schedule_impact_rules_v0.1.json</p>",
      ""
     ],
     [
-     45308,
+     45171,
      " <span class='mlab' data-core='0.8' title='그 밖의 일정 · other 2 × QQQ 0.50 × 추정 0.8' style='color:#f2cc60'>★ 핵심 · 영향 0.8</span>",
      ""
     ]
    ],
-   "sha256_old": "4a3ea370160f5b606b669cbe2dc3b2eea92dad95e9e50c4f39cd55bb71a80b63",
-   "sha256_new": "82783f7277666cc7b4abfea61873ab0f05c5e26a419d15a0d73d8cff05c9e9b3"
+   "sha256_old": "33f49f4ba1ee7b67bb6a997a0420b997150d31ed03bd679d4a9a39f8eb6a6d2b",
+   "sha256_new": "daa28dffeeff0c622975fd672cba3622c939395df40fa52344093f9a671941e0"
   }
  }
 }

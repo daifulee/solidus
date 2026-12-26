@@ -1,7 +1,7 @@
 {
  "version": "qqqmexp_v0.1",
  "generator": "0.9.7.21",
- "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-26_v0.1.csv",
+ "qqqm_prices": "data_ext/qqqm/qqqm_2026-12-27_v0.1.csv",
  "qqqm_sha256": "1492115d222c4b8cea124a24a98b94b8477f6a8d5726ae895c4fe19ea267a97a",
  "asof": "2026-12-24",
  "pages": {
@@ -13,8 +13,8 @@
      ""
     ]
    ],
-   "sha256_old": "e68066e6034e8e601aaa8e51c8e89d852a8662587bb52fdefae5b1495ad74fe6",
-   "sha256_new": "30a95b84bd5a96ac9f054885a5fc1db58e2c07bc40aa029efb7a988e2a3bfd69"
+   "sha256_old": "42bf28b474601d3ea7834090756afb24990d9e3afa52cfe647fe2a2a3f2930fb",
+   "sha256_new": "e8e5f134749ba6b2d73e3b43f087b58b04083aacb9b6f5324927fab4c967d5c0"
   },
   "index.html": {
    "edits": [
@@ -59,8 +59,8 @@
      ""
     ]
    ],
-   "sha256_old": "a3d5d17cd3c17d4102a8028e5d5fceda1934e513e8016a1cf3e9b9e86b3dada0",
-   "sha256_new": "03a2f4a16602bd6b058182cb6e01ce3aae99724358f99187cae633b933c268e2"
+   "sha256_old": "aaa3e2502aff61ceea0f4e0f594634adcaf81a4c1d087c5abddcc41d7bfdb584",
+   "sha256_new": "8a398afd9838648ce2a97f64da16e1ddd6e4629827b4bbbe5181873e58791403"
   },
   "market.html": {
    "edits": [
@@ -70,8 +70,8 @@
      ""
     ]
    ],
-   "sha256_old": "43d86bea552393acb7ae73ec8e01d3101de221205693eb929957cc2e2cfd538b",
-   "sha256_new": "33c46d3ac18ece188457de6744d7799841f07c31902eb68ec1a522d3641dda2b"
+   "sha256_old": "d28dcbf9208d9086f79250fabfef139a5de45b38727d7f6e4951bbd43e2b41cd",
+   "sha256_new": "30b27d5a4ad16cd7126b5157eaa6747c78525a9a78947f41a9fe08be74375bc8"
   },
   "method.html": {
    "edits": [
@@ -92,8 +92,8 @@
      ""
     ]
    ],
-   "sha256_old": "d4da08b06adc2e5ed3bbfc37807367a0d966dc40d3436dbda2c0ee7629c02ce1",
-   "sha256_new": "8624c6852ef4afd712b405110894d54180d9de9d1110efe7129bab43316a8c38"
+   "sha256_old": "2bf1ecccd42135e340efd22762f836deaa81796925bba7fdf4100411619487a1",
+   "sha256_new": "92a95a6e66416b6f314661ea85ce291d020ff366274b4fdb9515e36ffba27bff"
   },
   "regime.html": {
    "edits": [
@@ -103,8 +103,8 @@
      ""
     ]
    ],
-   "sha256_old": "0c80064ab0394ef430a671d1202c3d2d92154d5ca05032bc5adc9c5a09429866",
-   "sha256_new": "e4b757b637fbab9159f142012296631942916138680f7e2cfa656afbe760653e"
+   "sha256_old": "29930ba8ea0bd5f5c433de1a5ede5a0b4412b82a95728d17ea28c17067dba057",
+   "sha256_new": "0c85d56a879b5a90d3f3d83017e08d65195d41702f016e1673edba5bfb2558f4"
   },
   "research.html": {
    "edits": [
@@ -114,8 +114,8 @@
      ""
     ]
    ],
-   "sha256_old": "2f627c916b72a38be7d9b99cc3abe0fa2f982df71f92ba5ab1b31c7e32816ec6",
-   "sha256_new": "1bdd9d017e465bd7d02059bed8b7d8e33d3cc9fd2255b0650cb9c15c4d41a2da"
+   "sha256_old": "8512bd7795ebe199eaf3749011c7dfbbc8eb264b26945d1513f3cf058f775a03",
+   "sha256_new": "5c99182aa6a5916cc2810069d7855158701e944a261b25ef1357c9603ca1770f"
   },
   "schedule.html": {
    "edits": [
@@ -125,8 +125,8 @@
      ""
     ]
    ],
-   "sha256_old": "fb4947370d737799ba3c5401d22e41496aee18ecd43fe2ebbc5545b2c487601d",
-   "sha256_new": "d6b95b1e2ecdf5aa0465ab74dfefe7babdee436b8a2941f59aa16dff4d05d161"
+   "sha256_old": "93ef94211bfa65ec4f176a141b22dbcfcecbc1d9a26113d79d5fb9ce6a4f94f8",
+   "sha256_new": "4b59ce776802b57dd46115fa84145d051fd386bc8b46559ce3f37b48aaf4dbc4"
   },
   "stocks.html": {
    "edits": [
@@ -176,10 +176,10 @@
      "단기 강세 · 이익 전망 상향"
     ]
    ],
-   "sha256_old": "362f90fae5fd572cbfc9a3f9c2d6365da40587ec026d850454e1ed04643d2b2c",
-   "sha256_new": "11f4b9d70a723037eb718224ab88c4485c30925c0864d5caedd5a7c6520bee6b"
+   "sha256_old": "2c4c3d3d346e4a6a33693542eb15f8ae4a87c464b2503ec6b2d54844cc1e274c",
+   "sha256_new": "0d226f7751788fc2f9e0e010b86041c256d4e13b7f1ed2e9050d2c69db7d619b"
   },
-  "b/2026-12-26.html": {
+  "b/2026-12-27.html": {
    "edits": [
     [
      11095,
@@ -187,8 +187,8 @@
      ""
     ]
    ],
-   "sha256_old": "8ae272f3d51b1c6263b6154c747020ad7c9f974b49d381767da9ba6363e4b309",
-   "sha256_new": "8e318c8d12001ad7d25d3feac00c3693eea699b99d9f4e093c59960095f293a5"
+   "sha256_old": "fa1afcaff56d84df9bf6f80e7ab8f74a9192c70bc78b22042bb932d782ac8b94",
+   "sha256_new": "2921ab8f76fc87eebca917573f0cf099434362ea4c75601f40392abe6341a51f"
   }
  },
  "sigma": {

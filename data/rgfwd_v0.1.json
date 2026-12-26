@@ -1,7 +1,7 @@
 {
  "version": "rgfwd_v0.1",
  "generator": "0.9.7.38",
- "stats": "/mnt/attach/project-files/solidus/runner/data_ext/rgspark/rgspark_stats_2026-12-26_v0.2.json",
+ "stats": "/mnt/attach/project-files/solidus/runner/data_ext/rgspark/rgspark_stats_2026-12-27_v0.2.json",
  "pages": {
   "index.html": {
    "edits": [
@@ -51,8 +51,8 @@
      "칸 아래 비율 = 지금 방향일 때 과거 같은 3개월 S&amp;P500 방향(예측 아님)"
     ]
    ],
-   "sha256_old": "f92ef28331182eeea7018dfe98f95ee5c37b01c9c547f6d21577bb8dbc8818d3",
-   "sha256_new": "7a67184cf72c4d26511ac29c90c0cbecc85283e7ae0623c90365e4a8f0f10db6"
+   "sha256_old": "3c2eeecc1e2795edd6e91f2c0df2135ba81a19400fc168c48f8062039ca1ef26",
+   "sha256_new": "d89cfdad843d61eb2d5d40fcd61d743f842d11adddce9c5ddcb14f16a3117c34"
   }
  }
 }
