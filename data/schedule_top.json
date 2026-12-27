@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "window": [
-  "2026-12-27",
-  "2027-01-03"
+  "2026-12-28",
+  "2027-01-04"
  ],
- "total": 1,
- "kept": 1,
+ "total": 2,
+ "kept": 2,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
   {
@@ -34,6 +34,24 @@
    "kind": "other",
    "score": 0.8,
    "why": "그 밖의 일정 · other 2 × Tech10 0.50 × 추정 0.8"
+  },
+  {
+   "date": "2027-01-04",
+   "conf": "예정",
+   "who": "Solidus",
+   "text": "판정의 날 · SOLIDUS 적용 예정 · K-GATE 적용 · QQQ 안 A · 1월 10% 재설정",
+   "kind": "solidus",
+   "score": null,
+   "why": null
+  },
+  {
+   "date": "2027-01-04",
+   "conf": "미확인",
+   "who": "Ⓒ CSCO",
+   "text": "배당 $0.42 기준일 (지급 1-20)",
+   "kind": "dividend",
+   "score": 0.25,
+   "why": "배당 일정: 가격 영향 작음 · dividend 1 × CSCO 비중 3.6% ÷ 최대 7.1% 0.50 × 미확인 0.5"
   }
  ],
  "dropped": []

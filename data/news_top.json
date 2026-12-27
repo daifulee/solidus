@@ -1,39 +1,25 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "total": 37,
  "kept": 13,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
+   "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
    "target": "경제",
    "score": 10.0,
    "kind": "policy",
    "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+   "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
    "target": "경제",
-   "score": 5.0,
+   "score": 10.0,
    "kind": "policy",
-   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 미확인 0.5 × 시각 있음 1.0"
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/",
-   "target": "경제",
-   "score": 4.5,
-   "kind": "macro",
-   "why": "물가·고용 지표 · macro 9 × 경제 1.00 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309713",
-   "target": "KRX 금",
-   "score": 2.0,
-   "kind": "other",
-   "why": "기타 · other 2 × KRX 금 비중 20.3% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308727",
+   "url": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
@@ -47,18 +33,18 @@
    "why": "규제·입법 · reg 5 × PLTR 비중 3.3% ÷ 최대 종목 7.1% 0.47 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
-   "url": "https://financefeeds.com/pltr-stock-500-billion-valuation/",
-   "target": "PLTR",
-   "score": 1.17,
-   "kind": "reg",
-   "why": "규제·입법 · reg 5 × PLTR 비중 3.3% ÷ 최대 종목 7.1% 0.47 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309713",
    "target": "KRX 금",
    "score": 1.0,
    "kind": "other",
    "why": "기타 · other 2 × KRX 금 비중 20.3% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/",
+   "target": "경제",
+   "score": 1.0,
+   "kind": "price",
+   "why": "가격 움직임 · price 1 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
@@ -68,11 +54,18 @@
    "why": "기타 · other 2 × GOOGL 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308727",
+   "target": "KRX 금",
+   "score": 1.0,
+   "kind": "other",
+   "why": "기타 · other 2 × KRX 금 비중 20.3% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://fourweekmba.com/famous-stocks-christmas-eve-61-of-70-rose-iren-intel-34-beat-sp-500-fund/",
    "target": "MSFT",
    "score": 1.0,
    "kind": "other",
-   "why": "기타 · other 2 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+   "why": "기타 · other 2 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 날짜 미상 0.5"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
@@ -80,6 +73,13 @@
    "score": 0.97,
    "kind": "other",
    "why": "기타 · other 2 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 미확인 0.5 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://longbridge.com/news/309754133",
+   "target": "TSLA",
+   "score": 0.81,
+   "kind": "other",
+   "why": "기타 · other 2 × TSLA 비중 5.7% ÷ 최대 종목 7.1% 0.81 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
@@ -98,13 +98,13 @@
  ],
  "dropped": [
   {
-   "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026",
-   "target": "TSLA",
-   "score": 0.81,
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "target": "AMZN",
+   "score": 0.79,
    "kind": "other"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "url": "https://kalkine.com/news/general-news/is-apple-nasdaqaapl-still-the-best-magnificent-seven-stock-of-2026-with-a-gain-near-26",
    "target": "AMZN",
    "score": 0.79,
    "kind": "other"
@@ -116,13 +116,13 @@
    "kind": "other"
   },
   {
-   "url": "https://247wallst.com/investing/2026/12/20/cisco-stock-is-up-70-in-2026-and-just-passed-its-average-price-target/",
-   "target": "CSCO",
-   "score": 0.76,
-   "kind": "rating"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "target": "META",
+   "score": 0.74,
+   "kind": "other"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "url": "https://kalkine.com/news/general-news/is-apple-nasdaqaapl-still-the-best-magnificent-seven-stock-of-2026-with-a-gain-near-26",
    "target": "META",
    "score": 0.74,
    "kind": "other"
@@ -140,25 +140,31 @@
    "kind": "rating"
   },
   {
+   "url": "https://aktiencheck.de/en/artikel/cisco-aktie-rekordschluss-und-73-plus-wer-baut-die-datenautobahnen-der-ki",
+   "target": "CSCO",
+   "score": 0.5,
+   "kind": "price"
+  },
+  {
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "target": "MSFT",
    "score": 0.5,
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
-   "target": "GOOGL",
-   "score": 0.5,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+   "url": "https://kalkine.com/news/general-news/is-apple-nasdaqaapl-still-the-best-magnificent-seven-stock-of-2026-with-a-gain-near-26",
    "target": "MSFT",
    "score": 0.5,
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
+   "url": "https://kalkine.com/news/general-news/is-apple-nasdaqaapl-still-the-best-magnificent-seven-stock-of-2026-with-a-gain-near-26",
+   "target": "GOOGL",
+   "score": 0.5,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/",
    "target": "GOOGL",
    "score": 0.5,
    "kind": "price"
@@ -170,7 +176,7 @@
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+   "url": "https://kalkine.com/news/general-news/is-apple-nasdaqaapl-still-the-best-magnificent-seven-stock-of-2026-with-a-gain-near-26",
    "target": "AAPL",
    "score": 0.49,
    "kind": "price"
@@ -188,18 +194,6 @@
    "kind": "other"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-   "target": "AMZN",
-   "score": 0.4,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-   "target": "META",
-   "score": 0.37,
-   "kind": "price"
-  },
-  {
    "url": "https://openingbelldailynews.com/p/fortinet-cybersecurity-stocks-dec-25-2026",
    "target": "CRWD",
    "score": 0.28,
@@ -210,6 +204,12 @@
    "target": "CRWD",
    "score": 0.28,
    "kind": "other"
+  },
+  {
+   "url": "https://fourweekmba.com/ai-palantir-stock-pltr-up-17-1-percent-in-2026/",
+   "target": "PLTR",
+   "score": 0.23,
+   "kind": "price"
   },
   {
    "url": "https://www.marketbeat.com/instant-alerts/list-best-cybersecurity-stocks-to-watch-today-december-22nd-2026-12-22/",
@@ -230,16 +230,16 @@
    "kind": "index"
   },
   {
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450244.html",
+   "url": "https://www.etoday.co.kr/news/view/2665257",
    "target": "315930",
    "score": 0.0,
    "kind": "index"
   },
   {
-   "url": "https://view.asiae.co.kr/article/2026122316170084280",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm",
    "target": "315930",
    "score": 0.0,
-   "kind": "index"
+   "kind": "macro"
   }
  ]
 }
