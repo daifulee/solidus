@@ -1,7 +1,7 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "date": "2026-12-28",
- "generated": "2026-12-28 07:50",
+ "generated": "2026-12-28 12:11",
  "inputs": {
   "proposal": "proposal_2026-12-28_v0.5.json",
   "etf": "etf_315930_daily_v0.1.csv",
