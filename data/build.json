@@ -1,7 +1,7 @@
 {
- "version": "1.5",
+ "version": "1.6",
  "date": "2026-12-28",
- "generated": "2026-12-28 16:31",
+ "generated": "2026-12-28 16:44",
  "inputs": {
   "proposal": "proposal_2026-12-28_v0.5.json",
   "etf": "etf_315930_daily_v0.1.csv",
@@ -48,6 +48,7 @@
   "qqqm": "qqqm_2026-12-28_v0.1.csv",
   "fx_public": "fx_gate_public_2026-12-28_v1.0.3.json",
   "fx3y": "fx_usdkrw_bok_hist_3y_2026-12-28_v0.1.csv",
+  "us_events": "us_events_2026-12-28_v0.1.json",
   "qqq_hold": "qqq_holdings_2026-12-24_v0.1.csv",
   "tech10": null
  },
