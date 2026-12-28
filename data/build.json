@@ -1,7 +1,7 @@
 {
  "version": "1.2",
  "date": "2026-12-28",
- "generated": "2026-12-28 12:11",
+ "generated": "2026-12-28 13:54",
  "inputs": {
   "proposal": "proposal_2026-12-28_v0.5.json",
   "etf": "etf_315930_daily_v0.1.csv",
@@ -12,7 +12,7 @@
   "indices": "indices_2026-12-28_v0.1.csv",
   "eps": "eps_trend_2026-12-28_v0.1.csv",
   "ust": "ust_auction_2026-12-28_v0.1.json",
-  "xsource": "xsource_2026-12-28_v0.2.json",
+  "xsource": "xsource_2026-12-28_v0.3.json",
   "hy": "hy_oas_2026-12-28_v0.1.json",
   "hy12": "hy_oas_2026-12-28_v0.2.json",
   "yc": "yc_2026-12-28_v0.1.json",
