@@ -4,8 +4,8 @@
   "2026-12-28",
   "2027-01-04"
  ],
- "total": 2,
- "kept": 2,
+ "total": 0,
+ "kept": 0,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
   {
@@ -27,15 +27,6 @@
    "why": null
   },
   {
-   "date": "2027-01-01",
-   "conf": "미확인",
-   "who": "공통",
-   "text": "신정 휴장",
-   "kind": "other",
-   "score": 1.0,
-   "why": "그 밖의 일정 · other 2 × 공통 1.00 × 미확인 0.5"
-  },
-  {
    "date": "2027-01-04",
    "conf": "예정",
    "who": "Solidus",
@@ -43,15 +34,6 @@
    "kind": "solidus",
    "score": null,
    "why": null
-  },
-  {
-   "date": "2027-01-04",
-   "conf": "미확인",
-   "who": "Ⓒ CSCO",
-   "text": "배당 기준일 0.42달러 · 지급 1-20",
-   "kind": "dividend",
-   "score": 0.25,
-   "why": "배당 일정: 가격 영향 작음 · dividend 1 × CSCO 비중 3.6% ÷ 최대 7.1% 0.50 × 미확인 0.5"
   }
  ],
  "dropped": []
