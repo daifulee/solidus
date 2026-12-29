@@ -1,22 +1,13 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "window": [
-  "2026-12-29",
-  "2027-01-05"
+  "2026-12-30",
+  "2027-01-06"
  ],
  "total": 2,
  "kept": 2,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
-  {
-   "date": "2026-12-29",
-   "conf": "예정",
-   "who": "Solidus",
-   "text": "2026년 귀속 미국 주식 마지막 매도일",
-   "kind": "solidus",
-   "score": null,
-   "why": null
-  },
   {
    "date": "2026-12-31",
    "conf": "예정",

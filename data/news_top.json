@@ -1,178 +1,147 @@
 {
- "as_of": "2026-12-29",
- "total": 27,
- "kept": 9,
+ "as_of": "2026-12-30",
+ "total": 22,
+ "kept": 8,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "target": "경제",
+   "score": 6.0,
+   "kind": "fx",
+   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/29/10000-in-microsoft-stock-vs-10000-in-amazon-which-could-be-worth-more-by-2030/",
    "target": "MSFT",
-   "score": 8.0,
+   "score": 4.0,
    "kind": "earnings",
-   "why": "실적 · earnings 8 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "실적 · earnings 8 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
-   "target": "AMZN",
-   "score": 6.36,
+   "url": "https://www.fool.com/investing/2026/12/29/palantir-stock-is-up-about-twelvefold-in-3-years-here-s-what-i-think-it-will-be-worth-in-3-more/",
+   "target": "PLTR",
+   "score": 3.78,
    "kind": "earnings",
-   "why": "실적 · earnings 8 × AMZN 비중 5.6% ÷ 최대 종목 7.1% 0.80 × 확인 1.0 × 시각 있음 1.0"
+   "why": "실적 · earnings 8 × PLTR 비중 3.3% ÷ 최대 종목 7.1% 0.47 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-   "target": "MSFT",
-   "score": 3.0,
-   "kind": "index",
-   "why": "지수 흐름 · index 3 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
    "target": "경제",
    "score": 3.0,
    "kind": "index",
    "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-   "target": "AAPL",
-   "score": 2.92,
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312916",
+   "target": "KRX 금",
+   "score": 3.0,
+   "kind": "fx",
+   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × KRX 금 비중 20.2% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
+   "target": "MSFT",
+   "score": 3.0,
    "kind": "index",
-   "why": "지수 흐름 · index 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
+   "why": "지수 흐름 · index 3 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/",
-   "target": "경제",
-   "score": 2.0,
-   "kind": "other",
-   "why": "기타 · other 2 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "target": "GOOGL",
+   "score": 2.96,
+   "kind": "index",
+   "why": "지수 흐름 · index 3 × GOOGL 비중 7.0% ÷ 최대 종목 7.1% 0.99 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
-   "why": "기타 · other 2 × KRX 금 비중 20.4% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-   "target": "GOOGL",
-   "score": 1.99,
-   "kind": "other",
-   "why": "기타 · other 2 × GOOGL 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
-   "target": "AAPL",
-   "score": 1.95,
-   "kind": "other",
-   "why": "기타 · other 2 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
+   "why": "기타 · other 2 × KRX 금 비중 20.2% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
-   "url": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "target": "경제",
+   "score": 2.0,
+   "kind": "other"
+  },
+  {
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "target": "GOOGL",
+   "score": 1.97,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
+   "target": "AAPL",
+   "score": 1.95,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
+   "target": "AMZN",
+   "score": 1.6,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.gurufocus.com/news/9273100/tsla-q4-deliveries-preview-analysts-eye-482k495k-units",
    "target": "TSLA",
    "score": 1.6,
    "kind": "other"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-   "target": "META",
-   "score": 1.48,
-   "kind": "other"
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "target": "GOOGL",
-   "score": 1.0,
-   "kind": "price"
-  },
-  {
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "target": "경제",
-   "score": 1.0,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
-   "target": "GOOGL",
-   "score": 1.0,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311968",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=151326",
    "target": "KRX 금",
    "score": 1.0,
    "kind": "price"
   },
   {
-   "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
-   "target": "AAPL",
-   "score": 0.97,
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "target": "PANW",
+   "score": 0.83,
    "kind": "other"
   },
   {
-   "url": "https://kalkine.ca/news/retail/amazon-nasdaqamzn-inches-higher-as-nearly-2-billion-washington-satellite-build-out-draws-attention",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
    "target": "AMZN",
+   "score": 0.8,
+   "kind": "other"
+  },
+  {
+   "url": "https://tokenpost.com/news/investing/83575",
+   "target": "TSLA",
    "score": 0.8,
    "kind": "price"
   },
   {
-   "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
+   "url": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-29-2026/",
    "target": "META",
-   "score": 0.74,
+   "score": 0.73,
    "kind": "price"
   },
   {
-   "url": "https://aktiencheck.de/en/artikel/warum-faellt-cisco-aktie-heute-28-dezember-2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "target": "CRWD",
+   "score": 0.58,
+   "kind": "other"
+  },
+  {
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
    "target": "CSCO",
-   "score": 0.5,
+   "score": 0.52,
    "kind": "price"
   },
   {
-   "url": "https://news.jkn.co.kr/editions/english/post/1204831",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64486752/palantir-stock-nears-52-week-high-whats-going-on",
    "target": "PLTR",
    "score": 0.47,
    "kind": "price"
   },
   {
-   "url": "https://www.marketbeat.com/instant-alerts/list-cybersecurity-stocks-to-keep-an-eye-on-december-28th-2026-12-28/",
-   "target": "PANW",
-   "score": 0.41,
-   "kind": "price"
-  },
-  {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-   "target": "TSLA",
-   "score": 0.4,
-   "kind": "price"
-  },
-  {
-   "url": "https://news.jkn.co.kr/editions/english/post/1204898",
-   "target": "TSLA",
-   "score": 0.4,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.marketbeat.com/instant-alerts/list-cybersecurity-stocks-to-keep-an-eye-on-december-28th-2026-12-28/",
-   "target": "CRWD",
-   "score": 0.28,
-   "kind": "price"
-  },
-  {
-   "url": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
-   "target": "PANW",
-   "score": 0.1,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.g-enews.com/article/Economy/2026/12/202612281548455785923c501012_1",
-   "target": "315930",
-   "score": 0.0,
-   "kind": "index"
-  },
-  {
-   "url": "https://www.hankyung.com/article/2026122852446",
+   "url": "https://www.hankyung.com/article/2026122988096",
    "target": "315930",
    "score": 0.0,
    "kind": "index"
