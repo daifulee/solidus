@@ -1,150 +1,200 @@
 {
- "as_of": "2026-12-30",
- "total": 22,
- "kept": 8,
+ "as_of": "2026-12-31",
+ "total": 30,
+ "kept": 10,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "url": "https://en.sedaily.com/world/2026/12/31/dow-falls-below-50000-as-fed-weighs-big-step-rate-hike",
    "target": "경제",
-   "score": 6.0,
-   "kind": "fx",
-   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "score": 10.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://247wallst.com/investing/2026/12/29/10000-in-microsoft-stock-vs-10000-in-amazon-which-could-be-worth-more-by-2030/",
-   "target": "MSFT",
-   "score": 4.0,
-   "kind": "earnings",
-   "why": "실적 · earnings 8 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.fool.com/investing/2026/12/29/palantir-stock-is-up-about-twelvefold-in-3-years-here-s-what-i-think-it-will-be-worth-in-3-more/",
-   "target": "PLTR",
-   "score": 3.78,
-   "kind": "earnings",
-   "why": "실적 · earnings 8 × PLTR 비중 3.3% ÷ 최대 종목 7.1% 0.47 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
    "target": "경제",
    "score": 3.0,
    "kind": "index",
    "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312916",
-   "target": "KRX 금",
-   "score": 3.0,
-   "kind": "fx",
-   "why": "환율(달러 자산 원화 환산에 직접) · fx 6 × KRX 금 비중 20.2% ÷ 최대 종목 7.1% 1.00 × 미확인 0.5 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
-   "target": "MSFT",
-   "score": 3.0,
+   "url": "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day",
+   "target": "AAPL",
+   "score": 2.9,
    "kind": "index",
-   "why": "지수 흐름 · index 3 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "지수 흐름 · index 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "GOOGL",
-   "score": 2.96,
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "target": "AAPL",
+   "score": 2.9,
    "kind": "index",
-   "why": "지수 흐름 · index 3 × GOOGL 비중 7.0% ÷ 최대 종목 7.1% 0.99 × 확인 1.0 × 시각 있음 1.0"
+   "why": "지수 흐름 · index 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-30#update-wp:44313",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
    "why": "기타 · other 2 × KRX 금 비중 20.2% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313763",
+   "target": "KRX 금",
+   "score": 2.0,
+   "kind": "other",
+   "why": "기타 · other 2 × KRX 금 비중 20.2% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "target": "MSFT",
+   "score": 2.0,
+   "kind": "other",
+   "why": "기타 · other 2 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64507394/cisco-stock-hits-all-time-high-as-cybersecurity-concerns-lift-networking-stocks",
+   "target": "GOOGL",
+   "score": 1.95,
+   "kind": "other",
+   "why": "기타 · other 2 × GOOGL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "target": "GOOGL",
+   "score": 1.95,
+   "kind": "other",
+   "why": "기타 · other 2 × GOOGL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-consensus-481871-vehicles-16-8-gwh-storage-dec-30-2026",
+   "target": "TSLA",
+   "score": 1.62,
+   "kind": "other",
+   "why": "기타 · other 2 × TSLA 비중 5.7% ÷ 최대 종목 7.1% 0.81 × 확인 1.0 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "경제",
-   "score": 2.0,
-   "kind": "other"
-  },
-  {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "GOOGL",
-   "score": 1.97,
-   "kind": "other"
-  },
-  {
-   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
-   "target": "AAPL",
-   "score": 1.95,
-   "kind": "other"
-  },
-  {
-   "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
-   "target": "AMZN",
-   "score": 1.6,
-   "kind": "other"
-  },
-  {
-   "url": "https://www.gurufocus.com/news/9273100/tsla-q4-deliveries-preview-analysts-eye-482k495k-units",
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
    "target": "TSLA",
-   "score": 1.6,
+   "score": 1.62,
    "kind": "other"
   },
   {
-   "url": "https://www.tournews21.com/news/articleView.html?idxno=151326",
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "target": "AMZN",
+   "score": 1.58,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.fxleaders.com/news/2026/12/30/cloud-tax-copilot-skepticism-and-the-465-crucible-microsoft-tests-street-conviction-heading-into-2027/",
+   "target": "MSFT",
+   "score": 1.5,
+   "kind": "rating"
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/30/wall-street-sees-40-upside-in-amazon-heres-why/",
+   "target": "AMZN",
+   "score": 1.19,
+   "kind": "rating"
+  },
+  {
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-30#update-wp:44313",
+   "target": "MSFT",
+   "score": 1.0,
+   "kind": "other"
+  },
+  {
+   "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "target": "경제",
+   "score": 1.0,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=151416",
    "target": "KRX 금",
    "score": 1.0,
    "kind": "price"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "PANW",
-   "score": 0.83,
-   "kind": "other"
+   "url": "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day",
+   "target": "GOOGL",
+   "score": 0.97,
+   "kind": "price"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "AMZN",
-   "score": 0.8,
-   "kind": "other"
+   "url": "https://www.gurufocus.com/news/9275825/apple-aapl-stock-slips-near-50day-average-at-340",
+   "target": "AAPL",
+   "score": 0.97,
+   "kind": "price"
   },
   {
-   "url": "https://tokenpost.com/news/investing/83575",
+   "url": "https://247wallst.com/investing/2026/12/30/elon-musk-says-tesla-owners-are-the-happiest-after-a-consumer-reports-win-tesla-stock-has-dropped-15-this-year-as-fed-minutes-rattle-markets/",
    "target": "TSLA",
-   "score": 0.8,
-   "kind": "price"
-  },
-  {
-   "url": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-29-2026/",
-   "target": "META",
-   "score": 0.73,
-   "kind": "price"
-  },
-  {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-   "target": "CRWD",
-   "score": 0.58,
+   "score": 0.81,
    "kind": "other"
   },
   {
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+   "url": "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day",
+   "target": "META",
+   "score": 0.72,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64513204/meta-stock-slips-for-3rd-straight-day-whats-going-on",
+   "target": "META",
+   "score": 0.72,
+   "kind": "price"
+  },
+  {
+   "url": "https://en.sedaily.com/world/2026/12/31/dow-falls-below-50000-as-fed-weighs-big-step-rate-hike",
+   "target": "CRWD",
+   "score": 0.6,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64507394/cisco-stock-hits-all-time-high-as-cybersecurity-concerns-lift-networking-stocks",
    "target": "CSCO",
-   "score": 0.52,
+   "score": 0.53,
    "kind": "price"
   },
   {
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64486752/palantir-stock-nears-52-week-high-whats-going-on",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64516222/palantir-touches-record-high-as-defense-and-cybersecurity-stocks-defy-market-sell-off",
    "target": "PLTR",
-   "score": 0.47,
+   "score": 0.48,
    "kind": "price"
   },
   {
-   "url": "https://www.hankyung.com/article/2026122988096",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-30#update-wp:44313",
+   "target": "PANW",
+   "score": 0.43,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.benzinga.com/markets/equities/26/12/64516222/palantir-touches-record-high-as-defense-and-cybersecurity-stocks-defy-market-sell-off",
+   "target": "PANW",
+   "score": 0.43,
+   "kind": "price"
+  },
+  {
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-30#update-wp:44313",
+   "target": "CRWD",
+   "score": 0.3,
+   "kind": "price"
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612300141",
    "target": "315930",
    "score": 0.0,
-   "kind": "index"
+   "kind": "other"
+  },
+  {
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331838",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "fx"
   }
  ]
 }
