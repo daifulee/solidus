@@ -1,7 +1,7 @@
 {
- "version": "regime_extra_v0.2",
+ "version": "regime_extra_v0.3",
  "fallback": [],
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "info_only": true,
  "note": "SOL-REGIME01 v0.9 산출물 그대로 · 정보용 · 비중에 안 씀 · 중요도는 결과를 본 뒤 등록(오염)",
  "importance": [
@@ -67,28 +67,28 @@
   }
  ],
  "cycle": {
-  "month": "2026-12",
+  "month": "2027-01",
   "us": {
    "phase": "고조",
-   "L": 0.92861,
-   "Delta3": 0.13456,
-   "cli_obs_month": "2026-10",
+   "L": 0.93794,
+   "Delta3": 0.07359,
+   "cli_obs_month": "2026-11",
    "source": "final_lag2",
-   "slowing_months": 8
+   "slowing_months": 9
   },
   "kr": {
-   "month": "2026-12",
+   "month": "2027-01",
    "phase": "후퇴",
-   "L": 1.58719,
-   "Delta3": -0.7823
+   "L": 1.27882,
+   "Delta3": -0.89252
   }
  },
  "rs": {
   "provisional": {
    "month": "2026-12",
-   "RS": 0.22895,
-   "real_rate": 2.89,
-   "d6_real_rate": 0.69
+   "RS": 0.26137,
+   "real_rate": 2.9,
+   "d6_real_rate": 0.7
   },
   "confirmed": {
    "month": "2026-11",
@@ -99,14 +99,14 @@
   "reading": "높을수록 다음 3개월 시장 초과수익에 불리(관찰 확인, 채택 아님, 1표준편차당 −2.1%p)"
  },
  "mom": {
-  "month": "2026-11",
+  "month": "2027-01",
   "cell": "up",
-  "def": "시장 총수익 12-1개월(직전 11개월 누적, 한 달 건너뜀) 부호",
-  "proxy": false
+  "def": "S&P500 가격지수 12-1개월 부호(FRED SP500, 배당 제외 대리·정보용)",
+  "proxy": true
  },
  "age_months": {
   "cycle": 0,
-  "rs": 0
+  "rs": 1
  },
  "sources": {
   "importance": {
@@ -115,19 +115,19 @@
   },
   "cycle": {
    "path": "runner/regime/v09_out/cycle_phase_monthly_v0.9.7.csv",
-   "sha256": "e4447fd1119d99a1c904f812fc1af8c0e86eaf74b30d05696efcafded0bc0c88"
+   "sha256": "cfd09c48014482447f73a0fed7ebb877354b3c72a0c66631a119f74874a6ecdf"
   },
   "rs": {
    "path": "runner/regime/v09_out/rs_monthly_v0.9.3.csv",
-   "sha256": "4b75e1f5c338ab88cb6dd9dc6546c268381363c6a72f30487951b9e5f95e61f2"
+   "sha256": "d712a78b2a644c7c5b180b49d1fc606de8a6000a16596237678d84fd7029ebbe"
   },
   "current": {
    "path": "runner/regime/v09_out/cycle_current_v0.9.7.csv",
-   "sha256": "364e24663ec04d323b50cbf4a674fb875515f65252fdee9d15403dd9a03d1547"
+   "sha256": "9e8530135231f9bf2c69185f8ebe0ec419b3f437215794f72674ce0d242ff329"
   },
   "site": {
    "path": "runner/regime/v09_out/regime_v09_site_v0.1.json",
-   "sha256": "183c0953d12534c97f1b2ce69eba72f4ed7c54fce2f91222ab7946bdd1686b78"
+   "sha256": "51ea1929fd2936a82ee11b727bbd72bb48eae3ffb31ebcbf53223ba6fa00ce8d"
   }
  }
 }

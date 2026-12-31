@@ -1,7 +1,7 @@
 {
  "version": "regime_live_v0.1.3",
- "date": "2026-12-31",
- "generated_utc": "2026-12-30T23:09Z",
+ "date": "2027-01-01",
+ "generated_utc": "2026-12-31T22:51Z",
  "info_only": true,
  "note": "정보용 · 비중에 안 씀 (사전등록 검정 377개 중 채택 0)",
  "status": {
@@ -9,45 +9,45 @@
   "axis": "ok"
  },
  "price": {
-  "기준일": "2026-12-29",
+  "기준일": "2026-12-30",
   "사분면": {
    "값": "Q3",
    "뜻": "주가↓ 금리↑",
-   "연속_거래일": 37,
+   "연속_거래일": 38,
    "시작일": "2026-11-05"
   },
   "8국면": {
    "값": "Q3G↓",
-   "연속_거래일": 37,
+   "연속_거래일": 38,
    "시작일": "2026-11-05"
   },
   "16국면": {
    "값": "Q3G↓B↓",
-   "연속_거래일": 31,
+   "연속_거래일": 32,
    "시작일": "2026-11-13"
   },
   "추세점수": {
-   "S&P500": -0.2933,
-   "미10년물": 0.304,
-   "금": -1.4828,
-   "BTC": -0.8549
+   "S&P500": -0.3573,
+   "미10년물": 0.2178,
+   "금": -1.6245,
+   "BTC": -0.7252
   },
   "자료_기준일": {
-   "S&P500": "2026-12-29",
-   "미10년물(DGS10)": "2026-12-29",
-   "BTC(CBBTCUSD)": "2026-12-29",
-   "금(GC=F)": "2026-12-29",
+   "S&P500": "2026-12-30",
+   "미10년물(DGS10)": "2026-12-30",
+   "BTC(CBBTCUSD)": "2026-12-30",
+   "금(GC=F)": "2026-12-30",
    "시장폭(RSP/SPY) 마지막 완결 월": "2026-11-30",
    "필요한 시장폭 월": "2026-11-30",
-   "VIXCLS": "2026-12-29",
-   "BAA10Y": "2026-12-29",
-   "WRESBAL": "2026-12-23",
-   "WTREGEN": "2026-12-23",
-   "RRPONTSYD": "2026-12-30",
-   "WALCL": "2026-12-23",
+   "VIXCLS": "2026-12-30",
+   "BAA10Y": "2026-12-30",
+   "WRESBAL": "2026-12-30",
+   "WTREGEN": "2026-12-30",
+   "RRPONTSYD": "2026-12-31",
+   "WALCL": "2026-12-30",
    "NFCI": "2026-12-25",
    "DTWEXBGS": "2026-12-24",
-   "ICSA": "2026-12-19",
+   "ICSA": "2026-12-26",
    "거시 첫공개(NFP3/신규주문/산업생산) 마지막 월": {
     "nfp": "2026-12-31",
     "nord": "2026-12-31",
@@ -56,112 +56,78 @@
    "이익수정(OpenAP)": "2025-11-30"
   },
   "알림": [],
-  "input_csv": "regime_input_gold_breadth_2026-12-31.csv"
+  "input_csv": "regime_input_gold_breadth_2027-01-01.csv"
  },
  "axis": {
   "confirmed": {
-   "month": "2026-11",
-   "window": "realtime",
-   "provisional": false,
-   "G": 0.0884,
-   "Ia": 0.336,
-   "Ie": -0.2052,
-   "I": 0.095,
-   "LQ": 0.1033,
-   "MF": -0.6215,
-   "SE": -0.158,
-   "p": {
-    "goldilocks": 0.2474,
-    "reflation": 0.2879,
-    "stagflation": 0.25,
-    "disinfl": 0.2148
-   },
-   "top": "reflation",
-   "p_max": 0.2879,
-   "mixed": true,
-   "groups": {
-    "g_MF_cred": 0.0931,
-    "g_MF_usd": -0.704,
-    "g_MF_tp": -0.2315,
-    "g_MF_btc": -0.9624,
-    "g_SE_vol": -1.0091,
-    "g_SE_breadth": 0.7219,
-    "g_LQ_res": 0.1183,
-    "g_LQ_cb": -0.0766,
-    "g_LQ_loan": 0.1245,
-    "g_LQ_sloos": 0.0701
-   },
-   "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
-  },
-  "provisional": {
    "month": "2026-12",
    "window": "realtime",
-   "provisional": true,
+   "provisional": false,
    "G": 0.1464,
    "Ia": 0.6401,
-   "Ie": -1.0535,
-   "I": -0.1844,
+   "Ie": -0.9689,
+   "I": -0.1411,
    "LQ": 0.1099,
-   "MF": -0.8207,
-   "SE": 0.3671,
+   "MF": -0.559,
+   "SE": 0.3699,
    "p": {
-    "goldilocks": 0.3199,
-    "reflation": 0.2383,
-    "stagflation": 0.1886,
-    "disinfl": 0.2532
+    "goldilocks": 0.3104,
+    "reflation": 0.2478,
+    "stagflation": 0.1961,
+    "disinfl": 0.2457
    },
    "top": "goldilocks",
-   "p_max": 0.3199,
+   "p_max": 0.3104,
    "mixed": true,
    "groups": {
     "g_MF_cred": 0.01,
-    "g_MF_usd": -1.0938,
+    "g_MF_usd": -0.5193,
     "g_MF_tp": 0.027,
-    "g_MF_btc": -1.3049,
-    "g_SE_vol": -0.4331,
-    "g_SE_breadth": 0.8398,
+    "g_MF_btc": -1.149,
+    "g_SE_vol": -0.4129,
+    "g_SE_breadth": 0.8234,
     "g_LQ_res": 0.1839,
     "g_LQ_cb": -0.0533,
-    "g_LQ_loan": 0.0516,
+    "g_LQ_loan": 0.0514,
     "g_LQ_sloos": 0.07
    },
    "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
   },
-  "trail": [
-   {
-    "month": "2025-12",
-    "window": "realtime",
-    "provisional": false,
-    "G": -0.1072,
-    "Ia": -0.2014,
-    "Ie": -1.344,
-    "I": -0.7715,
-    "LQ": 0.4728,
-    "MF": -0.3097,
-    "SE": -0.1723,
-    "p": {
-     "goldilocks": 0.3566,
-     "reflation": 0.1007,
-     "stagflation": 0.1195,
-     "disinfl": 0.4232
-    },
-    "top": "disinfl",
-    "p_max": 0.4232,
-    "mixed": false,
-    "groups": {
-     "g_MF_cred": 0.1785,
-     "g_MF_usd": 0.2936,
-     "g_MF_tp": -0.3901,
-     "g_MF_btc": -1.0133,
-     "g_SE_vol": 0.19,
-     "g_SE_breadth": -0.4975,
-     "g_LQ_res": -0.1522,
-     "g_LQ_cb": 0.3081,
-     "g_LQ_loan": 0.5313,
-     "g_LQ_sloos": 0.4259
-    },
-    "label_ko": "약한 D(성장↓·물가↓) 침체"
+  "provisional": {
+   "month": "2027-01",
+   "window": "realtime",
+   "provisional": true,
+   "G": 0.1565,
+   "Ia": 0.6399,
+   "Ie": -1.2277,
+   "I": -0.2749,
+   "LQ": -0.0115,
+   "MF": -0.4404,
+   "SE": -0.0471,
+   "p": {
+    "goldilocks": 0.342,
+    "reflation": 0.2202,
+    "stagflation": 0.1715,
+    "disinfl": 0.2663
    },
+   "top": "goldilocks",
+   "p_max": 0.342,
+   "mixed": true,
+   "groups": {
+    "g_MF_cred": -0.0062,
+    "g_MF_usd": -0.1317,
+    "g_MF_tp": -0.0639,
+    "g_MF_btc": -1.0997,
+    "g_SE_vol": -0.3838,
+    "g_SE_breadth": 0.2435,
+    "g_LQ_res": 0.1095,
+    "g_LQ_cb": -0.2415,
+    "g_LQ_loan": 0.0259,
+    "g_LQ_sloos": 0.0699
+   },
+   "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
+  },
+  "trail": [
    {
     "month": "2026-01",
     "window": "realtime",
@@ -497,7 +463,7 @@
      "g_SE_breadth": 0.0797,
      "g_LQ_res": 0.0748,
      "g_LQ_cb": -0.0461,
-     "g_LQ_loan": 0.3565,
+     "g_LQ_loan": 0.3564,
      "g_LQ_sloos": 0.46
     },
     "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -531,7 +497,7 @@
      "g_SE_breadth": 0.7219,
      "g_LQ_res": 0.1183,
      "g_LQ_cb": -0.0766,
-     "g_LQ_loan": 0.1245,
+     "g_LQ_loan": 0.1244,
      "g_LQ_sloos": 0.0701
     },
     "label_ko": "중립 · O(성장↑·물가↑) 과열 쪽"
@@ -539,34 +505,68 @@
    {
     "month": "2026-12",
     "window": "realtime",
-    "provisional": true,
+    "provisional": false,
     "G": 0.1464,
     "Ia": 0.6401,
-    "Ie": -1.0535,
-    "I": -0.1844,
+    "Ie": -0.9689,
+    "I": -0.1411,
     "LQ": 0.1099,
-    "MF": -0.8207,
-    "SE": 0.3671,
+    "MF": -0.559,
+    "SE": 0.3699,
     "p": {
-     "goldilocks": 0.3199,
-     "reflation": 0.2383,
-     "stagflation": 0.1886,
-     "disinfl": 0.2532
+     "goldilocks": 0.3104,
+     "reflation": 0.2478,
+     "stagflation": 0.1961,
+     "disinfl": 0.2457
     },
     "top": "goldilocks",
-    "p_max": 0.3199,
+    "p_max": 0.3104,
     "mixed": true,
     "groups": {
      "g_MF_cred": 0.01,
-     "g_MF_usd": -1.0938,
+     "g_MF_usd": -0.5193,
      "g_MF_tp": 0.027,
-     "g_MF_btc": -1.3049,
-     "g_SE_vol": -0.4331,
-     "g_SE_breadth": 0.8398,
+     "g_MF_btc": -1.149,
+     "g_SE_vol": -0.4129,
+     "g_SE_breadth": 0.8234,
      "g_LQ_res": 0.1839,
      "g_LQ_cb": -0.0533,
-     "g_LQ_loan": 0.0516,
+     "g_LQ_loan": 0.0514,
      "g_LQ_sloos": 0.07
+    },
+    "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
+   },
+   {
+    "month": "2027-01",
+    "window": "realtime",
+    "provisional": true,
+    "G": 0.1565,
+    "Ia": 0.6399,
+    "Ie": -1.2277,
+    "I": -0.2749,
+    "LQ": -0.0115,
+    "MF": -0.4404,
+    "SE": -0.0471,
+    "p": {
+     "goldilocks": 0.342,
+     "reflation": 0.2202,
+     "stagflation": 0.1715,
+     "disinfl": 0.2663
+    },
+    "top": "goldilocks",
+    "p_max": 0.342,
+    "mixed": true,
+    "groups": {
+     "g_MF_cred": -0.0062,
+     "g_MF_usd": -0.1317,
+     "g_MF_tp": -0.0639,
+     "g_MF_btc": -1.0997,
+     "g_SE_vol": -0.3838,
+     "g_SE_breadth": 0.2435,
+     "g_LQ_res": 0.1095,
+     "g_LQ_cb": -0.2415,
+     "g_LQ_loan": 0.0259,
+     "g_LQ_sloos": 0.0699
     },
     "label_ko": "중립 · G(성장↑·물가↓) 골디락스 쪽"
    }
@@ -575,10 +575,18 @@
  "sources": {
   "fred_ok": 36,
   "fred_fail": [],
-  "alfred_new": [],
+  "alfred_new": [
+   "INDPRO@2026-12-31",
+   "CPIAUCSL@2026-12-31",
+   "PAYEMS@2026-12-31",
+   "UNRATE@2026-12-31",
+   "CPILFESL@2026-12-31",
+   "PCEPILFE@2026-12-31",
+   "CFNAI@2026-12-31"
+  ],
   "alfred_fail": [],
-  "gspc_last": "2026-12-30",
-  "rsp_spy_last": "2026-12-30",
+  "gspc_last": "2026-12-31",
+  "rsp_spy_last": "2026-12-31",
   "sp500_fallback": {
    "fred_sp500_http": "200",
    "used": false

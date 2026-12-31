@@ -1,22 +1,13 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "window": [
-  "2026-12-31",
-  "2027-01-07"
+  "2027-01-01",
+  "2027-01-08"
  ],
- "total": 2,
- "kept": 2,
+ "total": 3,
+ "kept": 3,
  "rules": "schedule_impact_rules_v0.1.json",
  "items": [
-  {
-   "date": "2026-12-31",
-   "conf": "예정",
-   "who": "Solidus",
-   "text": "K-GATE 12월 말 판정",
-   "kind": "solidus",
-   "score": null,
-   "why": null
-  },
   {
    "date": "2027-01-01",
    "conf": "확정",
@@ -43,6 +34,15 @@
    "kind": "other",
    "score": 2.0,
    "why": "그 밖의 일정 · other 2 × 공통 1.00 × 확정 1.0"
+  },
+  {
+   "date": "2027-01-08",
+   "conf": "확정",
+   "who": "공통",
+   "text": "미국 고용보고서(비농업 고용·실업률) · 12월분",
+   "kind": "jobs",
+   "score": 9.0,
+   "why": "고용: 금리 경로 · jobs 9 × 공통 1.00 × 확정 1.0"
   }
  ],
  "dropped": []
