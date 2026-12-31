@@ -1,7 +1,7 @@
 {
- "version": "1.8",
+ "version": "1.9",
  "date": "2027-01-01",
- "generated": "2027-01-01 07:53",
+ "generated": "2027-01-01 08:02",
  "inputs": {
   "proposal": "proposal_2027-01-01_v0.5.json",
   "etf": "etf_315930_daily_v0.1.csv",
@@ -52,11 +52,5 @@
   "qqq_hold": "qqq_holdings_2026-12-30_v0.1.csv",
   "tech10": null
  },
- "issues": [
-  {
-   "level": "warn",
-   "where": "index.rgb",
-   "what": "금융 여건 값이 자료끼리 다름(-0.4404 · -0.559) → 원인 생략"
-  }
- ]
+ "issues": []
 }
