@@ -1,36 +1,50 @@
 {
- "as_of": "2027-01-01",
- "total": 34,
- "kept": 12,
+ "as_of": "2027-01-02",
+ "total": 29,
+ "kept": 10,
  "rules": "news_impact_rules_v0.1.json",
  "items": [
   {
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+   "url": "https://www.thestandard.com.hk/finance/article/352517/US-stock-bull-market-under-pressure-as-2027-kicks-off",
    "target": "경제",
-   "score": 3.0,
-   "kind": "index",
-   "why": "지수 흐름 · index 3 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "score": 10.0,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.etoday.co.kr/news/view/2667545",
-   "target": "AAPL",
-   "score": 2.9,
-   "kind": "index",
-   "why": "지수 흐름 · index 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.daily25news.com/news/articleView.html?idxno=11153",
-   "target": "경제",
-   "score": 2.0,
-   "kind": "other",
-   "why": "기타 · other 2 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "url": "https://www.fool.com/investing/2027/01/01/10-stock-market-predictions-for-2027/",
+   "target": "GOOGL",
+   "score": 9.8,
+   "kind": "policy",
+   "why": "통화정책 결정 · policy 10 × GOOGL 비중 7.0% ÷ 최대 종목 7.1% 0.98 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.etoday.co.kr/news/view/2667545",
    "target": "MSFT",
+   "score": 3.0,
+   "kind": "index",
+   "why": "지수 흐름 · index 3 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://financebuzz.com/news/googl-gemini-breach-tpu-outlook",
+   "target": "GOOGL",
+   "score": 2.94,
+   "kind": "rating",
+   "why": "증권사 의견 · rating 3 × GOOGL 비중 7.0% ÷ 최대 종목 7.1% 0.98 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.marketbeat.com/articles/apple-heads-into-2027-with-strong-momentumand-an-even-higher-bar-to-clear/",
+   "target": "AAPL",
+   "score": 2.9,
+   "kind": "rating",
+   "why": "증권사 의견 · rating 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
+  },
+  {
+   "url": "https://www.sisa-news.com/news/article.html?no=282174",
+   "target": "경제",
    "score": 2.0,
    "kind": "other",
-   "why": "기타 · other 2 × MSFT 비중 7.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
+   "why": "기타 · other 2 × 경제 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314849",
@@ -40,163 +54,111 @@
    "why": "기타 · other 2 × KRX 금 비중 20.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797224",
+   "url": "https://www.newsis.com/view/NISX20261229_0003927286",
    "target": "KRX 금",
    "score": 2.0,
    "kind": "other",
    "why": "기타 · other 2 × KRX 금 비중 20.1% ÷ 최대 종목 7.1% 1.00 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://talkmarkets.com/article/mag-7-weekly-gemini-breach-tesla-probe-and-a-split-year-end-board",
+   "url": "https://www.trefis.com/stock/goog/articles/640403/own-alphabet-watch-its-cash-not-the-gemini-breach/2026-12-30",
    "target": "GOOGL",
    "score": 1.96,
    "kind": "other",
    "why": "기타 · other 2 × GOOGL 비중 7.0% ÷ 최대 종목 7.1% 0.98 × 확인 1.0 × 시각 있음 1.0"
   },
   {
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
-   "target": "AAPL",
-   "score": 1.94,
-   "kind": "other",
-   "why": "기타 · other 2 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.etoday.co.kr/news/view/2667545",
+   "url": "https://theevreport.com/tesla-q4-2026-delivery-consensus",
    "target": "TSLA",
    "score": 1.64,
    "kind": "other",
    "why": "기타 · other 2 × TSLA 비중 5.8% ÷ 최대 종목 7.1% 0.82 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://talkmarkets.com/article/mag-7-weekly-gemini-breach-tesla-probe-and-a-split-year-end-board",
-   "target": "TSLA",
-   "score": 1.64,
-   "kind": "outage",
-   "why": "서비스 장애 · outage 2 × TSLA 비중 5.8% ÷ 최대 종목 7.1% 0.82 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.etoday.co.kr/news/view/2667545",
-   "target": "META",
-   "score": 1.45,
-   "kind": "other",
-   "why": "기타 · other 2 × META 비중 5.1% ÷ 최대 종목 7.1% 0.72 × 확인 1.0 × 시각 있음 1.0"
-  },
-  {
-   "url": "https://www.tipranks.com/news/article/only-3-magnificent-seven-stocks-rose-in-2026-here-is-where-wall-street-sees-them-in-2027",
-   "target": "AAPL",
-   "score": 1.45,
-   "kind": "rating",
-   "why": "증권사 의견 · rating 3 × AAPL 비중 6.9% ÷ 최대 종목 7.1% 0.97 × 미확인 0.5 × 시각 있음 1.0"
   }
  ],
  "dropped": [
   {
-   "url": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-29-2026/",
-   "target": "META",
-   "score": 1.45,
+   "url": "https://www.mt.co.kr/world/2026/12/28/2026122808074071621",
+   "target": "TSLA",
+   "score": 1.64,
    "kind": "other"
   },
   {
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
-   "target": "MSFT",
-   "score": 1.0,
-   "kind": "other"
-  },
-  {
-   "url": "https://www.blockmedia.co.kr/archives/1185852",
+   "url": "https://www.fool.com/investing/2027/01/01/the-stock-market-is-flashing-a-rare-warning-heading-into-2027-here-s-what-history-says-could-happen-next/",
    "target": "경제",
-   "score": 1.0,
-   "kind": "other"
+   "score": 1.5,
+   "kind": "index"
   },
   {
-   "url": "https://tafs.uz/en/2027/01/01/us-stocks-fall-nearly-1-on-the-final-trading-day-of-2026",
+   "url": "https://247wallst.com/investing/2026/12/29/microsoft-stock-is-approaching-a-potential-turning-point-heres-what-comes-next/",
+   "target": "MSFT",
+   "score": 1.5,
+   "kind": "rating"
+  },
+  {
+   "url": "https://scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
    "target": "KRX 금",
    "score": 1.0,
+   "kind": "price"
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
+   "target": "AAPL",
+   "score": 0.97,
    "kind": "other"
   },
   {
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
-   "target": "GOOGL",
-   "score": 0.98,
-   "kind": "other"
-  },
-  {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
-   "target": "GOOGL",
-   "score": 0.98,
-   "kind": "other"
-  },
-  {
-   "url": "https://news.jkn.co.kr/editions/english/post/1217365",
+   "url": "https://www.mt.co.kr/world/2026/12/28/2026122808074071621",
    "target": "PLTR",
    "score": 0.96,
    "kind": "other"
   },
   {
-   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "url": "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
    "target": "TSLA",
    "score": 0.82,
    "kind": "other"
   },
   {
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+   "url": "https://www.ibtimes.com.au/amazon-shares-aws-growth-investment-debate-1882274",
    "target": "AMZN",
    "score": 0.79,
    "kind": "other"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
-   "target": "AMZN",
-   "score": 0.79,
-   "kind": "other"
-  },
-  {
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+   "url": "https://www.fool.com/investing/2027/01/01/10-stock-market-predictions-for-2027/",
    "target": "META",
    "score": 0.72,
-   "kind": "other"
+   "kind": "price"
   },
   {
-   "url": "https://www.marketbeat.com/instant-alerts/price-palantir-technologies-nasdaq-pltr-stock-price-down-11-heres-what-happened-2026-12-31/",
+   "url": "https://247wallst.com/investing/2026/12/29/prediction-palantirs-next-chapter-could-rewrite-its-wall-street-story/",
    "target": "PLTR",
    "score": 0.72,
    "kind": "rating"
   },
   {
-   "url": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30",
+   "url": "https://247wallst.com/investing/2026/12/27/ciscos-next-big-move-could-catch-wall-street-off-guard/",
    "target": "CSCO",
    "score": 0.52,
    "kind": "other"
   },
   {
-   "url": "https://247wallst.com/investing/2026/12/30/cisco-stock-finally-beat-its-dot-com-peak-sort-of/",
-   "target": "CSCO",
-   "score": 0.52,
-   "kind": "price"
-  },
-  {
-   "url": "https://longbridge.com/en/news/310205378",
-   "target": "MSFT",
-   "score": 0.5,
-   "kind": "price"
-  },
-  {
-   "url": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0",
    "target": "PANW",
    "score": 0.43,
    "kind": "other"
   },
   {
-   "url": "https://www.benzinga.com/markets/tech/26/12/64524663/cybersecurity-stocks-love-a-good-scare-ai-hacks-encryption-fears-bulls-bears",
-   "target": "PANW",
-   "score": 0.43,
+   "url": "https://www.tikr.com/blog/aws-is-growing-39-and-amazon-is-up-21-1-in-2026-free-cash-flow-is-going-the-other-way",
+   "target": "AMZN",
+   "score": 0.4,
    "kind": "other"
   },
   {
-   "url": "https://www.techflowpost.com/en-US/article/36495/us-stocks-dec-31-fed-minutes-dow-below-50000-nvidia-down-cybersecurity-up",
-   "target": "PANW",
-   "score": 0.43,
-   "kind": "price"
+   "url": "https://www.tikr.com/blog/meta-is-up-13-3-in-2026-on-muse-hype-evercore-sees-45-billion-a-year-from-it-by-2030",
+   "target": "META",
+   "score": 0.36,
+   "kind": "other"
   },
   {
    "url": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/",
@@ -205,19 +167,25 @@
    "kind": "other"
   },
   {
-   "url": "https://www.benzinga.com/markets/tech/26/12/64524663/cybersecurity-stocks-love-a-good-scare-ai-hacks-encryption-fears-bulls-bears",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0",
    "target": "CRWD",
    "score": 0.3,
    "kind": "other"
   },
   {
-   "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14664",
+   "url": "https://www.newsis.com/view/NISX20270101_0003932140",
+   "target": "315930",
+   "score": 0.0,
+   "kind": "other"
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261231081822822",
    "target": "315930",
    "score": 0.0,
    "kind": "index"
   },
   {
-   "url": "https://www.g-enews.com/article/Economy/2026/12/202612301600471052923c501012_1",
+   "url": "https://www.koreajoongangdaily.com/business/krx-to-hold-first-trading-session-in-2027-on-jan-4/13046587",
    "target": "315930",
    "score": 0.0,
    "kind": "other"
